@@ -1,0 +1,16 @@
+{
+  "periodes": [
+    { "cle": "carnaval", "nom": "Carnaval", "saison": "hiver" },
+    { "cle": "paques", "nom": "Pâques", "saison": "printemps" },
+    { "cle": "ete", "nom": "Juillet-août", "saison": "été" },
+    { "cle": "toussaint", "nom": "Toussaint", "saison": "automne" }
+  ],
+  "activites": [
+    { "image": "stage-brossage", "titre": "Brosser les poneys et l’âne", "alt": "Un garçon brosse la crinière d’un poney" },
+    { "image": "stage-poules", "titre": "Découvrir les poules", "alt": "Deux poules picorent tout près des pieds des enfants" },
+    { "image": "stage-balade", "titre": "Partir en balade à poney", "alt": "Deux enfants à poney, prêts pour la balade" },
+    { "image": "stage-chevres", "titre": "Promener les chèvres", "alt": "Un petit groupe d’enfants promène des chèvres sur le chemin" },
+    { "image": "stage-nettoyage", "titre": "Nettoyer une parcelle", "alt": "Deux enfants nettoient une parcelle avec une brouette" },
+    { "image": "stage-soins", "titre": "Soigner et nourrir les animaux", "alt": "Une enfant accroupie près d’un chevreau" }
+  ]
+}

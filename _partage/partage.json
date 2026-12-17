@@ -1,0 +1,210 @@
+{
+  "avertissements": [],
+  "cartes": [
+    {
+      "page": "accueil",
+      "langue": "fr",
+      "fichier": "assets/partage/accueil-fr.jpg",
+      "gabarit": "droite",
+      "image": "ouverture-1280.webp",
+      "poids": 113751,
+      "sujet": {
+        "x": 701,
+        "y": 0,
+        "l": 473,
+        "h": 500
+      },
+      "textes": [
+        {
+          "x": 64,
+          "y": 56,
+          "l": 280,
+          "h": 64
+        },
+        {
+          "x": 64,
+          "y": 202,
+          "l": 480,
+          "h": 258
+        },
+        {
+          "x": 64,
+          "y": 543,
+          "l": 480,
+          "h": 35
+        },
+        {
+          "x": 600,
+          "y": 0,
+          "l": 90,
+          "h": 630
+        }
+      ],
+      "recouvrement": 0
+    },
+    {
+      "page": "activites",
+      "langue": "fr",
+      "fichier": "assets/partage/activites-fr.jpg",
+      "gabarit": "droite",
+      "image": "activites-ouverture-1280.webp",
+      "poids": 90456,
+      "sujet": {
+        "x": 653,
+        "y": 39,
+        "l": 544,
+        "h": 428
+      },
+      "textes": [
+        {
+          "x": 64,
+          "y": 56,
+          "l": 280,
+          "h": 64
+        },
+        {
+          "x": 64,
+          "y": 235,
+          "l": 480,
+          "h": 193
+        },
+        {
+          "x": 64,
+          "y": 543,
+          "l": 480,
+          "h": 35
+        },
+        {
+          "x": 600,
+          "y": 0,
+          "l": 45,
+          "h": 630
+        }
+      ],
+      "recouvrement": 0
+    },
+    {
+      "page": "contact",
+      "langue": "fr",
+      "fichier": "assets/partage/contact-fr.jpg",
+      "gabarit": "droite",
+      "image": "contact-ouverture-1280.webp",
+      "poids": 96717,
+      "sujet": {
+        "x": 674,
+        "y": 25,
+        "l": 233,
+        "h": 309
+      },
+      "textes": [
+        {
+          "x": 64,
+          "y": 56,
+          "l": 280,
+          "h": 64
+        },
+        {
+          "x": 64,
+          "y": 299,
+          "l": 480,
+          "h": 64
+        },
+        {
+          "x": 64,
+          "y": 543,
+          "l": 480,
+          "h": 35
+        },
+        {
+          "x": 600,
+          "y": 0,
+          "l": 66,
+          "h": 630
+        }
+      ],
+      "recouvrement": 0
+    },
+    {
+      "page": "la-ferme",
+      "langue": "fr",
+      "fichier": "assets/partage/la-ferme-fr.jpg",
+      "gabarit": "droite",
+      "image": "ferme-ouverture-1280.webp",
+      "poids": 143540,
+      "sujet": {
+        "x": 685,
+        "y": 86,
+        "l": 428,
+        "h": 260
+      },
+      "textes": [
+        {
+          "x": 64,
+          "y": 56,
+          "l": 280,
+          "h": 64
+        },
+        {
+          "x": 64,
+          "y": 267,
+          "l": 480,
+          "h": 129
+        },
+        {
+          "x": 64,
+          "y": 543,
+          "l": 480,
+          "h": 35
+        },
+        {
+          "x": 600,
+          "y": 0,
+          "l": 78,
+          "h": 630
+        }
+      ],
+      "recouvrement": 0
+    },
+    {
+      "page": "stages",
+      "langue": "fr",
+      "fichier": "assets/partage/stages-fr.jpg",
+      "gabarit": "droite",
+      "image": "stages-ouverture-1280.webp",
+      "poids": 91810,
+      "sujet": {
+        "x": 731,
+        "y": 181,
+        "l": 337,
+        "h": 449
+      },
+      "textes": [
+        {
+          "x": 64,
+          "y": 56,
+          "l": 280,
+          "h": 64
+        },
+        {
+          "x": 64,
+          "y": 267,
+          "l": 480,
+          "h": 129
+        },
+        {
+          "x": 64,
+          "y": 543,
+          "l": 480,
+          "h": 35
+        },
+        {
+          "x": 600,
+          "y": 0,
+          "l": 90,
+          "h": 630
+        }
+      ],
+      "recouvrement": 0
+    }
+  ]
+}

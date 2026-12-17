@@ -1,0 +1,10 @@
+{
+  "@context": "https://schema.org",
+  "@type": "LocalBusiness",
+  "name": "Au Pied de l’Arc-en-Ciel",
+  "description": "Ferme pédagogique (ASBL) de 3 hectares au Pinchart : stages de vacances, biberons de chevreaux, balades avec les poneys et les ânes, anniversaires.",
+  "url": "https://aupieddelarcenciel-maquette.vercel.app/",
+  "telephone": "+32496412531",
+  "email": "contact@aupieddelarcenciel.be",
+  "address": { "@type": "PostalAddress", "streetAddress": "Rue des Prairies 27", "postalCode": "1340", "addressLocality": "Ottignies-Louvain-la-Neuve", "addressCountry": "BE" }
+}

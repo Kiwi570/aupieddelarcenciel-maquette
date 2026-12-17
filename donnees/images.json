@@ -1,0 +1,2896 @@
+{
+  "logo-arc": {
+    "nom": "logo-arc",
+    "source": "recu/site/logo-s-b-pied-2.png",
+    "role": "logo",
+    "alt": "",
+    "grok": false,
+    "mention": null,
+    "beaute": null,
+    "empreinte": "2b9ae72de18172ff",
+    "ratio": null,
+    "largeurs": [
+      240,
+      480
+    ],
+    "mobile": null,
+    "cadrage": null,
+    "sujet": null,
+    "zones_calmes": null,
+    "zone_texte": null,
+    "recadrage": null,
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "logo-arc-240.webp",
+      "logo-arc-480.webp"
+    ],
+    "poids": {
+      "logo-arc-240.webp": 6338,
+      "logo-arc-480.webp": 14106
+    },
+    "media": "c.media({ nom: 'logo-arc', alt: \"\", sizes: '240px' })"
+  },
+  "signature-tiffany": {
+    "nom": "signature-tiffany",
+    "source": "recu/site/signature-tiffany-responsable-asbl.png",
+    "role": "logo-client",
+    "alt": "Signature de Tiffany",
+    "grok": false,
+    "mention": null,
+    "beaute": null,
+    "empreinte": "962c963a4245b04c",
+    "ratio": null,
+    "largeurs": [
+      160,
+      320
+    ],
+    "mobile": null,
+    "cadrage": null,
+    "sujet": null,
+    "zones_calmes": null,
+    "zone_texte": null,
+    "recadrage": null,
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "signature-tiffany-160.webp",
+      "signature-tiffany-320.webp"
+    ],
+    "poids": {
+      "signature-tiffany-160.webp": 4882,
+      "signature-tiffany-320.webp": 12016
+    },
+    "media": "c.media({ nom: 'signature-tiffany', alt: \"Signature de Tiffany\", sizes: '160px' })"
+  },
+  "ouverture": {
+    "nom": "ouverture",
+    "source": "recu/site/jeune-enfant-tient-affectueusement.jpg",
+    "role": "ouverture",
+    "alt": "Un garçon tout sourire tient deux canetons dans ses bras",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "331ddcaaee0a897b",
+    "ratio": "4:5",
+    "largeurs": [
+      640,
+      1280,
+      1920
+    ],
+    "mobile": null,
+    "cadrage": "56% 42%",
+    "sujet": {
+      "x": 16.8,
+      "y": 5.5,
+      "l": 78.8,
+      "h": 67.4
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.21,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.12,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.05,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.02,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": "gauche",
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1500,
+      "height": 1875,
+      "source": [
+        1500,
+        2000
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,28 fois (source de 1500 px après recadrage)"
+    ],
+    "fichiers": [
+      "ouverture-640.webp",
+      "ouverture-1280.webp",
+      "ouverture-1920.webp"
+    ],
+    "poids": {
+      "ouverture-640.webp": 116468,
+      "ouverture-1280.webp": 256600,
+      "ouverture-1920.webp": 320302
+    },
+    "media": "c.media({ nom: 'ouverture', alt: \"Un garçon tout sourire tient deux canetons dans ses bras\", cadrage: '56% 42%', sizes: '100vw', priorite: true })",
+    "photo_du_lieu": true
+  },
+  "halte-entree": {
+    "nom": "halte-entree",
+    "source": "recu/site/entree-ferme-pedagogique-pied.jpg",
+    "role": "vignette",
+    "alt": "Le panneau d'accueil de la ferme au bord du chemin, avec les portraits de Lipton, Bueno, Ralph et Ginny",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "b434bfc7baf8265e",
+    "ratio": "4:3",
+    "largeurs": [
+      480,
+      640,
+      1280
+    ],
+    "mobile": null,
+    "cadrage": "31% 41%",
+    "sujet": {
+      "x": 5.1,
+      "y": 21.6,
+      "l": 51.2,
+      "h": 49.5
+    },
+    "zones_calmes": [
+      {
+        "cote": "droite",
+        "score": 0.28,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.26,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.21,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.08,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 2000,
+      "height": 1500,
+      "source": [
+        2000,
+        1500
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "halte-entree-480.webp",
+      "halte-entree-640.webp",
+      "halte-entree-1280.webp"
+    ],
+    "poids": {
+      "halte-entree-480.webp": 46850,
+      "halte-entree-640.webp": 83566,
+      "halte-entree-1280.webp": 287354
+    },
+    "media": "c.media({ nom: 'halte-entree', alt: \"Le panneau d'accueil de la ferme au bord du chemin, avec les portraits de Lipton, Bueno, Ralph et Ginny\", cadrage: '31% 41%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '4 / 3' })",
+    "photo_du_lieu": true
+  },
+  "halte-pont": {
+    "nom": "halte-pont",
+    "source": "recu/site/petit-pont-bois-dessus.jpg",
+    "role": "vignette",
+    "alt": "Le vieux pont de bois qui enjambe la rivière, entre les arbres",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "a22bb957b803bae0",
+    "ratio": "4:3",
+    "largeurs": [
+      480,
+      640,
+      1280
+    ],
+    "mobile": null,
+    "cadrage": "57% 30%",
+    "sujet": {
+      "x": 38.2,
+      "y": 13.2,
+      "l": 38.2,
+      "h": 30.9
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0.3,
+        "ton": "sombre"
+      },
+      {
+        "cote": "bas",
+        "score": 0.27,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.25,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.21,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 2000,
+      "height": 1500,
+      "source": [
+        2000,
+        1500
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "halte-pont-480.webp",
+      "halte-pont-640.webp",
+      "halte-pont-1280.webp"
+    ],
+    "poids": {
+      "halte-pont-480.webp": 67834,
+      "halte-pont-640.webp": 123514,
+      "halte-pont-1280.webp": 320926
+    },
+    "media": "c.media({ nom: 'halte-pont', alt: \"Le vieux pont de bois qui enjambe la rivière, entre les arbres\", cadrage: '57% 30%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '4 / 3' })",
+    "photo_du_lieu": true
+  },
+  "halte-chevres": {
+    "nom": "halte-chevres",
+    "source": "recu/site/animaux-5.jpg",
+    "role": "vignette",
+    "alt": "Un groupe de chèvres devant leurs abris en bois",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "42988f64114557bb",
+    "ratio": "4:3",
+    "largeurs": [
+      480,
+      640,
+      1280
+    ],
+    "mobile": null,
+    "cadrage": "38% 44%",
+    "sujet": {
+      "x": 7.5,
+      "y": 30.4,
+      "l": 68.1,
+      "h": 37.2
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.32,
+        "ton": "sombre"
+      },
+      {
+        "cote": "haut",
+        "score": 0.23,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.22,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.15,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 2000,
+      "height": 1500,
+      "source": [
+        2000,
+        1500
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "halte-chevres-480.webp",
+      "halte-chevres-640.webp",
+      "halte-chevres-1280.webp"
+    ],
+    "poids": {
+      "halte-chevres-480.webp": 59206,
+      "halte-chevres-640.webp": 111318,
+      "halte-chevres-1280.webp": 328788
+    },
+    "media": "c.media({ nom: 'halte-chevres', alt: \"Un groupe de chèvres devant leurs abris en bois\", cadrage: '38% 44%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '4 / 3' })"
+  },
+  "halte-anes": {
+    "nom": "halte-anes",
+    "source": "recu/site/deux-anes-ombre-leur.jpg",
+    "role": "vignette",
+    "alt": "Deux ânes à l'ombre de leur abri",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "f47a1bcd585f5d0f",
+    "ratio": "4:3",
+    "largeurs": [
+      480,
+      640,
+      1280
+    ],
+    "mobile": null,
+    "cadrage": "50% 50%",
+    "sujet": {
+      "x": 42.7,
+      "y": 33.2,
+      "l": 23.4,
+      "h": 55.6
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.3,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.29,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.27,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.27,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 438,
+      "width": 1500,
+      "height": 1125,
+      "source": [
+        1500,
+        2000
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "halte-anes-480.webp",
+      "halte-anes-640.webp",
+      "halte-anes-1280.webp"
+    ],
+    "poids": {
+      "halte-anes-480.webp": 46272,
+      "halte-anes-640.webp": 80726,
+      "halte-anes-1280.webp": 287620
+    },
+    "media": "c.media({ nom: 'halte-anes', alt: \"Deux ânes à l'ombre de leur abri\", sizes: '(max-width: 760px) 50vw, 25vw', ratio: '4 / 3' })"
+  },
+  "halte-poneys": {
+    "nom": "halte-poneys",
+    "source": "recu/site/animaux-2.jpg",
+    "role": "vignette",
+    "alt": "Un poney blanc à longue crinière dans son enclos",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "702def3ae4f85a82",
+    "ratio": "4:3",
+    "largeurs": [
+      480,
+      640,
+      1280
+    ],
+    "mobile": null,
+    "cadrage": "48% 52%",
+    "sujet": {
+      "x": 19.2,
+      "y": 28.5,
+      "l": 59.3,
+      "h": 62.3
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.26,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.18,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.15,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.15,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 2000,
+      "height": 1500,
+      "source": [
+        2000,
+        1500
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "halte-poneys-480.webp",
+      "halte-poneys-640.webp",
+      "halte-poneys-1280.webp"
+    ],
+    "poids": {
+      "halte-poneys-480.webp": 58190,
+      "halte-poneys-640.webp": 101836,
+      "halte-poneys-1280.webp": 285036
+    },
+    "media": "c.media({ nom: 'halte-poneys', alt: \"Un poney blanc à longue crinière dans son enclos\", cadrage: '48% 52%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '4 / 3' })"
+  },
+  "halte-cochons": {
+    "nom": "halte-cochons",
+    "source": "recu/site/animaux-8.jpg",
+    "role": "vignette",
+    "alt": "Les deux cochons, l'un rose et l'autre noir, dans la paille",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "9ac539b7cc9acf10",
+    "ratio": "4:3",
+    "largeurs": [
+      480,
+      640,
+      1280
+    ],
+    "mobile": null,
+    "cadrage": "46% 41%",
+    "sujet": {
+      "x": 21,
+      "y": 5.4,
+      "l": 64.4,
+      "h": 60.3
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.33,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.19,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.14,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.1,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 960,
+      "height": 720,
+      "source": [
+        960,
+        720
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "960 px de large"
+    ],
+    "avertissements": [
+      "agrandie 1,33 fois (source de 960 px après recadrage)"
+    ],
+    "fichiers": [
+      "halte-cochons-480.webp",
+      "halte-cochons-640.webp",
+      "halte-cochons-1280.webp"
+    ],
+    "poids": {
+      "halte-cochons-480.webp": 60432,
+      "halte-cochons-640.webp": 105080,
+      "halte-cochons-1280.webp": 286788
+    },
+    "media": "c.media({ nom: 'halte-cochons', alt: \"Les deux cochons, l'un rose et l'autre noir, dans la paille\", cadrage: '46% 41%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '4 / 3' })"
+  },
+  "stage-brossage": {
+    "nom": "stage-brossage",
+    "source": "recu/site/enfant-brosse-criniere-poney.jpg",
+    "role": "carte-service",
+    "alt": "Un garçon brosse la crinière d'un poney",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "1383fd1760ea0426",
+    "ratio": "4:5",
+    "largeurs": [
+      480,
+      640,
+      1168
+    ],
+    "mobile": null,
+    "cadrage": "50% 46%",
+    "sujet": {
+      "x": 0,
+      "y": 10.8,
+      "l": 100,
+      "h": 89.2
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.19,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.11,
+        "ton": "sombre"
+      },
+      {
+        "cote": "haut",
+        "score": 0.02,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 566,
+      "top": 0,
+      "width": 864,
+      "height": 1080,
+      "source": [
+        1920,
+        1080
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,35 fois (source de 864 px après recadrage)"
+    ],
+    "fichiers": [
+      "stage-brossage-480.webp",
+      "stage-brossage-640.webp",
+      "stage-brossage-1168.webp"
+    ],
+    "poids": {
+      "stage-brossage-480.webp": 54694,
+      "stage-brossage-640.webp": 90420,
+      "stage-brossage-1168.webp": 197388
+    },
+    "media": "c.media({ nom: 'stage-brossage', alt: \"Un garçon brosse la crinière d'un poney\", cadrage: '50% 46%', sizes: '(max-width: 760px) 100vw, 33vw', ratio: '4 / 5' })"
+  },
+  "stage-poules": {
+    "nom": "stage-poules",
+    "source": "recu/site/deux-poules-observees-pres.jpg",
+    "role": "carte-service",
+    "alt": "Deux poules picorent tout près des pieds des enfants",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "1bbf0a388b0c11b1",
+    "ratio": "4:5",
+    "largeurs": [
+      480,
+      640,
+      1168
+    ],
+    "mobile": null,
+    "cadrage": "32% 16%",
+    "sujet": {
+      "x": 0.3,
+      "y": 0.3,
+      "l": 62.8,
+      "h": 53.9
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.32,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.3,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.15,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.09,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1200,
+      "height": 1500,
+      "source": [
+        2000,
+        1500
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "stage-poules-480.webp",
+      "stage-poules-640.webp",
+      "stage-poules-1168.webp"
+    ],
+    "poids": {
+      "stage-poules-480.webp": 84334,
+      "stage-poules-640.webp": 135356,
+      "stage-poules-1168.webp": 267170
+    },
+    "media": "c.media({ nom: 'stage-poules', alt: \"Deux poules picorent tout près des pieds des enfants\", cadrage: '32% 16%', sizes: '(max-width: 760px) 100vw, 33vw', ratio: '4 / 5' })"
+  },
+  "stage-chevres": {
+    "nom": "stage-chevres",
+    "source": "recu/site/petit-groupe-enfants-promenent.jpg",
+    "role": "carte-service",
+    "alt": "Un petit groupe d'enfants promène des chèvres sur le chemin",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "dc792eff892b0f0c",
+    "ratio": "4:5",
+    "largeurs": [
+      480,
+      640,
+      1168
+    ],
+    "mobile": null,
+    "cadrage": "52% 43%",
+    "sujet": {
+      "x": 13.6,
+      "y": 21.3,
+      "l": 83,
+      "h": 60.9
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.51,
+        "ton": "clair"
+      },
+      {
+        "cote": "haut",
+        "score": 0.45,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.42,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.31,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1500,
+      "height": 1875,
+      "source": [
+        1500,
+        2000
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "stage-chevres-480.webp",
+      "stage-chevres-640.webp",
+      "stage-chevres-1168.webp"
+    ],
+    "poids": {
+      "stage-chevres-480.webp": 53254,
+      "stage-chevres-640.webp": 94718,
+      "stage-chevres-1168.webp": 253726
+    },
+    "media": "c.media({ nom: 'stage-chevres', alt: \"Un petit groupe d'enfants promène des chèvres sur le chemin\", cadrage: '52% 43%', sizes: '(max-width: 760px) 100vw, 33vw', ratio: '4 / 5' })"
+  },
+  "stage-nettoyage": {
+    "nom": "stage-nettoyage",
+    "source": "recu/site/deux-enfants-participent-nettoyage.jpg",
+    "role": "carte-service",
+    "alt": "Deux enfants nettoient une parcelle avec une brouette",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "8887d2917925caca",
+    "ratio": "4:5",
+    "largeurs": [
+      480,
+      640,
+      1168
+    ],
+    "mobile": null,
+    "cadrage": "51% 52%",
+    "sujet": {
+      "x": 0,
+      "y": 31.4,
+      "l": 99.8,
+      "h": 67.4
+    },
+    "zones_calmes": [
+      {
+        "cote": "droite",
+        "score": 0.24,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.24,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.09,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.03,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 4,
+      "top": 0,
+      "width": 864,
+      "height": 1080,
+      "source": [
+        1920,
+        1080
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,35 fois (source de 864 px après recadrage)"
+    ],
+    "fichiers": [
+      "stage-nettoyage-480.webp",
+      "stage-nettoyage-640.webp",
+      "stage-nettoyage-1168.webp"
+    ],
+    "poids": {
+      "stage-nettoyage-480.webp": 83592,
+      "stage-nettoyage-640.webp": 137286,
+      "stage-nettoyage-1168.webp": 298840
+    },
+    "media": "c.media({ nom: 'stage-nettoyage', alt: \"Deux enfants nettoient une parcelle avec une brouette\", cadrage: '51% 52%', sizes: '(max-width: 760px) 100vw, 33vw', ratio: '4 / 5' })"
+  },
+  "stage-balade": {
+    "nom": "stage-balade",
+    "source": "recu/site/deux-enfants-partent-bientot.jpg",
+    "role": "carte-service",
+    "alt": "Deux enfants à poney, prêts pour la balade",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "dd5b742cc4d8c1fc",
+    "ratio": "4:5",
+    "largeurs": [
+      480,
+      640
+    ],
+    "mobile": null,
+    "cadrage": "50% 41%",
+    "sujet": {
+      "x": 0,
+      "y": 13.9,
+      "l": 100,
+      "h": 84.1
+    },
+    "zones_calmes": [
+      {
+        "cote": "droite",
+        "score": 0.23,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.2,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.07,
+        "ton": "sombre"
+      },
+      {
+        "cote": "bas",
+        "score": 0.06,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 314,
+      "top": 0,
+      "width": 673,
+      "height": 841,
+      "source": [
+        1384,
+        841
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "largeurs retirées (source trop petite) : 1168"
+    ],
+    "avertissements": [],
+    "fichiers": [
+      "stage-balade-480.webp",
+      "stage-balade-640.webp"
+    ],
+    "poids": {
+      "stage-balade-480.webp": 46340,
+      "stage-balade-640.webp": 64210
+    },
+    "media": "c.media({ nom: 'stage-balade', alt: \"Deux enfants à poney, prêts pour la balade\", cadrage: '50% 41%', sizes: '(max-width: 760px) 100vw, 33vw', ratio: '4 / 5' })"
+  },
+  "stage-soins": {
+    "nom": "stage-soins",
+    "source": "recu/site/enfant-partage-moment-complicite.jpg",
+    "role": "carte-service",
+    "alt": "Une enfant accroupie près d'un chevreau",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "46411e1e4e5a2fc4",
+    "ratio": "4:5",
+    "largeurs": [
+      480,
+      640,
+      1168
+    ],
+    "mobile": null,
+    "cadrage": "57% 50%",
+    "sujet": {
+      "x": 48.7,
+      "y": 37.3,
+      "l": 27.2,
+      "h": 41
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.3,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.27,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.26,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.18,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 23,
+      "width": 1500,
+      "height": 1875,
+      "source": [
+        1500,
+        2000
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "stage-soins-480.webp",
+      "stage-soins-640.webp",
+      "stage-soins-1168.webp"
+    ],
+    "poids": {
+      "stage-soins-480.webp": 100284,
+      "stage-soins-640.webp": 174890,
+      "stage-soins-1168.webp": 353234
+    },
+    "media": "c.media({ nom: 'stage-soins', alt: \"Une enfant accroupie près d'un chevreau\", cadrage: '57% 50%', sizes: '(max-width: 760px) 100vw, 33vw', ratio: '4 / 5' })"
+  },
+  "activite-biberon": {
+    "nom": "activite-biberon",
+    "source": "recu/site/duree-environ-45-minutes.png",
+    "role": "carte-service",
+    "alt": "Un chevreau au bandage rose boit au biberon",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "6e4acb2e38db814f",
+    "ratio": "4:5",
+    "largeurs": [
+      480,
+      640,
+      1168
+    ],
+    "mobile": null,
+    "cadrage": "50% 29%",
+    "sujet": {
+      "x": 34.2,
+      "y": 19.1,
+      "l": 31.2,
+      "h": 19.1
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.54,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.5,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.48,
+        "ton": "sombre"
+      },
+      {
+        "cote": "haut",
+        "score": 0.41,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 368,
+      "top": 0,
+      "width": 1504,
+      "height": 1880,
+      "source": [
+        2000,
+        1880
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "activite-biberon-480.webp",
+      "activite-biberon-640.webp",
+      "activite-biberon-1168.webp"
+    ],
+    "poids": {
+      "activite-biberon-480.webp": 38808,
+      "activite-biberon-640.webp": 60206,
+      "activite-biberon-1168.webp": 137140
+    },
+    "media": "c.media({ nom: 'activite-biberon', alt: \"Un chevreau au bandage rose boit au biberon\", cadrage: '50% 29%', sizes: '(max-width: 760px) 100vw, 33vw', ratio: '4 / 5' })"
+  },
+  "activite-poneys": {
+    "nom": "activite-poneys",
+    "source": "recu/site/duree-demande-reservation.png",
+    "role": "carte-service",
+    "alt": "Des enfants casqués à poney sur un chemin de sous-bois",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "a95644f830d58f4b",
+    "ratio": "4:5",
+    "largeurs": [
+      480,
+      640
+    ],
+    "mobile": null,
+    "cadrage": "50% 23%",
+    "sujet": {
+      "x": 34.3,
+      "y": 5.7,
+      "l": 33.6,
+      "h": 68.5
+    },
+    "zones_calmes": [
+      {
+        "cote": "droite",
+        "score": 0.32,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.3,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.25,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.2,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 26,
+      "top": 0,
+      "width": 690,
+      "height": 862,
+      "source": [
+        862,
+        862
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "largeurs retirées (source trop petite) : 1168",
+      "862 px de large"
+    ],
+    "avertissements": [],
+    "fichiers": [
+      "activite-poneys-480.webp",
+      "activite-poneys-640.webp"
+    ],
+    "poids": {
+      "activite-poneys-480.webp": 66538,
+      "activite-poneys-640.webp": 94734
+    },
+    "media": "c.media({ nom: 'activite-poneys', alt: \"Des enfants casqués à poney sur un chemin de sous-bois\", cadrage: '50% 23%', sizes: '(max-width: 760px) 100vw, 33vw', ratio: '4 / 5' })"
+  },
+  "activite-anes": {
+    "nom": "activite-anes",
+    "source": "recu/site/animaux-6.jpg",
+    "role": "carte-service",
+    "alt": "Un âne au pelage brun broute derrière la clôture",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "7f6d685bfacff18c",
+    "ratio": "4:5",
+    "largeurs": [
+      480,
+      640,
+      1168
+    ],
+    "mobile": null,
+    "cadrage": "50% 46%",
+    "sujet": {
+      "x": 0,
+      "y": 11.3,
+      "l": 87,
+      "h": 61.4
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.21,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.13,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.11,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.1,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 620,
+      "top": 0,
+      "width": 1200,
+      "height": 1500,
+      "source": [
+        2000,
+        1500
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "activite-anes-480.webp",
+      "activite-anes-640.webp",
+      "activite-anes-1168.webp"
+    ],
+    "poids": {
+      "activite-anes-480.webp": 106992,
+      "activite-anes-640.webp": 186888,
+      "activite-anes-1168.webp": 342946
+    },
+    "media": "c.media({ nom: 'activite-anes', alt: \"Un âne au pelage brun broute derrière la clôture\", cadrage: '50% 46%', sizes: '(max-width: 760px) 100vw, 33vw', ratio: '4 / 5' })"
+  },
+  "grok/anniversaire-gateau": {
+    "nom": "grok/anniversaire-gateau",
+    "source": "recu/grok/anniversaire-gateau.jpg",
+    "role": "carte-service",
+    "alt": "Un gâteau d'anniversaire maison aux bougies allumées, sur une table en bois sous les arbres",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "49c4807a528410e0",
+    "ratio": "4:5",
+    "largeurs": [
+      480,
+      640,
+      1168
+    ],
+    "mobile": null,
+    "cadrage": "43% 50%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 95.5,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "sombre"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 230,
+      "width": 1152,
+      "height": 1440,
+      "source": [
+        1152,
+        1728
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "grok/anniversaire-gateau-480.webp",
+      "grok/anniversaire-gateau-640.webp",
+      "grok/anniversaire-gateau-1168.webp"
+    ],
+    "poids": {
+      "grok/anniversaire-gateau-480.webp": 53240,
+      "grok/anniversaire-gateau-640.webp": 80872,
+      "grok/anniversaire-gateau-1168.webp": 173096
+    },
+    "media": "c.media({ nom: 'grok/anniversaire-gateau', alt: \"Un gâteau d'anniversaire maison aux bougies allumées, sur une table en bois sous les arbres\", cadrage: '43% 50%', sizes: '(max-width: 760px) 100vw, 33vw', ratio: '4 / 5' })"
+  },
+  "tiffany": {
+    "nom": "tiffany",
+    "source": "recu/site/tiffany-responsable-ferme-aupres.jpg",
+    "role": "portrait",
+    "alt": "Tiffany, accroupie près du poney blanc, sourit",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "27567ad8f966bb00",
+    "ratio": "4:5",
+    "largeurs": [
+      480,
+      640,
+      784
+    ],
+    "mobile": null,
+    "cadrage": "32% 26%",
+    "sujet": {
+      "x": 12.3,
+      "y": 8,
+      "l": 38.9,
+      "h": 41.2
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.28,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.25,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.19,
+        "ton": "sombre"
+      },
+      {
+        "cote": "haut",
+        "score": 0.1,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1200,
+      "height": 1500,
+      "source": [
+        1200,
+        1600
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "tiffany-480.webp",
+      "tiffany-640.webp",
+      "tiffany-784.webp"
+    ],
+    "poids": {
+      "tiffany-480.webp": 73110,
+      "tiffany-640.webp": 122222,
+      "tiffany-784.webp": 171680
+    },
+    "media": "c.media({ nom: 'tiffany', alt: \"Tiffany, accroupie près du poney blanc, sourit\", cadrage: '32% 26%', sizes: '(max-width: 760px) 100vw, 40vw', ratio: '4 / 5' })"
+  },
+  "soutien-foin": {
+    "nom": "soutien-foin",
+    "source": "recu/site/tracteur-apporte-ballots-foin.jpg",
+    "role": "vignette",
+    "alt": "Un petit tracteur rouge apporte les ballots de foin",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "54154a9d62724e1f",
+    "ratio": "3:2",
+    "largeurs": [
+      480,
+      640,
+      1280
+    ],
+    "mobile": null,
+    "cadrage": "67% 53%",
+    "sujet": {
+      "x": 54.2,
+      "y": 43.7,
+      "l": 43.2,
+      "h": 33.1
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0.28,
+        "ton": "sombre"
+      },
+      {
+        "cote": "haut",
+        "score": 0.26,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.26,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.19,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 188,
+      "top": 0,
+      "width": 1812,
+      "height": 1208,
+      "source": [
+        2000,
+        1208
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "soutien-foin-480.webp",
+      "soutien-foin-640.webp",
+      "soutien-foin-1280.webp"
+    ],
+    "poids": {
+      "soutien-foin-480.webp": 55988,
+      "soutien-foin-640.webp": 101508,
+      "soutien-foin-1280.webp": 290018
+    },
+    "media": "c.media({ nom: 'soutien-foin', alt: \"Un petit tracteur rouge apporte les ballots de foin\", cadrage: '67% 53%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '3 / 2' })"
+  },
+  "appel-calin": {
+    "nom": "appel-calin",
+    "source": "recu/site/contact-acces-site-2027.jpg",
+    "role": "section-fond",
+    "alt": "Câlin à un poney couché, un chat noir tout près",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "475c433bf2ff64d9",
+    "ratio": "16:9",
+    "largeurs": [
+      640,
+      1280,
+      1920
+    ],
+    "mobile": {
+      "ratio": "4:5",
+      "largeurs": [
+        640,
+        1080
+      ],
+      "cadrage": "50% 32%"
+    },
+    "cadrage": "50% 38%",
+    "sujet": {
+      "x": 39.8,
+      "y": 17.1,
+      "l": 20,
+      "h": 47.3
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.25,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.24,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.24,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.21,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": "gauche",
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 2000,
+      "height": 1125,
+      "source": [
+        2000,
+        1329
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "appel-calin-640.webp",
+      "appel-calin-1280.webp",
+      "appel-calin-1920.webp",
+      "appel-calin-mobile-640.webp",
+      "appel-calin-mobile-1080.webp"
+    ],
+    "poids": {
+      "appel-calin-640.webp": 43910,
+      "appel-calin-1280.webp": 115368,
+      "appel-calin-1920.webp": 190228,
+      "appel-calin-mobile-640.webp": 68020,
+      "appel-calin-mobile-1080.webp": 130222
+    },
+    "media": "c.media({ nom: 'appel-calin', alt: \"Câlin à un poney couché, un chat noir tout près\", cadrage: '50% 38%', cadrageMobile: '50% 32%', sizes: '100vw' })"
+  },
+  "stages-ouverture": {
+    "nom": "stages-ouverture",
+    "source": "recu/site/enfant-pret-partir-balade.jpg",
+    "role": "ouverture",
+    "alt": "Un enfant casqué sur un poney, tenu par une animatrice souriante, prêt pour la balade",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "cd6dd1ab4b92bf87",
+    "ratio": "3:2",
+    "largeurs": [
+      640,
+      1280,
+      1920
+    ],
+    "mobile": {
+      "ratio": "4:5",
+      "largeurs": [
+        640,
+        1080
+      ],
+      "cadrage": "50% 51%"
+    },
+    "cadrage": "36% 50%",
+    "sujet": {
+      "x": 21.2,
+      "y": 28.7,
+      "l": 35.7,
+      "h": 71.2
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.46,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.39,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.29,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.28,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 79,
+      "width": 1600,
+      "height": 1067,
+      "source": [
+        1600,
+        1200
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,2 fois (source de 1600 px après recadrage)"
+    ],
+    "fichiers": [
+      "stages-ouverture-640.webp",
+      "stages-ouverture-1280.webp",
+      "stages-ouverture-1920.webp",
+      "stages-ouverture-mobile-640.webp",
+      "stages-ouverture-mobile-1080.webp"
+    ],
+    "poids": {
+      "stages-ouverture-640.webp": 58958,
+      "stages-ouverture-1280.webp": 205778,
+      "stages-ouverture-1920.webp": 273888,
+      "stages-ouverture-mobile-640.webp": 88060,
+      "stages-ouverture-mobile-1080.webp": 180222
+    },
+    "media": "c.media({ nom: 'stages-ouverture', alt: \"Un enfant casqué sur un poney, tenu par une animatrice souriante, prêt pour la balade\", cadrage: '36% 50%', cadrageMobile: '50% 51%', sizes: '100vw', priorite: true })",
+    "photo_du_lieu": true
+  },
+  "stages-ane": {
+    "nom": "stages-ane",
+    "source": "recu/site/enfants-brossant-ane-stage.jpg",
+    "role": "vignette",
+    "alt": "Des enfants brossent un âne devant l'écurie pendant un stage",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "beb61bd21796abdd",
+    "ratio": "4:5",
+    "largeurs": [
+      480,
+      640,
+      1280
+    ],
+    "mobile": null,
+    "cadrage": "54% 68%",
+    "sujet": {
+      "x": 41.8,
+      "y": 58.1,
+      "l": 23.7,
+      "h": 31.8
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0.22,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.21,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.21,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.2,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 97,
+      "width": 1080,
+      "height": 1350,
+      "source": [
+        1080,
+        1447
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,19 fois (source de 1080 px après recadrage)"
+    ],
+    "fichiers": [
+      "stages-ane-480.webp",
+      "stages-ane-640.webp",
+      "stages-ane-1280.webp"
+    ],
+    "poids": {
+      "stages-ane-480.webp": 77166,
+      "stages-ane-640.webp": 118804,
+      "stages-ane-1280.webp": 261866
+    },
+    "media": "c.media({ nom: 'stages-ane', alt: \"Des enfants brossent un âne devant l'écurie pendant un stage\", cadrage: '54% 68%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '4 / 5' })"
+  },
+  "grok/bottes-enfant": {
+    "nom": "grok/bottes-enfant",
+    "source": "recu/grok/bottes-enfant.jpg",
+    "role": "vignette",
+    "alt": "Une paire de petites bottes en caoutchouc posée dans l'herbe",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "a96139dfb226e53e",
+    "ratio": "4:5",
+    "largeurs": [
+      480,
+      640,
+      1280
+    ],
+    "mobile": null,
+    "cadrage": "47% 50%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 95.5,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 144,
+      "width": 1152,
+      "height": 1440,
+      "source": [
+        1152,
+        1728
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,11 fois (source de 1152 px après recadrage)"
+    ],
+    "fichiers": [
+      "grok/bottes-enfant-480.webp",
+      "grok/bottes-enfant-640.webp",
+      "grok/bottes-enfant-1280.webp"
+    ],
+    "poids": {
+      "grok/bottes-enfant-480.webp": 61964,
+      "grok/bottes-enfant-640.webp": 92162,
+      "grok/bottes-enfant-1280.webp": 221882
+    },
+    "media": "c.media({ nom: 'grok/bottes-enfant', alt: \"Une paire de petites bottes en caoutchouc posée dans l'herbe\", cadrage: '47% 50%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '4 / 5' })"
+  },
+  "activites-ouverture": {
+    "nom": "activites-ouverture",
+    "source": "recu/site/animaux-7.jpg",
+    "role": "ouverture",
+    "alt": "Un chevreau blanc couché dans le foin regarde l'objectif",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "bddf188ba752a590",
+    "ratio": "4:5",
+    "largeurs": [
+      640,
+      1280
+    ],
+    "mobile": null,
+    "cadrage": "45% 36%",
+    "sujet": {
+      "x": 8.9,
+      "y": 11.6,
+      "l": 90.7,
+      "h": 57
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.25,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.09,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.02,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.01,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1200,
+      "height": 1500,
+      "source": [
+        1200,
+        1600
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "sans 1920 px (source de 1200 px de large après recadrage) : agrandie par le navigateur sur les très grands écrans",
+      "agrandie 1,07 fois (source de 1200 px après recadrage)"
+    ],
+    "fichiers": [
+      "activites-ouverture-640.webp",
+      "activites-ouverture-1280.webp"
+    ],
+    "poids": {
+      "activites-ouverture-640.webp": 71458,
+      "activites-ouverture-1280.webp": 168548
+    },
+    "media": "c.media({ nom: 'activites-ouverture', alt: \"Un chevreau blanc couché dans le foin regarde l'objectif\", cadrage: '45% 36%', sizes: '100vw', priorite: true })"
+  },
+  "ferme-ouverture": {
+    "nom": "ferme-ouverture",
+    "source": "recu/site/petit-pont-bois-dessus.jpg",
+    "role": "ouverture",
+    "alt": "Le vieux pont de bois au-dessus de la rivière, sous les arbres",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "9f5ecf1f201683a9",
+    "ratio": "16:9",
+    "largeurs": [
+      640,
+      1280,
+      1920
+    ],
+    "mobile": {
+      "ratio": "9:16",
+      "largeurs": [
+        640,
+        1080
+      ],
+      "cadrage": "50% 30%"
+    },
+    "cadrage": "57% 36%",
+    "sujet": {
+      "x": 38.2,
+      "y": 13.6,
+      "l": 38.2,
+      "h": 41.2
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0.3,
+        "ton": "sombre"
+      },
+      {
+        "cote": "bas",
+        "score": 0.27,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.25,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.21,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": "bas",
+    "recadrage": {
+      "left": 0,
+      "top": 45,
+      "width": 2000,
+      "height": 1125,
+      "source": [
+        2000,
+        1500
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "ferme-ouverture-640.webp",
+      "ferme-ouverture-1280.webp",
+      "ferme-ouverture-1920.webp",
+      "ferme-ouverture-mobile-640.webp",
+      "ferme-ouverture-mobile-1080.webp"
+    ],
+    "poids": {
+      "ferme-ouverture-640.webp": 95138,
+      "ferme-ouverture-1280.webp": 301444,
+      "ferme-ouverture-1920.webp": 441182,
+      "ferme-ouverture-mobile-640.webp": 241524,
+      "ferme-ouverture-mobile-1080.webp": 308562
+    },
+    "media": "c.media({ nom: 'ferme-ouverture', alt: \"Le vieux pont de bois au-dessus de la rivière, sous les arbres\", cadrage: '57% 36%', cadrageMobile: '50% 30%', sizes: '100vw', priorite: true })",
+    "photo_du_lieu": true
+  },
+  "ferme-bueno": {
+    "nom": "ferme-bueno",
+    "source": "recu/site/jeune-chevreau-bandage-autour.jpg",
+    "role": "portrait",
+    "alt": "Bueno, le chevreau au bandage rose sur la patte",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "e7e364082a67378a",
+    "ratio": "4:5",
+    "largeurs": [
+      480,
+      640,
+      784
+    ],
+    "mobile": null,
+    "cadrage": "38% 40%",
+    "sujet": {
+      "x": 0.1,
+      "y": 7.7,
+      "l": 90,
+      "h": 85.3
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.11,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.06,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.02,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 125,
+      "width": 1500,
+      "height": 1875,
+      "source": [
+        1500,
+        2000
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "ferme-bueno-480.webp",
+      "ferme-bueno-640.webp",
+      "ferme-bueno-784.webp"
+    ],
+    "poids": {
+      "ferme-bueno-480.webp": 60730,
+      "ferme-bueno-640.webp": 97282,
+      "ferme-bueno-784.webp": 137314
+    },
+    "media": "c.media({ nom: 'ferme-bueno', alt: \"Bueno, le chevreau au bandage rose sur la patte\", cadrage: '38% 40%', sizes: '(max-width: 760px) 100vw, 40vw', ratio: '4 / 5' })"
+  },
+  "lieu-chemin": {
+    "nom": "lieu-chemin",
+    "source": "recu/site/chemin-longeant-enclos-chevres.jpg",
+    "role": "galerie",
+    "alt": "Le chemin qui longe l'enclos des chèvres",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "8bedd42703018ddd",
+    "ratio": "4:3",
+    "largeurs": [
+      480,
+      640,
+      960
+    ],
+    "mobile": null,
+    "cadrage": "49% 33%",
+    "sujet": {
+      "x": 30.9,
+      "y": 20.6,
+      "l": 36.8,
+      "h": 25
+    },
+    "zones_calmes": [
+      {
+        "cote": "droite",
+        "score": 0.28,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.28,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.25,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.24,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 2000,
+      "height": 1500,
+      "source": [
+        2000,
+        1500
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "lieu-chemin-480.webp",
+      "lieu-chemin-640.webp",
+      "lieu-chemin-960.webp"
+    ],
+    "poids": {
+      "lieu-chemin-480.webp": 68850,
+      "lieu-chemin-640.webp": 128280,
+      "lieu-chemin-960.webp": 287126
+    },
+    "media": "c.media({ nom: 'lieu-chemin', alt: \"Le chemin qui longe l'enclos des chèvres\", cadrage: '49% 33%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '4 / 3' })",
+    "photo_du_lieu": true
+  },
+  "lieu-boxes": {
+    "nom": "lieu-boxes",
+    "source": "recu/site/boxes-chevres-sont-installes.jpg",
+    "role": "galerie",
+    "alt": "Les boxes des chèvres, en bois, au bord du petit bois",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "415fd04e8a9fe6cd",
+    "ratio": "4:3",
+    "largeurs": [
+      480,
+      640,
+      960
+    ],
+    "mobile": null,
+    "cadrage": "51% 40%",
+    "sujet": {
+      "x": 29.4,
+      "y": 29.4,
+      "l": 39.7,
+      "h": 22.1
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.28,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.21,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.21,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.2,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 2000,
+      "height": 1500,
+      "source": [
+        2000,
+        1500
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "lieu-boxes-480.webp",
+      "lieu-boxes-640.webp",
+      "lieu-boxes-960.webp"
+    ],
+    "poids": {
+      "lieu-boxes-480.webp": 37148,
+      "lieu-boxes-640.webp": 67028,
+      "lieu-boxes-960.webp": 152382
+    },
+    "media": "c.media({ nom: 'lieu-boxes', alt: \"Les boxes des chèvres, en bois, au bord du petit bois\", cadrage: '51% 40%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '4 / 3' })",
+    "photo_du_lieu": true
+  },
+  "lieu-prairie": {
+    "nom": "lieu-prairie",
+    "source": "recu/site/nouvelle-prairie-cloturee-amenagee.jpg",
+    "role": "galerie",
+    "alt": "La nouvelle prairie clôturée, vue depuis le chemin",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "5843d9d886714ef4",
+    "ratio": "4:3",
+    "largeurs": [
+      480,
+      640,
+      960
+    ],
+    "mobile": null,
+    "cadrage": "56% 43%",
+    "sujet": {
+      "x": 29.4,
+      "y": 29.4,
+      "l": 63.2,
+      "h": 27.9
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.25,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.24,
+        "ton": "sombre"
+      },
+      {
+        "cote": "haut",
+        "score": 0.18,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.14,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 2000,
+      "height": 1500,
+      "source": [
+        2000,
+        1500
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "lieu-prairie-480.webp",
+      "lieu-prairie-640.webp",
+      "lieu-prairie-960.webp"
+    ],
+    "poids": {
+      "lieu-prairie-480.webp": 72224,
+      "lieu-prairie-640.webp": 131054,
+      "lieu-prairie-960.webp": 295898
+    },
+    "media": "c.media({ nom: 'lieu-prairie', alt: \"La nouvelle prairie clôturée, vue depuis le chemin\", cadrage: '56% 43%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '4 / 3' })",
+    "photo_du_lieu": true
+  },
+  "lieu-piquenique": {
+    "nom": "lieu-piquenique",
+    "source": "recu/site/espace-pique-nique-amenage.jpg",
+    "role": "galerie",
+    "alt": "L'espace pique-nique et ses tables, au bord de l'enclos",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "1561180941f70ae8",
+    "ratio": "4:3",
+    "largeurs": [
+      480,
+      640,
+      960
+    ],
+    "mobile": null,
+    "cadrage": "62% 38%",
+    "sujet": {
+      "x": 36.8,
+      "y": 25,
+      "l": 55.9,
+      "h": 25
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.34,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.33,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.31,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.17,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 2000,
+      "height": 1500,
+      "source": [
+        2000,
+        1500
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "lieu-piquenique-480.webp",
+      "lieu-piquenique-640.webp",
+      "lieu-piquenique-960.webp"
+    ],
+    "poids": {
+      "lieu-piquenique-480.webp": 55284,
+      "lieu-piquenique-640.webp": 104368,
+      "lieu-piquenique-960.webp": 243600
+    },
+    "media": "c.media({ nom: 'lieu-piquenique', alt: \"L'espace pique-nique et ses tables, au bord de l'enclos\", cadrage: '62% 38%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '4 / 3' })",
+    "photo_du_lieu": true
+  },
+  "lieu-chevaux": {
+    "nom": "lieu-chevaux",
+    "source": "recu/site/deux-chevaux-profitent-herbe.jpg",
+    "role": "galerie",
+    "alt": "Deux chevaux broutent l'herbe de la prairie",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "bb8d470bf5af42f8",
+    "ratio": "4:3",
+    "largeurs": [
+      480,
+      640,
+      960
+    ],
+    "mobile": null,
+    "cadrage": "41% 50%",
+    "sujet": {
+      "x": 12.3,
+      "y": 35.6,
+      "l": 57.5,
+      "h": 31.1
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.48,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.35,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.34,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.27,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 238,
+      "width": 1200,
+      "height": 900,
+      "source": [
+        1200,
+        1600
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "lieu-chevaux-480.webp",
+      "lieu-chevaux-640.webp",
+      "lieu-chevaux-960.webp"
+    ],
+    "poids": {
+      "lieu-chevaux-480.webp": 57516,
+      "lieu-chevaux-640.webp": 97318,
+      "lieu-chevaux-960.webp": 178206
+    },
+    "media": "c.media({ nom: 'lieu-chevaux', alt: \"Deux chevaux broutent l'herbe de la prairie\", cadrage: '41% 50%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '4 / 3' })"
+  },
+  "lieu-poules": {
+    "nom": "lieu-poules",
+    "source": "recu/site/animaux-4.jpg",
+    "role": "galerie",
+    "alt": "Trois poules dans les hautes herbes",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "493372784f959e3b",
+    "ratio": "4:3",
+    "largeurs": [
+      480,
+      640,
+      960
+    ],
+    "mobile": null,
+    "cadrage": "50% 45%",
+    "sujet": {
+      "x": 16.9,
+      "y": 14.8,
+      "l": 74.2,
+      "h": 85.2
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.11,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.1,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.05,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 2000,
+      "height": 1500,
+      "source": [
+        2000,
+        1500
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "lieu-poules-480.webp",
+      "lieu-poules-640.webp",
+      "lieu-poules-960.webp"
+    ],
+    "poids": {
+      "lieu-poules-480.webp": 67896,
+      "lieu-poules-640.webp": 117262,
+      "lieu-poules-960.webp": 232390
+    },
+    "media": "c.media({ nom: 'lieu-poules', alt: \"Trois poules dans les hautes herbes\", cadrage: '50% 45%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '4 / 3' })"
+  },
+  "ferme-poney": {
+    "nom": "ferme-poney",
+    "source": "recu/site/animaux.jpg",
+    "role": "galerie",
+    "alt": "Un poney alezan à crinière blonde derrière le grillage",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "2f0c1358b62aa1ab",
+    "ratio": "4:3",
+    "largeurs": [
+      480,
+      640,
+      960
+    ],
+    "mobile": null,
+    "cadrage": "48% 43%",
+    "sujet": {
+      "x": 24.7,
+      "y": 1.5,
+      "l": 61.2,
+      "h": 98.2
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0.12,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.05,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.01,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.01,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 2000,
+      "height": 1500,
+      "source": [
+        2000,
+        1500
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "ferme-poney-480.webp",
+      "ferme-poney-640.webp",
+      "ferme-poney-960.webp"
+    ],
+    "poids": {
+      "ferme-poney-480.webp": 51202,
+      "ferme-poney-640.webp": 87480,
+      "ferme-poney-960.webp": 181454
+    },
+    "media": "c.media({ nom: 'ferme-poney', alt: \"Un poney alezan à crinière blonde derrière le grillage\", cadrage: '48% 43%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '4 / 3' })"
+  },
+  "ferme-chevres": {
+    "nom": "ferme-chevres",
+    "source": "recu/site/animaux-3.jpg",
+    "role": "galerie",
+    "alt": "Deux chèvres curieuses à la porte de leur abri",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "9acdf65f1dac77af",
+    "ratio": "4:3",
+    "largeurs": [
+      480,
+      640,
+      960
+    ],
+    "mobile": null,
+    "cadrage": "44% 52%",
+    "sujet": {
+      "x": 2.6,
+      "y": 39.6,
+      "l": 96.6,
+      "h": 37.7
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.21,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.19,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.14,
+        "ton": "sombre"
+      },
+      {
+        "cote": "bas",
+        "score": 0.1,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 2000,
+      "height": 1500,
+      "source": [
+        2000,
+        1500
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "ferme-chevres-480.webp",
+      "ferme-chevres-640.webp",
+      "ferme-chevres-960.webp"
+    ],
+    "poids": {
+      "ferme-chevres-480.webp": 47602,
+      "ferme-chevres-640.webp": 80040,
+      "ferme-chevres-960.webp": 149502
+    },
+    "media": "c.media({ nom: 'ferme-chevres', alt: \"Deux chèvres curieuses à la porte de leur abri\", cadrage: '44% 52%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '4 / 3' })"
+  },
+  "soutien-prairie": {
+    "nom": "soutien-prairie",
+    "source": "recu/site/entretien-prairie-petit-tracteur.jpg",
+    "role": "vignette",
+    "alt": "Entretien de la prairie au petit tracteur et à l'épandeur",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "d560131f4deeac25",
+    "ratio": "3:2",
+    "largeurs": [
+      480,
+      640,
+      1280
+    ],
+    "mobile": null,
+    "cadrage": "37% 36%",
+    "sujet": {
+      "x": 22,
+      "y": 18.9,
+      "l": 29.3,
+      "h": 57.4
+    },
+    "zones_calmes": [
+      {
+        "cote": "droite",
+        "score": 0.23,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.23,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.15,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.12,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1747,
+      "height": 1165,
+      "source": [
+        1747,
+        1268
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "soutien-prairie-480.webp",
+      "soutien-prairie-640.webp",
+      "soutien-prairie-1280.webp"
+    ],
+    "poids": {
+      "soutien-prairie-480.webp": 46688,
+      "soutien-prairie-640.webp": 75318,
+      "soutien-prairie-1280.webp": 225268
+    },
+    "media": "c.media({ nom: 'soutien-prairie', alt: \"Entretien de la prairie au petit tracteur et à l'épandeur\", cadrage: '37% 36%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '3 / 2' })"
+  },
+  "soutien-veto": {
+    "nom": "soutien-veto",
+    "source": "recu/site/veterinaire-examine-ane-lors.jpg",
+    "role": "vignette",
+    "alt": "Le vétérinaire examine un âne près de la clôture",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "068dad0491143ffd",
+    "ratio": "3:2",
+    "largeurs": [
+      480,
+      640,
+      1280
+    ],
+    "mobile": null,
+    "cadrage": "25% 39%",
+    "sujet": {
+      "x": 10.8,
+      "y": 18.2,
+      "l": 31.6,
+      "h": 81.8
+    },
+    "zones_calmes": [
+      {
+        "cote": "droite",
+        "score": 0.2,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.18,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.15,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.07,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 23,
+      "width": 2000,
+      "height": 1333,
+      "source": [
+        2000,
+        1500
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "soutien-veto-480.webp",
+      "soutien-veto-640.webp",
+      "soutien-veto-1280.webp"
+    ],
+    "poids": {
+      "soutien-veto-480.webp": 43822,
+      "soutien-veto-640.webp": 80830,
+      "soutien-veto-1280.webp": 270920
+    },
+    "media": "c.media({ nom: 'soutien-veto', alt: \"Le vétérinaire examine un âne près de la clôture\", cadrage: '25% 39%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '3 / 2' })"
+  },
+  "soutien-amenagement": {
+    "nom": "soutien-amenagement",
+    "source": "recu/site/deux-personnes-amenagent-espace.png",
+    "role": "vignette",
+    "alt": "Deux bénévoles posent une clôture dans le sous-bois",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "eb3139acf8a0b129",
+    "ratio": "3:2",
+    "largeurs": [
+      480,
+      640,
+      1280
+    ],
+    "mobile": null,
+    "cadrage": "53% 47%",
+    "sujet": {
+      "x": 13.1,
+      "y": 25.2,
+      "l": 79.4,
+      "h": 74.7
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.24,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.08,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.06,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.04,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 185,
+      "width": 2000,
+      "height": 1333,
+      "source": [
+        2000,
+        1666
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "soutien-amenagement-480.webp",
+      "soutien-amenagement-640.webp",
+      "soutien-amenagement-1280.webp"
+    ],
+    "poids": {
+      "soutien-amenagement-480.webp": 48880,
+      "soutien-amenagement-640.webp": 83338,
+      "soutien-amenagement-1280.webp": 241986
+    },
+    "media": "c.media({ nom: 'soutien-amenagement', alt: \"Deux bénévoles posent une clôture dans le sous-bois\", cadrage: '53% 47%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '3 / 2' })"
+  },
+  "contact-ouverture": {
+    "nom": "contact-ouverture",
+    "source": "recu/site/tiffany-responsable-ferme-aupres.jpg",
+    "role": "ouverture",
+    "alt": "Tiffany, accroupie près du poney blanc, sourit",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "eeed62674cde8bb9",
+    "ratio": "4:5",
+    "largeurs": [
+      640,
+      1280
+    ],
+    "mobile": null,
+    "cadrage": "32% 26%",
+    "sujet": {
+      "x": 12.3,
+      "y": 8,
+      "l": 38.9,
+      "h": 41.2
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.28,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.25,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.19,
+        "ton": "sombre"
+      },
+      {
+        "cote": "haut",
+        "score": 0.1,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1200,
+      "height": 1500,
+      "source": [
+        1200,
+        1600
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "sans 1920 px (source de 1200 px de large après recadrage) : agrandie par le navigateur sur les très grands écrans",
+      "agrandie 1,07 fois (source de 1200 px après recadrage)"
+    ],
+    "fichiers": [
+      "contact-ouverture-640.webp",
+      "contact-ouverture-1280.webp"
+    ],
+    "poids": {
+      "contact-ouverture-640.webp": 122222,
+      "contact-ouverture-1280.webp": 260336
+    },
+    "media": "c.media({ nom: 'contact-ouverture', alt: \"Tiffany, accroupie près du poney blanc, sourit\", cadrage: '32% 26%', sizes: '100vw', priorite: true })"
+  },
+  "introuvable": {
+    "nom": "introuvable",
+    "source": "recu/site/petite-fille-partage-moment.jpg",
+    "role": "404",
+    "alt": "Une fillette lit, assise contre un arbre, un chevreau couché contre elle",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "9650668f3a581ee2",
+    "ratio": "4:5",
+    "largeurs": [
+      640,
+      1280,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "56% 34%",
+    "sujet": {
+      "x": 31,
+      "y": 12.1,
+      "l": 67.6,
+      "h": 58.1
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.3,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.26,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.07,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.06,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1500,
+      "height": 1875,
+      "source": [
+        1500,
+        2000
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,07 fois (source de 1500 px après recadrage)"
+    ],
+    "fichiers": [
+      "introuvable-640.webp",
+      "introuvable-1280.webp",
+      "introuvable-1600.webp"
+    ],
+    "poids": {
+      "introuvable-640.webp": 125616,
+      "introuvable-1280.webp": 280282,
+      "introuvable-1600.webp": 286054
+    },
+    "media": "c.media({ nom: 'introuvable', alt: \"Une fillette lit, assise contre un arbre, un chevreau couché contre elle\", cadrage: '56% 34%', sizes: '100vw', ratio: '4 / 5' })"
+  }
+}

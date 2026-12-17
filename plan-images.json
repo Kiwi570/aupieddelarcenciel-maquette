@@ -1,0 +1,389 @@
+[
+ {
+  "source": "recu/site/logo-s-b-pied-2.png",
+  "nom": "logo-arc",
+  "role": "logo",
+  "alt": ""
+ },
+ {
+  "source": "recu/site/signature-tiffany-responsable-asbl.png",
+  "nom": "signature-tiffany",
+  "role": "logo-client",
+  "alt": "Signature de Tiffany"
+ },
+ {
+  "source": "recu/site/jeune-enfant-tient-affectueusement.jpg",
+  "nom": "ouverture",
+  "role": "ouverture",
+  "ratio": "4:5",
+  "mobile": false,
+  "alt": "Un garçon tout sourire tient deux canetons dans ses bras",
+  "beaute": 4,
+  "photo_du_lieu": true,
+  "page": "accueil",
+  "zone_texte": "gauche"
+ },
+ {
+  "source": "recu/site/entree-ferme-pedagogique-pied.jpg",
+  "nom": "halte-entree",
+  "role": "vignette",
+  "ratio": "4:3",
+  "mobile": false,
+  "alt": "Le panneau d'accueil de la ferme au bord du chemin, avec les portraits de Lipton, Bueno, Ralph et Ginny",
+  "beaute": 3,
+  "photo_du_lieu": true
+ },
+ {
+  "source": "recu/site/petit-pont-bois-dessus.jpg",
+  "nom": "halte-pont",
+  "role": "vignette",
+  "ratio": "4:3",
+  "mobile": false,
+  "alt": "Le vieux pont de bois qui enjambe la rivière, entre les arbres",
+  "beaute": 3,
+  "photo_du_lieu": true
+ },
+ {
+  "source": "recu/site/animaux-5.jpg",
+  "nom": "halte-chevres",
+  "role": "vignette",
+  "ratio": "4:3",
+  "mobile": false,
+  "alt": "Un groupe de chèvres devant leurs abris en bois",
+  "beaute": 3
+ },
+ {
+  "source": "recu/site/deux-anes-ombre-leur.jpg",
+  "nom": "halte-anes",
+  "role": "vignette",
+  "ratio": "4:3",
+  "mobile": false,
+  "alt": "Deux ânes à l'ombre de leur abri",
+  "beaute": 3
+ },
+ {
+  "source": "recu/site/animaux-2.jpg",
+  "nom": "halte-poneys",
+  "role": "vignette",
+  "ratio": "4:3",
+  "mobile": false,
+  "alt": "Un poney blanc à longue crinière dans son enclos",
+  "beaute": 3
+ },
+ {
+  "source": "recu/site/animaux-8.jpg",
+  "nom": "halte-cochons",
+  "role": "vignette",
+  "ratio": "4:3",
+  "mobile": false,
+  "alt": "Les deux cochons, l'un rose et l'autre noir, dans la paille",
+  "beaute": 3
+ },
+ {
+  "source": "recu/site/enfant-brosse-criniere-poney.jpg",
+  "nom": "stage-brossage",
+  "role": "carte-service",
+  "ratio": "4:5",
+  "mobile": false,
+  "alt": "Un garçon brosse la crinière d'un poney",
+  "beaute": 3
+ },
+ {
+  "source": "recu/site/deux-poules-observees-pres.jpg",
+  "nom": "stage-poules",
+  "role": "carte-service",
+  "ratio": "4:5",
+  "mobile": false,
+  "alt": "Deux poules picorent tout près des pieds des enfants",
+  "beaute": 3
+ },
+ {
+  "source": "recu/site/petit-groupe-enfants-promenent.jpg",
+  "nom": "stage-chevres",
+  "role": "carte-service",
+  "ratio": "4:5",
+  "mobile": false,
+  "alt": "Un petit groupe d'enfants promène des chèvres sur le chemin",
+  "beaute": 3
+ },
+ {
+  "source": "recu/site/deux-enfants-participent-nettoyage.jpg",
+  "nom": "stage-nettoyage",
+  "role": "carte-service",
+  "ratio": "4:5",
+  "mobile": false,
+  "alt": "Deux enfants nettoient une parcelle avec une brouette",
+  "beaute": 3
+ },
+ {
+  "source": "recu/site/deux-enfants-partent-bientot.jpg",
+  "nom": "stage-balade",
+  "role": "carte-service",
+  "ratio": "4:5",
+  "mobile": false,
+  "alt": "Deux enfants à poney, prêts pour la balade",
+  "beaute": 3
+ },
+ {
+  "source": "recu/site/enfant-partage-moment-complicite.jpg",
+  "nom": "stage-soins",
+  "role": "carte-service",
+  "ratio": "4:5",
+  "mobile": false,
+  "alt": "Une enfant accroupie près d'un chevreau",
+  "beaute": 3
+ },
+ {
+  "source": "recu/site/duree-environ-45-minutes.png",
+  "nom": "activite-biberon",
+  "role": "carte-service",
+  "ratio": "4:5",
+  "mobile": false,
+  "alt": "Un chevreau au bandage rose boit au biberon",
+  "beaute": 3
+ },
+ {
+  "source": "recu/site/duree-demande-reservation.png",
+  "nom": "activite-poneys",
+  "role": "carte-service",
+  "ratio": "4:5",
+  "mobile": false,
+  "alt": "Des enfants casqués à poney sur un chemin de sous-bois",
+  "beaute": 3
+ },
+ {
+  "source": "recu/site/animaux-6.jpg",
+  "nom": "activite-anes",
+  "role": "carte-service",
+  "ratio": "4:5",
+  "mobile": false,
+  "alt": "Un âne au pelage brun broute derrière la clôture",
+  "beaute": 3
+ },
+ {
+  "source": "recu/grok/anniversaire-gateau.jpg",
+  "nom": "grok/anniversaire-gateau",
+  "role": "carte-service",
+  "ratio": "4:5",
+  "mobile": false,
+  "alt": "Un gâteau d'anniversaire maison aux bougies allumées, sur une table en bois sous les arbres",
+  "beaute": 4,
+  "page": "activites",
+  "emplacement": "Carte « Anniversaire à la ferme » (accueil et page Activités)",
+  "priorite": "Indispensable",
+  "consigne_scene": "A homemade birthday sponge cake with a few lit candles on a weathered wooden picnic table outdoors, paper bunting and a few balloons softly out of focus behind, under green trees, eye-level close-up, no people"
+ },
+ {
+  "source": "recu/site/tiffany-responsable-ferme-aupres.jpg",
+  "nom": "tiffany",
+  "role": "portrait",
+  "ratio": "4:5",
+  "mobile": false,
+  "alt": "Tiffany, accroupie près du poney blanc, sourit",
+  "beaute": 4
+ },
+ {
+  "source": "recu/site/tracteur-apporte-ballots-foin.jpg",
+  "nom": "soutien-foin",
+  "role": "vignette",
+  "ratio": "3:2",
+  "mobile": false,
+  "alt": "Un petit tracteur rouge apporte les ballots de foin",
+  "beaute": 3
+ },
+ {
+  "source": "recu/site/contact-acces-site-2027.jpg",
+  "nom": "appel-calin",
+  "role": "section-fond",
+  "mobile": "4:5",
+  "alt": "Câlin à un poney couché, un chat noir tout près",
+  "beaute": 4,
+  "zone_texte": "gauche"
+ },
+ {
+  "source": "recu/site/enfant-pret-partir-balade.jpg",
+  "nom": "stages-ouverture",
+  "role": "ouverture",
+  "ratio": "3:2",
+  "mobile": "4:5",
+  "alt": "Un enfant casqué sur un poney, tenu par une animatrice souriante, prêt pour la balade",
+  "beaute": 3,
+  "photo_du_lieu": true,
+  "page": "stages"
+ },
+ {
+  "source": "recu/site/enfants-brossant-ane-stage.jpg",
+  "nom": "stages-ane",
+  "role": "vignette",
+  "ratio": "4:5",
+  "mobile": false,
+  "alt": "Des enfants brossent un âne devant l'écurie pendant un stage",
+  "beaute": 3
+ },
+ {
+  "source": "recu/grok/bottes-enfant.jpg",
+  "nom": "grok/bottes-enfant",
+  "role": "vignette",
+  "ratio": "4:5",
+  "mobile": false,
+  "alt": "Une paire de petites bottes en caoutchouc posée dans l'herbe",
+  "beaute": 4,
+  "page": "stages",
+  "emplacement": "Visuel à côté du formulaire de pré-inscription aux stages",
+  "priorite": "Conseillée",
+  "consigne_scene": "A pair of small yellow rubber rain boots, toddler size, standing on short green grass with morning dew, a folded red cotton bandana beside them, eye-level close-up, nobody in the frame"
+ },
+ {
+  "source": "recu/site/animaux-7.jpg",
+  "nom": "activites-ouverture",
+  "role": "ouverture",
+  "ratio": "4:5",
+  "mobile": false,
+  "alt": "Un chevreau blanc couché dans le foin regarde l'objectif",
+  "beaute": 4,
+  "page": "activites"
+ },
+ {
+  "source": "recu/site/petit-pont-bois-dessus.jpg",
+  "nom": "ferme-ouverture",
+  "role": "ouverture",
+  "ratio": "16:9",
+  "mobile": "9:16",
+  "alt": "Le vieux pont de bois au-dessus de la rivière, sous les arbres",
+  "beaute": 3,
+  "photo_du_lieu": true,
+  "page": "la-ferme",
+  "zone_texte": "bas"
+ },
+ {
+  "source": "recu/site/jeune-chevreau-bandage-autour.jpg",
+  "nom": "ferme-bueno",
+  "role": "portrait",
+  "ratio": "4:5",
+  "mobile": false,
+  "alt": "Bueno, le chevreau au bandage rose sur la patte",
+  "beaute": 4
+ },
+ {
+  "source": "recu/site/chemin-longeant-enclos-chevres.jpg",
+  "nom": "lieu-chemin",
+  "role": "galerie",
+  "ratio": "4:3",
+  "mobile": false,
+  "alt": "Le chemin qui longe l'enclos des chèvres",
+  "beaute": 3,
+  "photo_du_lieu": true
+ },
+ {
+  "source": "recu/site/boxes-chevres-sont-installes.jpg",
+  "nom": "lieu-boxes",
+  "role": "galerie",
+  "ratio": "4:3",
+  "mobile": false,
+  "alt": "Les boxes des chèvres, en bois, au bord du petit bois",
+  "beaute": 3,
+  "photo_du_lieu": true
+ },
+ {
+  "source": "recu/site/nouvelle-prairie-cloturee-amenagee.jpg",
+  "nom": "lieu-prairie",
+  "role": "galerie",
+  "ratio": "4:3",
+  "mobile": false,
+  "alt": "La nouvelle prairie clôturée, vue depuis le chemin",
+  "beaute": 3,
+  "photo_du_lieu": true
+ },
+ {
+  "source": "recu/site/espace-pique-nique-amenage.jpg",
+  "nom": "lieu-piquenique",
+  "role": "galerie",
+  "ratio": "4:3",
+  "mobile": false,
+  "alt": "L'espace pique-nique et ses tables, au bord de l'enclos",
+  "beaute": 3,
+  "photo_du_lieu": true
+ },
+ {
+  "source": "recu/site/deux-chevaux-profitent-herbe.jpg",
+  "nom": "lieu-chevaux",
+  "role": "galerie",
+  "ratio": "4:3",
+  "mobile": false,
+  "alt": "Deux chevaux broutent l'herbe de la prairie",
+  "beaute": 3
+ },
+ {
+  "source": "recu/site/animaux-4.jpg",
+  "nom": "lieu-poules",
+  "role": "galerie",
+  "ratio": "4:3",
+  "mobile": false,
+  "alt": "Trois poules dans les hautes herbes",
+  "beaute": 3
+ },
+ {
+  "source": "recu/site/animaux.jpg",
+  "nom": "ferme-poney",
+  "role": "galerie",
+  "ratio": "4:3",
+  "mobile": false,
+  "alt": "Un poney alezan à crinière blonde derrière le grillage",
+  "beaute": 3
+ },
+ {
+  "source": "recu/site/animaux-3.jpg",
+  "nom": "ferme-chevres",
+  "role": "galerie",
+  "ratio": "4:3",
+  "mobile": false,
+  "alt": "Deux chèvres curieuses à la porte de leur abri",
+  "beaute": 3
+ },
+ {
+  "source": "recu/site/entretien-prairie-petit-tracteur.jpg",
+  "nom": "soutien-prairie",
+  "role": "vignette",
+  "ratio": "3:2",
+  "mobile": false,
+  "alt": "Entretien de la prairie au petit tracteur et à l'épandeur",
+  "beaute": 3
+ },
+ {
+  "source": "recu/site/veterinaire-examine-ane-lors.jpg",
+  "nom": "soutien-veto",
+  "role": "vignette",
+  "ratio": "3:2",
+  "mobile": false,
+  "alt": "Le vétérinaire examine un âne près de la clôture",
+  "beaute": 3
+ },
+ {
+  "source": "recu/site/deux-personnes-amenagent-espace.png",
+  "nom": "soutien-amenagement",
+  "role": "vignette",
+  "ratio": "3:2",
+  "mobile": false,
+  "alt": "Deux bénévoles posent une clôture dans le sous-bois",
+  "beaute": 3
+ },
+ {
+  "source": "recu/site/tiffany-responsable-ferme-aupres.jpg",
+  "nom": "contact-ouverture",
+  "role": "ouverture",
+  "ratio": "4:5",
+  "mobile": false,
+  "alt": "Tiffany, accroupie près du poney blanc, sourit",
+  "beaute": 4,
+  "page": "contact"
+ },
+ {
+  "source": "recu/site/petite-fille-partage-moment.jpg",
+  "nom": "introuvable",
+  "role": "404",
+  "ratio": "4:5",
+  "mobile": false,
+  "alt": "Une fillette lit, assise contre un arbre, un chevreau couché contre elle",
+  "beaute": 4
+ }
+]

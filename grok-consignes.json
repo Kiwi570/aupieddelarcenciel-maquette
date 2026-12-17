@@ -1,0 +1,34 @@
+{
+  "client": "Au Pied de l'Arc-en-Ciel",
+  "activite": "animaux",
+  "direction": "Le sentier",
+  "date": "2026-12-17T13:12:35.492Z",
+  "images": [
+    {
+      "nom": "grok/anniversaire-gateau",
+      "fichier": "anniversaire-gateau.jpg",
+      "page": "activites",
+      "emplacement": "Carte « Anniversaire à la ferme » (accueil et page Activités)",
+      "role": "carte-service",
+      "format": "4:5",
+      "grok": "784×1168",
+      "priorite": "Indispensable",
+      "gabarit": "scene-metier",
+      "pieges": [],
+      "consigne": "A homemade birthday sponge cake with a few lit candles on a weathered wooden picnic table outdoors, paper bunting and a few balloons softly out of focus behind, under green trees, eye-level close-up, no people. Vertical composition, aspect ratio 4:5, main subject well inside the central area with generous margins on every side, so the image can be cropped. Documentary-style natural photograph, camera placed close to the ground at an animal's eye level, a bright, gentle spring morning in a green valley, simple and joyful, natural and unstaged mood, palette of fresh meadow greens, warm straw yellow, a touch of barn red, soft cream light, soft low morning sunlight with gentle dappled shade, tactile weathered wood, straw, cotton bunting, grass with morning dew, set in a quiet grassy spot under trees on late spring, gentle 35mm film grain, shallow depth of field, calm and inviting, realistic. No animals unless the plan names a generic one, never the client's own animals, no dead animal, no weapon, no cage, no leash held by a visible person, no recognizable person. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "grok/bottes-enfant",
+      "fichier": "bottes-enfant.jpg",
+      "page": "stages",
+      "emplacement": "Visuel à côté du formulaire de pré-inscription aux stages",
+      "role": "vignette",
+      "format": "4:5",
+      "grok": "784×1168",
+      "priorite": "Conseillée",
+      "gabarit": "scene-metier",
+      "pieges": [],
+      "consigne": "A pair of small yellow rubber rain boots, toddler size, standing on short green grass with morning dew, a folded red cotton bandana beside them, eye-level close-up, nobody in the frame. Vertical composition, aspect ratio 4:5, main subject well inside the central area with generous margins on every side, so the image can be cropped. Documentary-style natural photograph, camera placed close to the ground at an animal's eye level, a bright, gentle spring morning in a green valley, simple and joyful, natural and unstaged mood, palette of fresh meadow greens, warm straw yellow, a touch of barn red, soft cream light, soft low morning sunlight with gentle dappled shade, tactile weathered wood, straw, cotton bunting, grass with morning dew, set in a quiet grassy spot under trees on late spring, gentle 35mm film grain, shallow depth of field, calm and inviting, realistic. No animals unless the plan names a generic one, never the client's own animals, no dead animal, no weapon, no cage, no leash held by a visible person, no recognizable person. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    }
+  ]
+}

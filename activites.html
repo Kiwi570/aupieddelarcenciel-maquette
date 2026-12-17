@@ -1,0 +1,245 @@
+<!doctype html>
+<html lang="fr" data-v="1">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Activités : biberons, balades et anniversaires à la ferme</title>
+<meta name="description" content="Biberonner un chevreau (30 €, environ 45 min, dès décembre), balades avec les poneys ou les ânes, anniversaire à la ferme, sur réservation.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://aupieddelarcenciel-maquette.vercel.app/activites">
+<style>:root{--fond:#F1F5E6;--texte:#1F3B2D;--voile-fond:#1F3B2D;--ouverture-fond:#1F3B2D;--menu-fond:#1F3B2D}:root { --entete-h: 72px; --barres-h: 0px; } html { background: var(--fond); color: var(--texte); scrollbar-gutter: stable; } body { margin: 0; background: var(--fond); } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime] { opacity: 0; } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime].vu { opacity: 1; } [data-voile] { position: fixed; inset: 0; z-index: 900; background: var(--voile-fond); transform: translateY(100%); visibility: hidden; pointer-events: none; } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) [data-voile] { transform: none; visibility: visible; } html.secours [data-voile] { visibility: hidden !important; } .ouverture-panneau { position: fixed; inset: 0; z-index: 850; display: none; place-content: center; justify-items: center; background: var(--ouverture-fond, var(--voile-fond)); color: var(--fond); text-align: center; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) .ouverture-panneau { display: grid; } html.defilement-bloque, html.defilement-bloque body, html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie), html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) body, html[data-arrivee="voile"]:not(.voile-leve):not(.secours), html[data-arrivee="voile"]:not(.voile-leve):not(.secours) body { overflow: hidden; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) { background-color: var(--ouverture-fond, var(--voile-fond)); } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) { background-color: var(--voile-fond); }</style>
+<script>(function () {
+var d = document.documentElement, ss = null, ls = null;
+try { ss = window.sessionStorage; ls = window.localStorage; } catch (e) {}
+d.classList.add('js');
+var nav = performance.getEntriesByType ? performance.getEntriesByType('navigation')[0] : null;
+var type = nav ? nav.type : 'navigate';
+var depart = null;
+try { depart = JSON.parse(ss.getItem('socle:depart') || 'null'); ss.removeItem('socle:depart'); } catch (e) {}
+if (depart && !(Date.now() - depart.t < 15000)) depart = null;
+var mode = type === 'back_forward' ? 'retour' : type === 'reload' ? 'intro' : depart ? 'voile' : 'intro';
+d.setAttribute('data-arrivee', mode);
+if (mode === 'voile' && depart.couleur) d.style.setProperty('--voile-fond', depart.couleur);
+if (type === 'reload' && 'scrollRestoration' in history) {
+history.scrollRestoration = 'manual';
+}
+try {
+var choisie = ls && ls.getItem('socle:langue');
+var langue = (d.lang || '').slice(0, 2);
+if (choisie && choisie !== langue && type === 'navigate' && !depart) {
+var alt = document.querySelector('link[rel="alternate"][hreflang="' + choisie + '"]');
+if (alt) location.replace(new URL(alt.href).pathname + location.search + location.hash);
+}
+} catch (e) {}
+setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('secours'); }, 2000);
+})();</script>
+<link rel="preload" href="/assets/fonts/bricolage-grotesque.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/css/socle.css?v=1">
+<link rel="stylesheet" href="/assets/css/site.css?v=1">
+<style>@font-face{font-family:'Bricolage Grotesque';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'DM Sans';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Bricolage secours';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'DM secours';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}</style>
+<link rel="modulepreload" href="/assets/js/site.js?v=1">
+<link rel="modulepreload" href="/assets/js/socle/index.js?v=1">
+<script src="/assets/vendor/gsap.min.js" defer></script>
+<script src="/assets/vendor/ScrollTrigger.min.js" defer></script>
+<script src="/assets/vendor/SplitText.min.js" defer></script>
+<script type="module" src="/assets/js/site.js?v=1"></script>
+<meta name="theme-color" content="#F1F5E6">
+<link rel="icon" href="/assets/images/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Au Pied de l’Arc-en-Ciel">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:title" content="Activités : biberons, balades et anniversaires à la ferme">
+<meta property="og:description" content="Biberonner un chevreau (30 €, environ 45 min, dès décembre), balades avec les poneys ou les ânes, anniversaire à la ferme, sur réservation.">
+<meta property="og:url" content="https://aupieddelarcenciel-maquette.vercel.app/activites">
+<meta property="og:image" content="https://aupieddelarcenciel-maquette.vercel.app/assets/partage/activites-fr.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Un chevreau blanc couché dans le foin">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"LocalBusiness","name":"Au Pied de l’Arc-en-Ciel","description":"Ferme pédagogique (ASBL) de 3 hectares au Pinchart : stages de vacances, biberons de chevreaux, balades avec les poneys et les ânes, anniversaires.","url":"https://aupieddelarcenciel-maquette.vercel.app/","telephone":"+32496412531","email":"contact@aupieddelarcenciel.be","address":{"@type":"PostalAddress","streetAddress":"Rue des Prairies 27","postalCode":"1340","addressLocality":"Ottignies-Louvain-la-Neuve","addressCountry":"BE"}}</script>
+</head>
+<body id="haut">
+<div data-voile data-forme="vague" aria-hidden="true"><svg class="voile-vague voile-vague--haut" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true"><path d="M0 120 C 240 20 480 20 720 70 S 1200 130 1440 40 V 120 H 0 Z"/></svg><svg class="voile-vague voile-vague--bas" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true"><path d="M0 0 C 240 100 480 100 720 50 S 1200 -10 1440 80 V 0 H 0 Z"/></svg><div class="voile-contenu"><img src="/assets/images/logo-clair.svg" alt="" width="84" height="47"><span data-voile-libelle>Activités</span></div></div>
+<div class="ouverture-panneau" data-ouverture aria-hidden="true">
+  <svg class="ouverture-logo" viewBox="0 2 100 56" aria-hidden="true" data-ouverture-objet><path class="arc-bande" d="M6 52 A44 44 0 0 1 94 52" pathLength="1" stroke="#DF6761"/><path class="arc-bande" d="M12 52 A38 38 0 0 1 88 52" pathLength="1" stroke="#F49C54"/><path class="arc-bande" d="M18 52 A32 32 0 0 1 82 52" pathLength="1" stroke="#F6DE6A"/><path class="arc-bande" d="M24 52 A26 26 0 0 1 76 52" pathLength="1" stroke="#8BB17E"/><path class="arc-bande" d="M30 52 A20 20 0 0 1 70 52" pathLength="1" stroke="#6E8BB0"/><path class="arc-bande" d="M36 52 A14 14 0 0 1 64 52" pathLength="1" stroke="#9C76A5"/></svg>
+  <p class="ouverture-nom">Au Pied de l’Arc-en-Ciel</p>
+  <span class="ouverture-trait"></span>
+  <p class="ouverture-ligne">Ferme pédagogique · Ottignies-Louvain-la-Neuve</p>
+</div>
+<a class="evitement" href="#contenu">Aller au contenu</a>
+<header data-entete>
+  <div class="entete-rangee">
+    <a class="entete-logo" href="/" aria-label="Au Pied de l’Arc-en-Ciel" data-libelle="Accueil">
+      <img src="/assets/images/logo.svg" alt="" width="50" height="28"><span>Au Pied de l’Arc-en-Ciel</span>
+    </a>
+    <nav data-nav aria-label="Navigation principale">
+      <ul><li><a href="/stages" data-libelle="Stages vacances">Stages vacances</a></li><li><a href="/activites" data-libelle="Activités" aria-current="page">Activités</a></li><li><a href="/la-ferme" data-libelle="La ferme">La ferme</a></li><li><a href="/contact" data-libelle="Contact &amp; accès">Contact &amp; accès</a></li></ul>
+    </nav>
+    <div class="entete-actions">
+      <a class="bouton" href="/stages#inscription" data-libelle="Stages vacances">Demander une place</a>
+      <button type="button" data-menu-bouton aria-controls="menu" aria-expanded="false" data-libelle-ouvrir="Menu" data-libelle-fermer="Fermer"><span data-libelle-bouton>Menu</span></button>
+      <a class="menu-sansjs" href="#menu" data-menu-lien>Menu</a>
+    </div>
+  </div>
+</header>
+<script>/* Avant le premier affichage : rangées de la navigation (même règle que ajusterNav dans assets/js/socle/entete.js)
+   et hauteur réelle de l'en-tête, pour que rien ne saute quand le JavaScript du site prend la main. */
+(function () {
+  var h = document.documentElement, u = document.querySelector('[data-nav] ul'), e = document.querySelector('[data-entete]');
+  if (u) {
+    var deborde = function () { return u.scrollWidth > u.clientWidth + 1; }, c = deborde();
+    if (c && window.matchMedia('(min-width: 900px)').matches) {
+      h.classList.add('nav-deux-rangees'); c = deborde();
+      if (c) { h.classList.add('nav-deux-lignes'); var a = u.querySelector('a'); c = !a || u.getBoundingClientRect().height > a.getBoundingClientRect().height * 2.5; }
+      if (c) h.classList.remove('nav-deux-rangees', 'nav-deux-lignes');
+    }
+    if (c) h.classList.add('nav-compacte');
+  }
+  if (e) h.style.setProperty('--entete-h', Math.round(e.getBoundingClientRect().height) + 'px');
+})();</script>
+<span id="menu-ferme" aria-hidden="true"></span>
+<div id="menu" data-menu role="dialog" aria-modal="true" aria-label="Menu">
+  <p class="menu-sansjs-fermer"><a href="#menu-ferme">Fermer</a></p>
+  <ul><li style="--i:0"><a href="/" class="menu-lien" data-libelle="Accueil">Accueil</a></li><li style="--i:1"><a href="/stages" class="menu-lien" data-libelle="Stages vacances">Stages vacances</a></li><li style="--i:2"><a href="/activites" class="menu-lien" data-libelle="Activités" aria-current="page">Activités</a></li><li style="--i:3"><a href="/la-ferme" class="menu-lien" data-libelle="La ferme">La ferme</a></li><li style="--i:4"><a href="/contact" class="menu-lien" data-libelle="Contact &amp; accès">Contact &amp; accès</a></li></ul>
+  <p><a class="bouton" href="tel:+32496412531">Appeler 0496 41 25 31</a></p>
+</div>
+<main id="contenu" tabindex="-1">
+<section class="ouv-prix" id="debut">
+  <div class="ouv-texte">
+    <p class="surtitre" data-anime>Activités à la ferme</p>
+    <p class="prix-geant" data-prix data-effet="prix-tampon"><span>30 €</span></p>
+    <h1 data-anime="lignes">Biberonner un chevreau</h1>
+    <p class="ouv-intro masque-ecran-bas" data-anime>Découvrir les premiers instants de vie des chevreaux, biberon en main. Environ 45 minutes, sur réservation.</p>
+    <p class="ouv-actions" data-anime><a class="bouton" href="#reserver" data-sans-transition data-choix-activite="biberon" data-action-principale>Réserver un biberon</a></p>
+    <p class="ouv-info" data-anime data-info-cle>Dès décembre, selon les naissances</p>
+  </div>
+  <figure class="media ouv-photo ouv-photo--fenetre" data-prioritaire data-fx="zoom" data-iris-centre style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/activites-ouverture-1280.webp" srcset="/assets/images/activites-ouverture-640.webp 640w, /assets/images/activites-ouverture-1280.webp 1280w" sizes="(max-width: 760px) 80vw, 38vw" alt="Un chevreau blanc couché dans le foin regarde l’objectif" width="1280" height="1600" fetchpriority="high" loading="eager" decoding="sync">
+  </picture>
+</figure>
+</section>
+<section class="fiches-activites conteneur" id="liste">
+  <div class="section-tete">
+    <h2 data-anime="lignes">Seul ou en famille, au rythme des animaux</h2>
+    <p data-anime>Quatre façons de passer un moment à la ferme.</p>
+  </div>
+  <article class="fiche-activite" id="biberon">
+    <figure class="media fiche-activite-photo" data-anime="rideau" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/activite-biberon-1168.webp" srcset="/assets/images/activite-biberon-480.webp 480w, /assets/images/activite-biberon-640.webp 640w, /assets/images/activite-biberon-1168.webp 1168w" sizes="(max-width: 760px) 92vw, 44vw" alt="Un chevreau au bandage rose boit au biberon" width="1168" height="1460" loading="lazy" decoding="async">
+  </picture>
+</figure>
+    <div class="fiche-activite-texte">
+      <p class="fiche-num" aria-hidden="true">1</p>
+      <h3>Biberonner un chevreau</h3>
+      <p class="fiche-prix" data-prix>30 €</p>
+      <ul class="fiche-infos"><li>Environ 45 min</li><li>Dès décembre, selon les naissances</li><li>Réservation obligatoire</li></ul>
+      <p>Découvrir les premiers instants de vie des chevreaux, biberon en main. Pensez à prendre votre appareil photo !</p>
+      <a class="lien-fleche" href="#reserver" data-sans-transition data-choix-activite="biberon" aria-label="Réserver : Biberonner un chevreau">Réserver</a>
+    </div>
+  </article><article class="fiche-activite fiche-activite--inverse" id="poneys">
+    <figure class="media fiche-activite-photo" data-anime="rideau" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/activite-poneys-640.webp" srcset="/assets/images/activite-poneys-480.webp 480w, /assets/images/activite-poneys-640.webp 640w" sizes="(max-width: 760px) 92vw, 44vw" alt="Des enfants casqués à poney sur un chemin de sous-bois" width="640" height="800" loading="lazy" decoding="async">
+  </picture>
+</figure>
+    <div class="fiche-activite-texte">
+      <p class="fiche-num" aria-hidden="true">2</p>
+      <h3>Balade avec les poneys</h3>
+      <ul class="fiche-infos"><li>Durée à convenir</li><li>Sur demande</li><li>Contactez-nous</li></ul>
+      <p>Une promenade nature accompagnée des poneys, sur les chemins autour de la ferme.</p>
+      <a class="lien-fleche" href="#reserver" data-sans-transition data-choix-activite="poneys" aria-label="Réserver : Balade avec les poneys">Réserver</a>
+    </div>
+  </article><article class="fiche-activite" id="anes">
+    <figure class="media fiche-activite-photo" data-anime="rideau" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/activite-anes-1168.webp" srcset="/assets/images/activite-anes-480.webp 480w, /assets/images/activite-anes-640.webp 640w, /assets/images/activite-anes-1168.webp 1168w" sizes="(max-width: 760px) 92vw, 44vw" alt="Un âne au pelage brun broute derrière la clôture" width="1168" height="1460" loading="lazy" decoding="async">
+  </picture>
+</figure>
+    <div class="fiche-activite-texte">
+      <p class="fiche-num" aria-hidden="true">3</p>
+      <h3>Balade avec les ânes</h3>
+      <ul class="fiche-infos"><li>Durée à convenir</li><li>Sur réservation</li><li>Sur réservation</li></ul>
+      <p>Une balade calme avec les ânes, une expérience à partager en famille.</p>
+      <a class="lien-fleche" href="#reserver" data-sans-transition data-choix-activite="anes" aria-label="Réserver : Balade avec les ânes">Réserver</a>
+    </div>
+  </article><article class="fiche-activite fiche-activite--inverse" id="anniversaire">
+    <figure class="media fiche-activite-photo" data-grok data-anime="rideau" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/grok/anniversaire-gateau-1168.webp" srcset="/assets/images/grok/anniversaire-gateau-480.webp 480w, /assets/images/grok/anniversaire-gateau-640.webp 640w, /assets/images/grok/anniversaire-gateau-1168.webp 1168w" sizes="(max-width: 760px) 92vw, 44vw" alt="Un gâteau d’anniversaire maison aux bougies allumées, sur une table en bois sous les arbres" width="1168" height="1460" loading="lazy" decoding="async">
+  </picture><figcaption class="mention-ia">Illustration générée</figcaption>
+</figure>
+    <div class="fiche-activite-texte">
+      <p class="fiche-num" aria-hidden="true">4</p>
+      <h3>Anniversaire à la ferme</h3>
+      <ul class="fiche-infos"><li>À convenir</li><li>Sur demande</li><li>Contactez-nous</li></ul>
+      <p>Fêter son anniversaire avec ses amis, au milieu des animaux.</p>
+      <a class="lien-fleche" href="#reserver" data-sans-transition data-choix-activite="anniversaire" aria-label="Réserver : Anniversaire à la ferme">Réserver</a>
+    </div>
+  </article>
+</section>
+<section class="bon-a-savoir fond-sapin" id="bon-a-savoir">
+  <div class="conteneur">
+    <h2 data-anime="lignes">Bon à savoir</h2>
+    <ul class="bon-liste" data-anime="cascade"><li>Toutes les activités se font sur réservation.</li><li>Les biberons dépendent des naissances : à partir de décembre.</li><li>Pour le biberon, pensez à prendre votre appareil photo.</li></ul>
+  </div>
+</section>
+<section class="reserver fond-paille" id="reserver">
+  <div class="conteneur inscription-grille">
+    <div class="inscription-intro">
+      <h2 data-anime="lignes">Réserver une activité</h2>
+      <p data-anime>Dites-nous ce qui vous ferait plaisir : Tiffany vous propose un moment.</p>
+      <p class="reserver-tel" data-anime><a href="tel:+32496412531">0496 41 25 31</a></p>
+    </div>
+    <form data-formulaire class="formulaire" action="#" novalidate>
+      <div class="champ"><label for="f-activite">Activité</label>
+        <select id="f-activite" name="activite"><option value="biberon">Biberonner un chevreau</option><option value="poneys">Balade avec les poneys</option><option value="anes">Balade avec les ânes</option><option value="anniversaire">Anniversaire à la ferme</option></select></div>
+      <div class="champs-2">
+        <div class="champ"><label for="f-date">Date souhaitée</label><input id="f-date" name="date" type="date"></div>
+        <div class="champ"><label for="f-personnes">Nombre de personnes</label><input id="f-personnes" name="personnes" inputmode="numeric" autocomplete="off"></div>
+      </div>
+      <div class="champ"><label for="f-nom">Votre nom</label><input id="f-nom" name="nom" autocomplete="name" required></div>
+      <div class="champs-2">
+        <div class="champ"><label for="f-email">E-mail</label><input id="f-email" name="email" type="email" autocomplete="email" required></div>
+        <div class="champ"><label for="f-tel">Téléphone</label><input id="f-tel" name="tel" type="tel" autocomplete="tel"></div>
+      </div>
+      <div class="champ"><label for="f-message">Votre message</label><textarea id="f-message" name="message" rows="3"></textarea></div>
+      <p class="mention-donnees">Vos coordonnées servent seulement à vous répondre. Politique de confidentialité : à compléter.</p>
+      <button type="submit" class="bouton">Envoyer la demande</button>
+      <p class="mention-donnees">Maquette : rien n’est envoyé.</p>
+      <p data-message-envoi role="status" tabindex="-1" hidden></p>
+    </form>
+  </div>
+</section>
+<section class="fin-courte conteneur" id="stages-lien">
+  <h2 data-anime="lignes">Et pour une semaine entière ?</h2>
+  <p data-anime>Les stages de vacances 2027 : carnaval, Pâques, juillet-août et Toussaint. <a href="/stages" class="bouton" data-libelle="Stages vacances">Voir les stages</a></p>
+</section>
+</main>
+<footer class="pied fond-sapin" id="pied">
+  <div class="conteneur pied-grille">
+    <div>
+      <p><strong>Au Pied de l’Arc-en-Ciel</strong></p>
+      <p>Rue des Prairies 27, 1340 Ottignies-Louvain-la-Neuve<br><a href="tel:+32496412531">0496 41 25 31</a><br><a href="mailto:contact@aupieddelarcenciel.be">contact@aupieddelarcenciel.be</a></p>
+    </div>
+    <nav aria-label="Plan du site">
+      <p><strong>Plan du site</strong></p>
+      <ul><li><a href="/" data-libelle="Accueil">Accueil</a></li><li><a href="/stages" data-libelle="Stages vacances">Stages vacances</a></li><li><a href="/activites" data-libelle="Activités" aria-current="page">Activités</a></li><li><a href="/la-ferme" data-libelle="La ferme">La ferme</a></li><li><a href="/contact" data-libelle="Contact &amp; accès">Contact &amp; accès</a></li></ul>
+    </nav>
+    <div>
+      <p><strong>Une ASBL</strong></p>
+      <p>Tiffany et ses bénévoles font vivre la ferme sans rémunération. 100 % des dons vont aux animaux et aux infrastructures.</p>
+      <p><a href="#haut" data-sans-transition>Retour en haut</a></p>
+    </div>
+  </div>
+  <div class="conteneur pied-bas"><p>Mentions légales · Politique de confidentialité : à compléter</p><p>Maquette de présentation : formulaires et réservations simulés, rien n’est envoyé.</p><p>© Au Pied de l’Arc-en-Ciel ASBL</p></div>
+  <svg class="pied-poules" viewBox="0 0 400 60" aria-hidden="true" data-visuel data-effet="poules-picorent"><g transform="translate(70 12)"><g class="poule"><use href="#poule" width="60" height="48"/></g></g><g transform="translate(300 12) scale(-1 1)"><g class="poule poule--2"><use href="#poule" width="60" height="48"/></g></g><defs><symbol id="poule" viewBox="0 0 60 48"><path d="M12 30c0-11 9-20 21-20 6 0 10 3 12 7l8-3-3 7c1 2 1 4 1 6 0 10-9 17-20 17S12 40 12 30z" fill="#C2693B"/><path d="M41 12c1-4 4-6 6-5-1 1-1 3 0 4" fill="#B53A27"/><circle cx="44" cy="17" r="1.6" fill="#1F3B2D"/><path d="M50 18l6 2-6 2z" fill="#F2B33D"/><path d="M14 26c-5-4-10-3-12 0 4 0 7 2 9 5" fill="#8E4A28"/><path d="M28 46v-3M36 46v-3" stroke="#F2B33D" stroke-width="2.4" stroke-linecap="round"/></symbol></defs></svg>
+</footer>
+<div data-barre-fixe>
+  <a class="bouton bouton--contour" href="tel:+32496412531">Appeler</a>
+  <a class="bouton" href="/stages#inscription" data-libelle="Stages vacances">Demander une place</a>
+</div>
+</body>
+</html>

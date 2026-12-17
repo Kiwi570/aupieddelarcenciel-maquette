@@ -1,0 +1,35 @@
+{
+ "pagesTypes": [
+  "/",
+  "/stages",
+  "/activites",
+  "/la-ferme",
+  "/contact"
+ ],
+ "effets": [
+  "arc-peint",
+  "arche-respire",
+  "tour-ferme",
+  "paille-tombe",
+  "lait-baisse",
+  "signature",
+  "guillemets",
+  "compteurs-animaux",
+  "poules-picorent",
+  "badge-douze",
+  "douze-empreintes",
+  "prix-tampon",
+  "frise-ferme",
+  "bueno-boite",
+  "lieux-glissent",
+  "trace-acces"
+ ],
+ "siteActuel": "www.aupieddelarcenciel.be",
+ "lieuxReels": [
+  "Ottignies",
+  "Louvain-la-Neuve",
+  "Pinchart",
+  "Chaumont-Gistoux",
+  "Bruxelles"
+ ]
+}

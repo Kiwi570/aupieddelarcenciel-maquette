@@ -1,0 +1,237 @@
+<!doctype html>
+<html lang="fr" data-v="1">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Stages de vacances 2027 : Au Pied de l’Arc-en-Ciel</title>
+<meta name="description" content="Carnaval, Pâques, juillet-août, Toussaint : des stages à la ferme pédagogique, 12 enfants au plus, au contact des poneys, des chèvres et des ânes.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://aupieddelarcenciel-maquette.vercel.app/stages">
+<style>:root{--fond:#F1F5E6;--texte:#1F3B2D;--voile-fond:#1F3B2D;--ouverture-fond:#1F3B2D;--menu-fond:#1F3B2D}:root { --entete-h: 72px; --barres-h: 0px; } html { background: var(--fond); color: var(--texte); scrollbar-gutter: stable; } body { margin: 0; background: var(--fond); } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime] { opacity: 0; } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime].vu { opacity: 1; } [data-voile] { position: fixed; inset: 0; z-index: 900; background: var(--voile-fond); transform: translateY(100%); visibility: hidden; pointer-events: none; } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) [data-voile] { transform: none; visibility: visible; } html.secours [data-voile] { visibility: hidden !important; } .ouverture-panneau { position: fixed; inset: 0; z-index: 850; display: none; place-content: center; justify-items: center; background: var(--ouverture-fond, var(--voile-fond)); color: var(--fond); text-align: center; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) .ouverture-panneau { display: grid; } html.defilement-bloque, html.defilement-bloque body, html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie), html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) body, html[data-arrivee="voile"]:not(.voile-leve):not(.secours), html[data-arrivee="voile"]:not(.voile-leve):not(.secours) body { overflow: hidden; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) { background-color: var(--ouverture-fond, var(--voile-fond)); } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) { background-color: var(--voile-fond); }</style>
+<script>(function () {
+var d = document.documentElement, ss = null, ls = null;
+try { ss = window.sessionStorage; ls = window.localStorage; } catch (e) {}
+d.classList.add('js');
+var nav = performance.getEntriesByType ? performance.getEntriesByType('navigation')[0] : null;
+var type = nav ? nav.type : 'navigate';
+var depart = null;
+try { depart = JSON.parse(ss.getItem('socle:depart') || 'null'); ss.removeItem('socle:depart'); } catch (e) {}
+if (depart && !(Date.now() - depart.t < 15000)) depart = null;
+var mode = type === 'back_forward' ? 'retour' : type === 'reload' ? 'intro' : depart ? 'voile' : 'intro';
+d.setAttribute('data-arrivee', mode);
+if (mode === 'voile' && depart.couleur) d.style.setProperty('--voile-fond', depart.couleur);
+if (type === 'reload' && 'scrollRestoration' in history) {
+history.scrollRestoration = 'manual';
+}
+try {
+var choisie = ls && ls.getItem('socle:langue');
+var langue = (d.lang || '').slice(0, 2);
+if (choisie && choisie !== langue && type === 'navigate' && !depart) {
+var alt = document.querySelector('link[rel="alternate"][hreflang="' + choisie + '"]');
+if (alt) location.replace(new URL(alt.href).pathname + location.search + location.hash);
+}
+} catch (e) {}
+setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('secours'); }, 2000);
+})();</script>
+<link rel="preload" href="/assets/fonts/bricolage-grotesque.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/css/socle.css?v=1">
+<link rel="stylesheet" href="/assets/css/site.css?v=1">
+<style>@font-face{font-family:'Bricolage Grotesque';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'DM Sans';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Bricolage secours';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'DM secours';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}</style>
+<link rel="modulepreload" href="/assets/js/site.js?v=1">
+<link rel="modulepreload" href="/assets/js/socle/index.js?v=1">
+<script src="/assets/vendor/gsap.min.js" defer></script>
+<script src="/assets/vendor/ScrollTrigger.min.js" defer></script>
+<script src="/assets/vendor/SplitText.min.js" defer></script>
+<script type="module" src="/assets/js/site.js?v=1"></script>
+<meta name="theme-color" content="#F1F5E6">
+<link rel="icon" href="/assets/images/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Au Pied de l’Arc-en-Ciel">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:title" content="Stages de vacances 2027 : Au Pied de l’Arc-en-Ciel">
+<meta property="og:description" content="Carnaval, Pâques, juillet-août, Toussaint : des stages à la ferme pédagogique, 12 enfants au plus, au contact des poneys, des chèvres et des ânes.">
+<meta property="og:url" content="https://aupieddelarcenciel-maquette.vercel.app/stages">
+<meta property="og:image" content="https://aupieddelarcenciel-maquette.vercel.app/assets/partage/stages-fr.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Un enfant casqué sur un poney, prêt pour la balade">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"LocalBusiness","name":"Au Pied de l’Arc-en-Ciel","description":"Ferme pédagogique (ASBL) de 3 hectares au Pinchart : stages de vacances, biberons de chevreaux, balades avec les poneys et les ânes, anniversaires.","url":"https://aupieddelarcenciel-maquette.vercel.app/","telephone":"+32496412531","email":"contact@aupieddelarcenciel.be","address":{"@type":"PostalAddress","streetAddress":"Rue des Prairies 27","postalCode":"1340","addressLocality":"Ottignies-Louvain-la-Neuve","addressCountry":"BE"}}</script>
+</head>
+<body id="haut">
+<div data-voile data-forme="vague" aria-hidden="true"><svg class="voile-vague voile-vague--haut" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true"><path d="M0 120 C 240 20 480 20 720 70 S 1200 130 1440 40 V 120 H 0 Z"/></svg><svg class="voile-vague voile-vague--bas" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true"><path d="M0 0 C 240 100 480 100 720 50 S 1200 -10 1440 80 V 0 H 0 Z"/></svg><div class="voile-contenu"><img src="/assets/images/logo-clair.svg" alt="" width="84" height="47"><span data-voile-libelle>Stages vacances</span></div></div>
+<div class="ouverture-panneau" data-ouverture aria-hidden="true">
+  <svg class="ouverture-logo" viewBox="0 2 100 56" aria-hidden="true" data-ouverture-objet><path class="arc-bande" d="M6 52 A44 44 0 0 1 94 52" pathLength="1" stroke="#DF6761"/><path class="arc-bande" d="M12 52 A38 38 0 0 1 88 52" pathLength="1" stroke="#F49C54"/><path class="arc-bande" d="M18 52 A32 32 0 0 1 82 52" pathLength="1" stroke="#F6DE6A"/><path class="arc-bande" d="M24 52 A26 26 0 0 1 76 52" pathLength="1" stroke="#8BB17E"/><path class="arc-bande" d="M30 52 A20 20 0 0 1 70 52" pathLength="1" stroke="#6E8BB0"/><path class="arc-bande" d="M36 52 A14 14 0 0 1 64 52" pathLength="1" stroke="#9C76A5"/></svg>
+  <p class="ouverture-nom">Au Pied de l’Arc-en-Ciel</p>
+  <span class="ouverture-trait"></span>
+  <p class="ouverture-ligne">Ferme pédagogique · Ottignies-Louvain-la-Neuve</p>
+</div>
+<a class="evitement" href="#contenu">Aller au contenu</a>
+<header data-entete>
+  <div class="entete-rangee">
+    <a class="entete-logo" href="/" aria-label="Au Pied de l’Arc-en-Ciel" data-libelle="Accueil">
+      <img src="/assets/images/logo.svg" alt="" width="50" height="28"><span>Au Pied de l’Arc-en-Ciel</span>
+    </a>
+    <nav data-nav aria-label="Navigation principale">
+      <ul><li><a href="/stages" data-libelle="Stages vacances" aria-current="page">Stages vacances</a></li><li><a href="/activites" data-libelle="Activités">Activités</a></li><li><a href="/la-ferme" data-libelle="La ferme">La ferme</a></li><li><a href="/contact" data-libelle="Contact &amp; accès">Contact &amp; accès</a></li></ul>
+    </nav>
+    <div class="entete-actions">
+      <a class="bouton" href="/stages#inscription" data-libelle="Stages vacances">Demander une place</a>
+      <button type="button" data-menu-bouton aria-controls="menu" aria-expanded="false" data-libelle-ouvrir="Menu" data-libelle-fermer="Fermer"><span data-libelle-bouton>Menu</span></button>
+      <a class="menu-sansjs" href="#menu" data-menu-lien>Menu</a>
+    </div>
+  </div>
+</header>
+<script>/* Avant le premier affichage : rangées de la navigation (même règle que ajusterNav dans assets/js/socle/entete.js)
+   et hauteur réelle de l'en-tête, pour que rien ne saute quand le JavaScript du site prend la main. */
+(function () {
+  var h = document.documentElement, u = document.querySelector('[data-nav] ul'), e = document.querySelector('[data-entete]');
+  if (u) {
+    var deborde = function () { return u.scrollWidth > u.clientWidth + 1; }, c = deborde();
+    if (c && window.matchMedia('(min-width: 900px)').matches) {
+      h.classList.add('nav-deux-rangees'); c = deborde();
+      if (c) { h.classList.add('nav-deux-lignes'); var a = u.querySelector('a'); c = !a || u.getBoundingClientRect().height > a.getBoundingClientRect().height * 2.5; }
+      if (c) h.classList.remove('nav-deux-rangees', 'nav-deux-lignes');
+    }
+    if (c) h.classList.add('nav-compacte');
+  }
+  if (e) h.style.setProperty('--entete-h', Math.round(e.getBoundingClientRect().height) + 'px');
+})();</script>
+<span id="menu-ferme" aria-hidden="true"></span>
+<div id="menu" data-menu role="dialog" aria-modal="true" aria-label="Menu">
+  <p class="menu-sansjs-fermer"><a href="#menu-ferme">Fermer</a></p>
+  <ul><li style="--i:0"><a href="/" class="menu-lien" data-libelle="Accueil">Accueil</a></li><li style="--i:1"><a href="/stages" class="menu-lien" data-libelle="Stages vacances" aria-current="page">Stages vacances</a></li><li style="--i:2"><a href="/activites" class="menu-lien" data-libelle="Activités">Activités</a></li><li style="--i:3"><a href="/la-ferme" class="menu-lien" data-libelle="La ferme">La ferme</a></li><li style="--i:4"><a href="/contact" class="menu-lien" data-libelle="Contact &amp; accès">Contact &amp; accès</a></li></ul>
+  <p><a class="bouton" href="tel:+32496412531">Appeler 0496 41 25 31</a></p>
+</div>
+<main id="contenu" tabindex="-1">
+<section class="ouv-scindee" id="debut">
+  <div class="ouv-texte">
+    <p class="surtitre" data-anime>Stages de vacances 2027</p>
+    <h1 data-anime="lignes">Des vacances les mains dans <span class="mot-accent">la paille</span></h1>
+    <p class="ouv-intro masque-ecran-bas" data-anime>Carnaval, Pâques, juillet-août, Toussaint : quatre périodes à la ferme, en petit groupe, au contact des poneys, des chèvres, des ânes et des poules.</p>
+    <p class="ouv-actions" data-anime><a class="bouton" href="#inscription" data-action-principale data-sans-transition>Demander une place</a></p>
+    <p class="ouv-info" data-anime data-info-cle>Dates 2027 annoncées très bientôt</p>
+  </div>
+  <div class="ouv-visuel">
+    <figure class="media ouv-photo ouv-photo--arrondie" data-prioritaire data-fx="parallaxe" data-iris-centre style="--cadrage:50% 50%">
+  <picture><source media="(max-width: 760px) and (orientation: portrait)" srcset="/assets/images/stages-ouverture-mobile-640.webp 640w, /assets/images/stages-ouverture-mobile-1080.webp 1080w" sizes="(max-width: 760px) 92vw, 48vw">
+    <img src="/assets/images/stages-ouverture-1280.webp" srcset="/assets/images/stages-ouverture-640.webp 640w, /assets/images/stages-ouverture-1280.webp 1280w, /assets/images/stages-ouverture-1920.webp 1920w" sizes="(max-width: 760px) 92vw, 48vw" alt="Un enfant casqué sur un poney, tenu par une animatrice souriante" width="1280" height="854" fetchpriority="high" loading="eager" decoding="sync">
+  </picture>
+</figure>
+    <p class="pastille-douze" data-effet="badge-douze"><b>12</b><span>enfants au plus</span></p>
+  </div>
+</section>
+<section class="periodes-page conteneur" id="periodes">
+  <div class="section-tete">
+    <h2 data-anime="lignes">Quatre périodes dans l’année</h2>
+    <p data-anime>Les dates 2027 ne sont pas encore fixées : laissez vos coordonnées, Tiffany vous prévient dès qu’elles le sont.</p>
+  </div>
+  <ol class="saisons" data-anime="cascade">
+    <li class="saison saison--carnaval" id="carnaval"><span class="saison-icone"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M6 20c6-4 12-4 18 0 6-4 12-4 18 0-1 9-6 14-11 14-3 0-5-2-7-5-2 3-4 5-7 5-5 0-10-5-11-14z"/><circle cx="15" cy="23" r="3"/><circle cx="33" cy="23" r="3"/></svg></span><h3>Carnaval</h3><p class="saison-nom">hiver</p><p class="saison-dates">Dates à venir</p><a href="/stages?periode=carnaval#inscription" class="lien-fleche" data-libelle="Stages vacances" aria-label="Demander une place : Carnaval">Demander une place</a></li><li class="saison saison--paques" id="paques"><span class="saison-icone"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M24 6c8 0 14 12 14 21s-6 15-14 15-14-6-14-15S16 6 24 6z"/><path d="M12 26l6-4 6 4 6-4 6 4" fill="none"/></svg></span><h3>Pâques</h3><p class="saison-nom">printemps</p><p class="saison-dates">Dates à venir</p><a href="/stages?periode=paques#inscription" class="lien-fleche" data-libelle="Stages vacances" aria-label="Demander une place : Pâques">Demander une place</a></li><li class="saison saison--ete" id="ete"><span class="saison-icone"><svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="9"/><path d="M24 4v7M24 37v7M4 24h7M37 24h7M10 10l5 5M33 33l5 5M38 10l-5 5M15 33l-5 5" fill="none"/></svg></span><h3>Juillet-août</h3><p class="saison-nom">été</p><p class="saison-dates">Dates à venir</p><a href="/stages?periode=ete#inscription" class="lien-fleche" data-libelle="Stages vacances" aria-label="Demander une place : Juillet-août">Demander une place</a></li><li class="saison saison--toussaint" id="toussaint"><span class="saison-icone"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M24 4c6 8 14 10 14 20 0 9-6 15-14 18C16 39 10 33 10 24 10 14 18 12 24 4z"/><path d="M24 12v32" fill="none"/></svg></span><h3>Toussaint</h3><p class="saison-nom">automne</p><p class="saison-dates">Dates à venir</p><a href="/stages?periode=toussaint#inscription" class="lien-fleche" data-libelle="Stages vacances" aria-label="Demander une place : Toussaint">Demander une place</a></li>
+  </ol>
+</section>
+<section class="douze fond-sapin" id="douze">
+  <div class="conteneur douze-grille">
+    <div>
+      <h2 data-anime="lignes">12 enfants, pas un de plus</h2>
+      <p data-anime>Des petits groupes, pour que chaque enfant ait le temps de brosser, de nourrir, de promener, et de revenir vers l’animal qui l’a touché.</p>
+    </div>
+    <ul class="douze-bottes" data-effet="douze-empreintes" aria-hidden="true"><li style="--i:0"><svg viewBox="-7 -11 14 22" aria-hidden="true"><path d="M0-10c4 0 6 3 6 7 0 3-2 5-2 7H-4c0-2-2-4-2-7 0-4 2-7 6-7z"/><path d="M-3.6 6h7.2c.4 0 .6.3.6.7C4 9 2.4 10.5 0 10.5S-4 9-4.2 6.7c0-.4.2-.7.6-.7z"/></svg></li><li style="--i:1"><svg viewBox="-7 -11 14 22" aria-hidden="true"><path d="M0-10c4 0 6 3 6 7 0 3-2 5-2 7H-4c0-2-2-4-2-7 0-4 2-7 6-7z"/><path d="M-3.6 6h7.2c.4 0 .6.3.6.7C4 9 2.4 10.5 0 10.5S-4 9-4.2 6.7c0-.4.2-.7.6-.7z"/></svg></li><li style="--i:2"><svg viewBox="-7 -11 14 22" aria-hidden="true"><path d="M0-10c4 0 6 3 6 7 0 3-2 5-2 7H-4c0-2-2-4-2-7 0-4 2-7 6-7z"/><path d="M-3.6 6h7.2c.4 0 .6.3.6.7C4 9 2.4 10.5 0 10.5S-4 9-4.2 6.7c0-.4.2-.7.6-.7z"/></svg></li><li style="--i:3"><svg viewBox="-7 -11 14 22" aria-hidden="true"><path d="M0-10c4 0 6 3 6 7 0 3-2 5-2 7H-4c0-2-2-4-2-7 0-4 2-7 6-7z"/><path d="M-3.6 6h7.2c.4 0 .6.3.6.7C4 9 2.4 10.5 0 10.5S-4 9-4.2 6.7c0-.4.2-.7.6-.7z"/></svg></li><li style="--i:4"><svg viewBox="-7 -11 14 22" aria-hidden="true"><path d="M0-10c4 0 6 3 6 7 0 3-2 5-2 7H-4c0-2-2-4-2-7 0-4 2-7 6-7z"/><path d="M-3.6 6h7.2c.4 0 .6.3.6.7C4 9 2.4 10.5 0 10.5S-4 9-4.2 6.7c0-.4.2-.7.6-.7z"/></svg></li><li style="--i:5"><svg viewBox="-7 -11 14 22" aria-hidden="true"><path d="M0-10c4 0 6 3 6 7 0 3-2 5-2 7H-4c0-2-2-4-2-7 0-4 2-7 6-7z"/><path d="M-3.6 6h7.2c.4 0 .6.3.6.7C4 9 2.4 10.5 0 10.5S-4 9-4.2 6.7c0-.4.2-.7.6-.7z"/></svg></li><li style="--i:6"><svg viewBox="-7 -11 14 22" aria-hidden="true"><path d="M0-10c4 0 6 3 6 7 0 3-2 5-2 7H-4c0-2-2-4-2-7 0-4 2-7 6-7z"/><path d="M-3.6 6h7.2c.4 0 .6.3.6.7C4 9 2.4 10.5 0 10.5S-4 9-4.2 6.7c0-.4.2-.7.6-.7z"/></svg></li><li style="--i:7"><svg viewBox="-7 -11 14 22" aria-hidden="true"><path d="M0-10c4 0 6 3 6 7 0 3-2 5-2 7H-4c0-2-2-4-2-7 0-4 2-7 6-7z"/><path d="M-3.6 6h7.2c.4 0 .6.3.6.7C4 9 2.4 10.5 0 10.5S-4 9-4.2 6.7c0-.4.2-.7.6-.7z"/></svg></li><li style="--i:8"><svg viewBox="-7 -11 14 22" aria-hidden="true"><path d="M0-10c4 0 6 3 6 7 0 3-2 5-2 7H-4c0-2-2-4-2-7 0-4 2-7 6-7z"/><path d="M-3.6 6h7.2c.4 0 .6.3.6.7C4 9 2.4 10.5 0 10.5S-4 9-4.2 6.7c0-.4.2-.7.6-.7z"/></svg></li><li style="--i:9"><svg viewBox="-7 -11 14 22" aria-hidden="true"><path d="M0-10c4 0 6 3 6 7 0 3-2 5-2 7H-4c0-2-2-4-2-7 0-4 2-7 6-7z"/><path d="M-3.6 6h7.2c.4 0 .6.3.6.7C4 9 2.4 10.5 0 10.5S-4 9-4.2 6.7c0-.4.2-.7.6-.7z"/></svg></li><li style="--i:10"><svg viewBox="-7 -11 14 22" aria-hidden="true"><path d="M0-10c4 0 6 3 6 7 0 3-2 5-2 7H-4c0-2-2-4-2-7 0-4 2-7 6-7z"/><path d="M-3.6 6h7.2c.4 0 .6.3.6.7C4 9 2.4 10.5 0 10.5S-4 9-4.2 6.7c0-.4.2-.7.6-.7z"/></svg></li><li style="--i:11"><svg viewBox="-7 -11 14 22" aria-hidden="true"><path d="M0-10c4 0 6 3 6 7 0 3-2 5-2 7H-4c0-2-2-4-2-7 0-4 2-7 6-7z"/><path d="M-3.6 6h7.2c.4 0 .6.3.6.7C4 9 2.4 10.5 0 10.5S-4 9-4.2 6.7c0-.4.2-.7.6-.7z"/></svg></li></ul>
+  </div>
+</section>
+<section class="faire-page conteneur" id="journees">
+  <div class="section-tete">
+    <h2 data-anime="lignes">Ce que font les enfants</h2>
+    <p data-anime>Des journées au contact des animaux, d’après les photos des stages précédents.</p>
+  </div>
+  <ul class="faire-page-grille" data-anime="cascade">
+    <li class="faire-carte"><figure class="media faire-carte-photo" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/stage-brossage-1168.webp" srcset="/assets/images/stage-brossage-480.webp 480w, /assets/images/stage-brossage-640.webp 640w, /assets/images/stage-brossage-1168.webp 1168w" sizes="(max-width: 760px) 92vw, 30vw" alt="Un garçon brosse la crinière d’un poney" width="1168" height="1460" loading="lazy" decoding="async">
+  </picture>
+</figure><h3>Brosser les poneys et l’âne</h3></li><li class="faire-carte"><figure class="media faire-carte-photo" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/stage-poules-1168.webp" srcset="/assets/images/stage-poules-480.webp 480w, /assets/images/stage-poules-640.webp 640w, /assets/images/stage-poules-1168.webp 1168w" sizes="(max-width: 760px) 92vw, 30vw" alt="Deux poules picorent tout près des pieds des enfants" width="1168" height="1460" loading="lazy" decoding="async">
+  </picture>
+</figure><h3>Découvrir les poules</h3></li><li class="faire-carte"><figure class="media faire-carte-photo" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/stage-balade-640.webp" srcset="/assets/images/stage-balade-480.webp 480w, /assets/images/stage-balade-640.webp 640w" sizes="(max-width: 760px) 92vw, 30vw" alt="Deux enfants à poney, prêts pour la balade" width="640" height="800" loading="lazy" decoding="async">
+  </picture>
+</figure><h3>Partir en balade à poney</h3></li><li class="faire-carte"><figure class="media faire-carte-photo" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/stage-chevres-1168.webp" srcset="/assets/images/stage-chevres-480.webp 480w, /assets/images/stage-chevres-640.webp 640w, /assets/images/stage-chevres-1168.webp 1168w" sizes="(max-width: 760px) 92vw, 30vw" alt="Un petit groupe d’enfants promène des chèvres sur le chemin" width="1168" height="1460" loading="lazy" decoding="async">
+  </picture>
+</figure><h3>Promener les chèvres</h3></li><li class="faire-carte"><figure class="media faire-carte-photo" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/stage-nettoyage-1168.webp" srcset="/assets/images/stage-nettoyage-480.webp 480w, /assets/images/stage-nettoyage-640.webp 640w, /assets/images/stage-nettoyage-1168.webp 1168w" sizes="(max-width: 760px) 92vw, 30vw" alt="Deux enfants nettoient une parcelle avec une brouette" width="1168" height="1460" loading="lazy" decoding="async">
+  </picture>
+</figure><h3>Nettoyer une parcelle</h3></li><li class="faire-carte"><figure class="media faire-carte-photo" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/stage-soins-1168.webp" srcset="/assets/images/stage-soins-480.webp 480w, /assets/images/stage-soins-640.webp 640w, /assets/images/stage-soins-1168.webp 1168w" sizes="(max-width: 760px) 92vw, 30vw" alt="Une enfant accroupie près d’un chevreau" width="1168" height="1460" loading="lazy" decoding="async">
+  </picture>
+</figure><h3>Soigner et nourrir les animaux</h3></li>
+  </ul>
+  <figure class="citation-courte" data-anime><blockquote><p>Son fils a adoré son stage et veut déjà revenir l’an prochain.</p></blockquote><figcaption><strong>Lauranne</strong>, maman</figcaption></figure>
+</section>
+<section class="inscription fond-paille" id="inscription">
+  <div class="conteneur inscription-grille">
+    <div class="inscription-intro">
+      <h2 data-anime="lignes">Demander une place</h2>
+      <p data-anime>Choisissez la période : Tiffany vous recontacte pour les dates et les détails.</p>
+      <figure class="media inscription-photo" data-grok data-fx="zoom" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/grok/bottes-enfant-1280.webp" srcset="/assets/images/grok/bottes-enfant-480.webp 480w, /assets/images/grok/bottes-enfant-640.webp 640w, /assets/images/grok/bottes-enfant-1280.webp 1280w" sizes="(max-width: 760px) 60vw, 26vw" alt="Une paire de petites bottes en caoutchouc posée dans l’herbe" width="1280" height="1600" loading="lazy" decoding="async">
+  </picture><figcaption class="mention-ia">Illustration générée</figcaption>
+</figure>
+    </div>
+    <form data-formulaire class="formulaire" action="#" novalidate>
+      <div class="champ"><label for="f-periode">Période</label>
+        <select id="f-periode" name="periode"><option value="carnaval">Carnaval 2027</option><option value="paques">Pâques 2027</option><option value="ete">Juillet-août 2027</option><option value="toussaint">Toussaint 2027</option></select></div>
+      <div class="champs-2">
+        <div class="champ"><label for="f-enfant">Prénom de l’enfant</label><input id="f-enfant" name="enfant" required autocomplete="off"></div>
+        <div class="champ"><label for="f-age">Âge de l’enfant</label><input id="f-age" name="age" inputmode="numeric" autocomplete="off"></div>
+      </div>
+      <div class="champ"><label for="f-nom">Votre nom</label><input id="f-nom" name="nom" autocomplete="name" required></div>
+      <div class="champs-2">
+        <div class="champ"><label for="f-email">E-mail</label><input id="f-email" name="email" type="email" autocomplete="email" required></div>
+        <div class="champ"><label for="f-tel">Téléphone</label><input id="f-tel" name="tel" type="tel" autocomplete="tel"></div>
+      </div>
+      <div class="champ"><label for="f-message">Votre message</label><textarea id="f-message" name="message" rows="3"></textarea></div>
+      <p class="mention-donnees">Vos coordonnées servent seulement à vous répondre. Politique de confidentialité : à compléter.</p>
+      <button type="submit" class="bouton">Envoyer la demande</button>
+      <p class="mention-donnees">Maquette : rien n’est envoyé.</p>
+      <p data-message-envoi role="status" tabindex="-1" hidden></p>
+    </form>
+  </div>
+</section>
+<section class="fin-courte conteneur" id="question">
+  <h2 data-anime="lignes">Une question avant d’inscrire votre enfant ?</h2>
+  <p data-anime>Tiffany vous répond au téléphone. <a class="bouton" href="tel:+32496412531">Appeler 0496 41 25 31</a></p>
+</section>
+</main>
+<footer class="pied fond-sapin" id="pied">
+  <div class="conteneur pied-grille">
+    <div>
+      <p><strong>Au Pied de l’Arc-en-Ciel</strong></p>
+      <p>Rue des Prairies 27, 1340 Ottignies-Louvain-la-Neuve<br><a href="tel:+32496412531">0496 41 25 31</a><br><a href="mailto:contact@aupieddelarcenciel.be">contact@aupieddelarcenciel.be</a></p>
+    </div>
+    <nav aria-label="Plan du site">
+      <p><strong>Plan du site</strong></p>
+      <ul><li><a href="/" data-libelle="Accueil">Accueil</a></li><li><a href="/stages" data-libelle="Stages vacances" aria-current="page">Stages vacances</a></li><li><a href="/activites" data-libelle="Activités">Activités</a></li><li><a href="/la-ferme" data-libelle="La ferme">La ferme</a></li><li><a href="/contact" data-libelle="Contact &amp; accès">Contact &amp; accès</a></li></ul>
+    </nav>
+    <div>
+      <p><strong>Une ASBL</strong></p>
+      <p>Tiffany et ses bénévoles font vivre la ferme sans rémunération. 100 % des dons vont aux animaux et aux infrastructures.</p>
+      <p><a href="#haut" data-sans-transition>Retour en haut</a></p>
+    </div>
+  </div>
+  <div class="conteneur pied-bas"><p>Mentions légales · Politique de confidentialité : à compléter</p><p>Maquette de présentation : formulaires et réservations simulés, rien n’est envoyé.</p><p>© Au Pied de l’Arc-en-Ciel ASBL</p></div>
+  <svg class="pied-poules" viewBox="0 0 400 60" aria-hidden="true" data-visuel data-effet="poules-picorent"><g transform="translate(70 12)"><g class="poule"><use href="#poule" width="60" height="48"/></g></g><g transform="translate(300 12) scale(-1 1)"><g class="poule poule--2"><use href="#poule" width="60" height="48"/></g></g><defs><symbol id="poule" viewBox="0 0 60 48"><path d="M12 30c0-11 9-20 21-20 6 0 10 3 12 7l8-3-3 7c1 2 1 4 1 6 0 10-9 17-20 17S12 40 12 30z" fill="#C2693B"/><path d="M41 12c1-4 4-6 6-5-1 1-1 3 0 4" fill="#B53A27"/><circle cx="44" cy="17" r="1.6" fill="#1F3B2D"/><path d="M50 18l6 2-6 2z" fill="#F2B33D"/><path d="M14 26c-5-4-10-3-12 0 4 0 7 2 9 5" fill="#8E4A28"/><path d="M28 46v-3M36 46v-3" stroke="#F2B33D" stroke-width="2.4" stroke-linecap="round"/></symbol></defs></svg>
+</footer>
+<div data-barre-fixe>
+  <a class="bouton bouton--contour" href="tel:+32496412531">Appeler</a>
+  <a class="bouton" href="/stages#inscription" data-libelle="Stages vacances">Demander une place</a>
+</div>
+</body>
+</html>

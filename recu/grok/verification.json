@@ -1,0 +1,50 @@
+{
+  "date": "2026-12-17T13:30:43.771Z",
+  "plan": "/home/claude/aupieddelarcenciel-maquette/plan-images.json",
+  "attendus": 2,
+  "recus": 2,
+  "planches": [
+    "planche.jpg"
+  ],
+  "inconnus": [],
+  "manquants": [],
+  "a_regenerer": [],
+  "images": [
+    {
+      "nom": "grok/anniversaire-gateau",
+      "attendu": "anniversaire-gateau.jpg",
+      "fichier": "anniversaire-gateau.jpg",
+      "priorite": "Indispensable",
+      "problemes": [],
+      "indications": [
+        "mains : 0, doigts reconnus - (indicatif, à regarder)"
+      ],
+      "largeur": 1152,
+      "hauteur": 1728,
+      "boites": [],
+      "mains": {
+        "annoncees": true,
+        "vues": 0,
+        "doigts": []
+      }
+    },
+    {
+      "nom": "grok/bottes-enfant",
+      "attendu": "bottes-enfant.jpg",
+      "fichier": "bottes-enfant.jpg",
+      "priorite": "Conseillée",
+      "problemes": [],
+      "indications": [
+        "mains : 0, doigts reconnus - (indicatif, à regarder)"
+      ],
+      "largeur": 1152,
+      "hauteur": 1728,
+      "boites": [],
+      "mains": {
+        "annoncees": true,
+        "vues": 0,
+        "doigts": []
+      }
+    }
+  ]
+}

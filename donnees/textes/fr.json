@@ -1,0 +1,361 @@
+{
+  "commun": {
+    "navigation": "Navigation principale",
+    "menu": "Menu",
+    "fermer": "Fermer",
+    "langueAutre": "Autre langue",
+    "actionEntete": "Demander une place",
+    "appeler": "Appeler",
+    "sommaire": "Plan du site",
+    "retourHaut": "Retour en haut",
+    "asbl": "Une ASBL",
+    "piedTexte": "Tiffany et ses bénévoles font vivre la ferme sans rémunération. 100 % des dons vont aux animaux et aux infrastructures.",
+    "mentions": "Mentions légales · Politique de confidentialité : à compléter",
+    "maquette": "Maquette de présentation : formulaires et réservations simulés, rien n’est envoyé.",
+    "evitement": "Aller au contenu",
+    "mentionIa": "Illustration générée",
+    "pause": "Pause",
+    "lecture": "Lecture",
+    "introLigne": "Ferme pédagogique · Ottignies-Louvain-la-Neuve"
+  },
+  "pages": {
+    "accueil": {
+      "titre": "Au Pied de l’Arc-en-Ciel : ferme pédagogique à Ottignies-Louvain-la-Neuve",
+      "description": "Stages de vacances, biberons de chevreaux, balades et anniversaires au contact de 12 poneys, 15 chèvres et 2 cochons, sur 3 hectares au Pinchart.",
+      "nav": "Accueil",
+      "partageAlt": "Un garçon tient deux canetons dans ses bras, à la ferme Au Pied de l’Arc-en-Ciel",
+      "accroche": "Des rencontres vécues, pas regardées de loin"
+    },
+    "404": {
+      "titre": "Page introuvable : Au Pied de l’Arc-en-Ciel",
+      "description": "Cette page s’est échappée de l’enclos.",
+      "nav": "Page introuvable",
+      "partageAlt": "Page introuvable",
+      "accroche": "Page introuvable"
+    },
+    "stages": {
+      "titre": "Stages de vacances 2027 : Au Pied de l’Arc-en-Ciel",
+      "description": "Carnaval, Pâques, juillet-août, Toussaint : des stages à la ferme pédagogique, 12 enfants au plus, au contact des poneys, des chèvres et des ânes.",
+      "nav": "Stages vacances",
+      "partageAlt": "Un enfant casqué sur un poney, prêt pour la balade",
+      "accroche": "Une semaine à la ferme"
+    },
+    "activites": {
+      "titre": "Activités : biberons, balades et anniversaires à la ferme",
+      "description": "Biberonner un chevreau (30 €, environ 45 min, dès décembre), balades avec les poneys ou les ânes, anniversaire à la ferme, sur réservation.",
+      "nav": "Activités",
+      "partageAlt": "Un chevreau blanc couché dans le foin",
+      "accroche": "Biberons, balades et anniversaires"
+    },
+    "la-ferme": {
+      "titre": "La ferme : 3 hectares au Pinchart, Ottignies-LLN",
+      "description": "Le vieux pont, les prairies, le petit bois et ses habitants : 12 poneys, 15 chèvres, 2 cochons et quelques poules.",
+      "nav": "La ferme",
+      "partageAlt": "Le vieux pont de bois au-dessus de la rivière",
+      "accroche": "3 hectares au Pinchart"
+    },
+    "contact": {
+      "titre": "Contact et accès : Au Pied de l’Arc-en-Ciel",
+      "description": "Rue des Prairies 27, 1340 Ottignies-Louvain-la-Neuve. Tiffany : 0496 41 25 31. Soutenir l’ASBL : virement ou Bancontact.",
+      "nav": "Contact & accès",
+      "partageAlt": "Tiffany, près du poney blanc",
+      "accroche": "Contact & accès"
+    }
+  },
+  "accueil": {
+    "hero": {
+      "surtitre": "Ferme pédagogique · 3 hectares au Pinchart",
+      "l1": "Des rencontres",
+      "l2a": "vécues",
+      "l2b": ", pas regardées",
+      "l3": "de loin",
+      "texte": "Avec 12 poneys, 15 chèvres, 2 cochons et quelques poules, les enfants rencontrent les animaux, découvrent la nature et s’émerveillent.",
+      "action": "Voir les stages 2027",
+      "action2": "Faire le tour de la ferme",
+      "info": "Stages 2027 · 12 enfants au plus",
+      "alt": "Un garçon tout sourire tient deux canetons dans ses bras"
+    },
+    "tour": {
+      "surtitre": "Le tour de la ferme",
+      "titre": "Suivez les bottes",
+      "intro": "Plan dessiné, pas à l’échelle : 3 hectares de prairies et de bois, au bord d’une rivière que visitent les castors.",
+      "halte": "Halte",
+      "sur": "sur",
+      "h1": {
+        "titre": "L’entrée",
+        "texte": "Le panneau d’accueil vous présente déjà quatre habitants : Lipton, Bueno, Ralph et Ginny.",
+        "puce": "Rue des Prairies 27"
+      },
+      "h2": {
+        "titre": "Le vieux pont",
+        "texte": "Un vieux pont de bois enjambe la rivière. De l’autre côté : l’espace pique-nique et la détente.",
+        "puce": "La rivière des castors"
+      },
+      "h3": {
+        "titre": "Les chèvres",
+        "texte": "Leurs abris sont tout près du petit bois, avec une nouvelle prairie clôturée. Bueno, le chevreau au bandage rose, s’y est remis d’une chute.",
+        "puce": "15 chèvres"
+      },
+      "h4": {
+        "titre": "Les ânes",
+        "texte": "Un abri ombragé pour les ânes, ceux qu’on emmène en balade calme, en famille.",
+        "puce": "Balade sur réservation"
+      },
+      "h5": {
+        "titre": "Les poneys",
+        "texte": "Prairies et enclos pour les poneys et les chevaux, près de l’espace pique-nique. Lipton est sur le panneau d’entrée.",
+        "puce": "12 poneys"
+      },
+      "h6": {
+        "titre": "La cour de récréation",
+        "texte": "Les deux cochons, dont Ralph, partagent un enclos commun. Et partout, quelques poules, dont Ginny.",
+        "puce": "2 cochons et quelques poules"
+      },
+      "carte": {
+        "entree": "Entrée",
+        "pont": "Vieux pont",
+        "chevres": "Chèvres",
+        "anes": "Ânes",
+        "poneys": "Poneys",
+        "cochons": "Cochons",
+        "riviere": "Rivière",
+        "bois": "Petit bois",
+        "piquenique": "Pique-nique"
+      },
+      "finAction": "Les stages 2027"
+    },
+    "stages": {
+      "surtitre": "Stages de vacances 2027",
+      "titre": "Une semaine à la ferme, en petit groupe",
+      "texte": "Quatre périodes de vacances scolaires et 12 enfants au plus, pour que chacun ait le temps de vraiment rencontrer les animaux.",
+      "dates": "Les dates 2027 arrivent : laissez vos coordonnées, Tiffany vous prévient dès qu’elles sont fixées.",
+      "faire": "Ce que font les enfants",
+      "action": "Demander une place",
+      "lien": "Tout sur les stages"
+    },
+    "activites": {
+      "surtitre": "Activités, seul ou en famille",
+      "titre": "Un biberon, une balade ou une fête",
+      "texte": "Au rythme des animaux, sur réservation.",
+      "lien": "Toutes les activités",
+      "reserver": "Réserver"
+    },
+    "tiffany": {
+      "surtitre": "Qui vous accueille",
+      "titre": "Tiffany, et des bénévoles au grand cœur",
+      "texte": "Responsable de la ferme et de l’ASBL, Tiffany a lancé le projet en 2015. Après dix ans à Chaumont-Gistoux, la ferme s’est installée au Pinchart, à Ottignies. Les animaux « hors normes » y ont trouvé leur place, et tout s’est construit pas à pas, au fil de ce que vivent les enfants.",
+      "citation": "Offrir aux enfants un espace pour « grandir autrement, au contact du vivant ».",
+      "benevoles": "Michel et Martine, bénévoles, viennent de Bruxelles chaque mercredi après-midi.",
+      "lien": "Découvrir la ferme"
+    },
+    "avis": {
+      "titre": "Les familles en parlent",
+      "note": "3 avis, 5 étoiles sur 5",
+      "a1": {
+        "nom": "Lauranne",
+        "role": "maman",
+        "texte": "Son fils a adoré son stage et veut déjà revenir l’an prochain."
+      },
+      "a2": {
+        "nom": "Mia",
+        "role": "en famille",
+        "texte": "Une activité en famille qui les a reconnectés à la nature et aux animaux."
+      },
+      "a3": {
+        "nom": "Michel et Martine",
+        "role": "bénévoles",
+        "texte": "Chaque mercredi après-midi, ils viennent de Bruxelles : pour eux, la ferme, c’est la décompression assurée."
+      },
+      "source": "Avis publiés sur le site actuel, résumés ici."
+    },
+    "soutenir": {
+      "titre": "100 % des dons pour les animaux",
+      "texte": "La ferme, c’est aussi une grande famille à nourrir, soigner et accueillir chaque jour.",
+      "poneys": "poneys",
+      "chevres": "chèvres",
+      "cochons": "cochons",
+      "poules": "Et quelques poules",
+      "action": "Soutenir l’ASBL"
+    },
+    "appel": {
+      "titre": "On vous garde une place ?",
+      "texte": "Pour un stage, un biberon ou une balade, Tiffany vous répond.",
+      "adresse": "Rue des Prairies 27, 1340 Ottignies-Louvain-la-Neuve",
+      "reserve": "Visites et activités uniquement sur réservation.",
+      "ecrire": "Écrire à la ferme",
+      "alt": "Câlin à un poney couché, un chat noir tout près"
+    }
+  },
+  "introuvable": {
+    "titre": "Cette page s’est échappée de l’enclos",
+    "texte": "On a cherché partout, même derrière le petit bois. Revenez à l’accueil, on vous fait faire le tour.",
+    "retour": "Retour à l’accueil",
+    "alt": "Une fillette lit contre un arbre, un chevreau couché contre elle"
+  },
+  "formulaire": {
+    "nom": "Votre nom",
+    "email": "E-mail",
+    "tel": "Téléphone",
+    "message": "Votre message",
+    "envoyer": "Envoyer la demande",
+    "donnees": "Vos coordonnées servent seulement à vous répondre. Politique de confidentialité : à compléter.",
+    "simule": "Maquette : rien n’est envoyé."
+  },
+  "stages": {
+    "surtitre": "Stages de vacances 2027",
+    "titre1": "Des vacances",
+    "titre2": "les mains dans",
+    "titre3": "la paille",
+    "texte": "Carnaval, Pâques, juillet-août, Toussaint : quatre périodes à la ferme, en petit groupe, au contact des poneys, des chèvres, des ânes et des poules.",
+    "action": "Demander une place",
+    "info": "Dates 2027 annoncées très bientôt",
+    "badge": "enfants au plus",
+    "alt": "Un enfant casqué sur un poney, tenu par une animatrice souriante",
+    "periodes": {
+      "titre": "Quatre périodes dans l’année",
+      "texte": "Les dates 2027 ne sont pas encore fixées : laissez vos coordonnées, Tiffany vous prévient dès qu’elles le sont.",
+      "bientot": "Dates à venir"
+    },
+    "douze": {
+      "titre": "12 enfants, pas un de plus",
+      "texte": "Des petits groupes, pour que chaque enfant ait le temps de brosser, de nourrir, de promener, et de revenir vers l’animal qui l’a touché."
+    },
+    "faire": {
+      "titre": "Ce que font les enfants",
+      "texte": "Des journées au contact des animaux, d’après les photos des stages précédents."
+    },
+    "avis": {
+      "texte": "Son fils a adoré son stage et veut déjà revenir l’an prochain.",
+      "nom": "Lauranne",
+      "role": "maman"
+    },
+    "inscription": {
+      "titre": "Demander une place",
+      "texte": "Choisissez la période : Tiffany vous recontacte pour les dates et les détails.",
+      "periode": "Période",
+      "enfant": "Prénom de l’enfant",
+      "age": "Âge de l’enfant",
+      "alt": "Une paire de petites bottes en caoutchouc posée dans l’herbe"
+    },
+    "fin": {
+      "titre": "Une question avant d’inscrire votre enfant ?",
+      "texte": "Tiffany vous répond au téléphone."
+    }
+  },
+  "activites": {
+    "surtitre": "Activités à la ferme",
+    "titre": "Biberonner un chevreau",
+    "prix": "30 €",
+    "texte": "Découvrir les premiers instants de vie des chevreaux, biberon en main. Environ 45 minutes, sur réservation.",
+    "action": "Réserver un biberon",
+    "info": "Dès décembre, selon les naissances",
+    "alt": "Un chevreau blanc couché dans le foin regarde l’objectif",
+    "liste": {
+      "titre": "Seul ou en famille, au rythme des animaux",
+      "texte": "Quatre façons de passer un moment à la ferme."
+    },
+    "reserver": "Réserver",
+    "bon": {
+      "titre": "Bon à savoir",
+      "b1": "Toutes les activités se font sur réservation.",
+      "b2": "Les biberons dépendent des naissances : à partir de décembre.",
+      "b3": "Pour le biberon, pensez à prendre votre appareil photo."
+    },
+    "form": {
+      "titre": "Réserver une activité",
+      "texte": "Dites-nous ce qui vous ferait plaisir : Tiffany vous propose un moment.",
+      "activite": "Activité",
+      "date": "Date souhaitée",
+      "personnes": "Nombre de personnes"
+    },
+    "fin": {
+      "titre": "Et pour une semaine entière ?",
+      "texte": "Les stages de vacances 2027 : carnaval, Pâques, juillet-août et Toussaint.",
+      "action": "Voir les stages"
+    }
+  },
+  "ferme": {
+    "surtitre": "La ferme",
+    "titre": "3 hectares au Pinchart",
+    "texte": "Des prairies, un petit bois et une rivière que visitent les castors, dans le quartier du Pinchart, à Ottignies-Louvain-la-Neuve.",
+    "action": "Venir à la ferme",
+    "info": "Visites sur réservation",
+    "alt": "Le vieux pont de bois au-dessus de la rivière, sous les arbres",
+    "histoire": {
+      "titre": "Une ferme construite pas à pas",
+      "e1t": "2015",
+      "e1": "Tiffany lance le projet à Chaumont-Gistoux.",
+      "e2t": "Dix ans",
+      "e2": "La ferme grandit, au fil de ce que vivent les enfants.",
+      "e3t": "Aujourd’hui",
+      "e3": "Installée au Pinchart, à Ottignies, dans une vallée bordée par une rivière.",
+      "texte": "Les animaux « hors normes » y ont trouvé leur place."
+    },
+    "habitants": {
+      "titre": "Les habitants",
+      "texte": "Une grande famille à nourrir, soigner et accueillir chaque jour.",
+      "poneys": "poneys",
+      "chevres": "chèvres",
+      "cochons": "cochons",
+      "poules": "et quelques poules",
+      "aussi": "Et aussi des ânes, des chevaux, des lapins et des canards.",
+      "panneau": "Sur le panneau d’entrée : Lipton, Bueno, Ralph et Ginny.",
+      "bueno": "Bueno, le chevreau au bandage rose",
+      "buenoTexte": "Blessé à une patte après une chute sans gravité, il a été soigné. C’est lui qui vous accueille sur le panneau d’entrée."
+    },
+    "lieux": {
+      "titre": "Les coins de la ferme",
+      "texte": "Le vieux pont mène à l’espace pique-nique ; un chemin relie l’enclos des chèvres au coin des lapins."
+    },
+    "benevoles": {
+      "titre": "Des bénévoles au grand cœur",
+      "texte": "Tiffany et ses bénévoles font vivre la ferme sans rémunération. Michel et Martine viennent de Bruxelles chaque mercredi après-midi : pour eux, c’est la décompression assurée."
+    },
+    "fin": {
+      "titre": "Envie de la voir en vrai ?",
+      "texte": "La ferme se visite sur réservation, avec Tiffany.",
+      "action": "Contact & accès"
+    }
+  },
+  "contact": {
+    "surtitre": "Contact & accès",
+    "titre": "Tiffany vous répond",
+    "texte": "Pour un stage, un biberon, une balade ou un anniversaire, appelez ou écrivez : Tiffany vous rappelle.",
+    "info": "Visites et activités uniquement sur réservation",
+    "alt": "Tiffany, accroupie près du poney blanc, sourit",
+    "ecrire": {
+      "titre": "Écrire à la ferme",
+      "sujet": "C’est pour",
+      "s1": "Un stage de vacances",
+      "s2": "Biberonner un chevreau",
+      "s3": "Une balade avec les poneys ou les ânes",
+      "s4": "Un anniversaire à la ferme",
+      "s5": "Soutenir l’ASBL",
+      "s6": "Autre chose"
+    },
+    "acces": {
+      "titre": "Venir au Pinchart",
+      "texte": "Rue des Prairies 27, 1340 Ottignies-Louvain-la-Neuve. Plan dessiné, pas à l’échelle.",
+      "maps": "Ouvrir dans Google Maps",
+      "rue1": "Rue des Prairies",
+      "rue2": "Rue de Pinchart",
+      "ferme": "La ferme"
+    },
+    "soutenir": {
+      "titre": "Soutenir l’ASBL",
+      "texte": "100 % des dons sont consacrés aux animaux et aux infrastructures. En remerciement, vous recevez une photo en lien avec votre don.",
+      "p1": "Infrastructures",
+      "p2": "Nourriture",
+      "p3": "Prairies et engrais",
+      "p4": "Soins vétérinaires",
+      "virement": "Par virement",
+      "iban": "IBAN",
+      "communication": "En communication : votre adresse e-mail.",
+      "copier": "Copier l’IBAN",
+      "copie": "IBAN copié",
+      "bancontact": "Par Bancontact, Payconiq ou Wero",
+      "bancontactTexte": "Avec le QR code de la ferme, à scanner depuis l’application de votre banque.",
+      "benevole": "Tiffany et ses bénévoles travaillent sans rémunération."
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "nom": "Au Pied de l’Arc-en-Ciel",
+  "adresse": "https://aupieddelarcenciel-maquette.vercel.app",
+  "siteActuel": "www.aupieddelarcenciel.be",
+  "version": 1,
+  "langues": ["fr"],
+  "navigation": ["accueil", "stages", "activites", "la-ferme", "contact"],
+  "actionEntete": { "page": "stages", "ancre": "inscription" },
+  "couleurs": { "fond": "#F1F5E6", "texte": "#1F3B2D", "voile": "#1F3B2D", "theme": "#F1F5E6", "ouverture": "#1F3B2D", "menu": "#1F3B2D" },
+  "formeVoile": "vague",
+  "contact": { "telephone": "0496 41 25 31", "telephoneLien": "+32496412531", "email": "contact@aupieddelarcenciel.be", "adresse": "Rue des Prairies 27, 1340 Ottignies-Louvain-la-Neuve" },
+  "polices": ["/assets/fonts/bricolage-grotesque.woff2"],
+  "imagePartage": "ouverture-1280.webp",
+  "curseur": false
+}

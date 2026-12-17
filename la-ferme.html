@@ -1,0 +1,234 @@
+<!doctype html>
+<html lang="fr" data-v="1">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>La ferme : 3 hectares au Pinchart, Ottignies-LLN</title>
+<meta name="description" content="Le vieux pont, les prairies, le petit bois et ses habitants : 12 poneys, 15 chèvres, 2 cochons et quelques poules.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://aupieddelarcenciel-maquette.vercel.app/la-ferme">
+<style>:root{--fond:#F1F5E6;--texte:#1F3B2D;--voile-fond:#1F3B2D;--ouverture-fond:#1F3B2D;--menu-fond:#1F3B2D}:root { --entete-h: 72px; --barres-h: 0px; } html { background: var(--fond); color: var(--texte); scrollbar-gutter: stable; } body { margin: 0; background: var(--fond); } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime] { opacity: 0; } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime].vu { opacity: 1; } [data-voile] { position: fixed; inset: 0; z-index: 900; background: var(--voile-fond); transform: translateY(100%); visibility: hidden; pointer-events: none; } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) [data-voile] { transform: none; visibility: visible; } html.secours [data-voile] { visibility: hidden !important; } .ouverture-panneau { position: fixed; inset: 0; z-index: 850; display: none; place-content: center; justify-items: center; background: var(--ouverture-fond, var(--voile-fond)); color: var(--fond); text-align: center; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) .ouverture-panneau { display: grid; } html.defilement-bloque, html.defilement-bloque body, html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie), html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) body, html[data-arrivee="voile"]:not(.voile-leve):not(.secours), html[data-arrivee="voile"]:not(.voile-leve):not(.secours) body { overflow: hidden; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) { background-color: var(--ouverture-fond, var(--voile-fond)); } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) { background-color: var(--voile-fond); }</style>
+<script>(function () {
+var d = document.documentElement, ss = null, ls = null;
+try { ss = window.sessionStorage; ls = window.localStorage; } catch (e) {}
+d.classList.add('js');
+var nav = performance.getEntriesByType ? performance.getEntriesByType('navigation')[0] : null;
+var type = nav ? nav.type : 'navigate';
+var depart = null;
+try { depart = JSON.parse(ss.getItem('socle:depart') || 'null'); ss.removeItem('socle:depart'); } catch (e) {}
+if (depart && !(Date.now() - depart.t < 15000)) depart = null;
+var mode = type === 'back_forward' ? 'retour' : type === 'reload' ? 'intro' : depart ? 'voile' : 'intro';
+d.setAttribute('data-arrivee', mode);
+if (mode === 'voile' && depart.couleur) d.style.setProperty('--voile-fond', depart.couleur);
+if (type === 'reload' && 'scrollRestoration' in history) {
+history.scrollRestoration = 'manual';
+}
+try {
+var choisie = ls && ls.getItem('socle:langue');
+var langue = (d.lang || '').slice(0, 2);
+if (choisie && choisie !== langue && type === 'navigate' && !depart) {
+var alt = document.querySelector('link[rel="alternate"][hreflang="' + choisie + '"]');
+if (alt) location.replace(new URL(alt.href).pathname + location.search + location.hash);
+}
+} catch (e) {}
+setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('secours'); }, 2000);
+})();</script>
+<link rel="preload" href="/assets/fonts/bricolage-grotesque.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/css/socle.css?v=1">
+<link rel="stylesheet" href="/assets/css/site.css?v=1">
+<style>@font-face{font-family:'Bricolage Grotesque';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'DM Sans';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Bricolage secours';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'DM secours';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}</style>
+<link rel="modulepreload" href="/assets/js/site.js?v=1">
+<link rel="modulepreload" href="/assets/js/socle/index.js?v=1">
+<script src="/assets/vendor/gsap.min.js" defer></script>
+<script src="/assets/vendor/ScrollTrigger.min.js" defer></script>
+<script src="/assets/vendor/SplitText.min.js" defer></script>
+<script type="module" src="/assets/js/site.js?v=1"></script>
+<meta name="theme-color" content="#F1F5E6">
+<link rel="icon" href="/assets/images/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Au Pied de l’Arc-en-Ciel">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:title" content="La ferme : 3 hectares au Pinchart, Ottignies-LLN">
+<meta property="og:description" content="Le vieux pont, les prairies, le petit bois et ses habitants : 12 poneys, 15 chèvres, 2 cochons et quelques poules.">
+<meta property="og:url" content="https://aupieddelarcenciel-maquette.vercel.app/la-ferme">
+<meta property="og:image" content="https://aupieddelarcenciel-maquette.vercel.app/assets/partage/la-ferme-fr.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Le vieux pont de bois au-dessus de la rivière">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"LocalBusiness","name":"Au Pied de l’Arc-en-Ciel","description":"Ferme pédagogique (ASBL) de 3 hectares au Pinchart : stages de vacances, biberons de chevreaux, balades avec les poneys et les ânes, anniversaires.","url":"https://aupieddelarcenciel-maquette.vercel.app/","telephone":"+32496412531","email":"contact@aupieddelarcenciel.be","address":{"@type":"PostalAddress","streetAddress":"Rue des Prairies 27","postalCode":"1340","addressLocality":"Ottignies-Louvain-la-Neuve","addressCountry":"BE"}}</script>
+</head>
+<body id="haut">
+<div data-voile data-forme="vague" aria-hidden="true"><svg class="voile-vague voile-vague--haut" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true"><path d="M0 120 C 240 20 480 20 720 70 S 1200 130 1440 40 V 120 H 0 Z"/></svg><svg class="voile-vague voile-vague--bas" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true"><path d="M0 0 C 240 100 480 100 720 50 S 1200 -10 1440 80 V 0 H 0 Z"/></svg><div class="voile-contenu"><img src="/assets/images/logo-clair.svg" alt="" width="84" height="47"><span data-voile-libelle>La ferme</span></div></div>
+<div class="ouverture-panneau" data-ouverture aria-hidden="true">
+  <svg class="ouverture-logo" viewBox="0 2 100 56" aria-hidden="true" data-ouverture-objet><path class="arc-bande" d="M6 52 A44 44 0 0 1 94 52" pathLength="1" stroke="#DF6761"/><path class="arc-bande" d="M12 52 A38 38 0 0 1 88 52" pathLength="1" stroke="#F49C54"/><path class="arc-bande" d="M18 52 A32 32 0 0 1 82 52" pathLength="1" stroke="#F6DE6A"/><path class="arc-bande" d="M24 52 A26 26 0 0 1 76 52" pathLength="1" stroke="#8BB17E"/><path class="arc-bande" d="M30 52 A20 20 0 0 1 70 52" pathLength="1" stroke="#6E8BB0"/><path class="arc-bande" d="M36 52 A14 14 0 0 1 64 52" pathLength="1" stroke="#9C76A5"/></svg>
+  <p class="ouverture-nom">Au Pied de l’Arc-en-Ciel</p>
+  <span class="ouverture-trait"></span>
+  <p class="ouverture-ligne">Ferme pédagogique · Ottignies-Louvain-la-Neuve</p>
+</div>
+<a class="evitement" href="#contenu">Aller au contenu</a>
+<header data-entete>
+  <div class="entete-rangee">
+    <a class="entete-logo" href="/" aria-label="Au Pied de l’Arc-en-Ciel" data-libelle="Accueil">
+      <img src="/assets/images/logo.svg" alt="" width="50" height="28"><span>Au Pied de l’Arc-en-Ciel</span>
+    </a>
+    <nav data-nav aria-label="Navigation principale">
+      <ul><li><a href="/stages" data-libelle="Stages vacances">Stages vacances</a></li><li><a href="/activites" data-libelle="Activités">Activités</a></li><li><a href="/la-ferme" data-libelle="La ferme" aria-current="page">La ferme</a></li><li><a href="/contact" data-libelle="Contact &amp; accès">Contact &amp; accès</a></li></ul>
+    </nav>
+    <div class="entete-actions">
+      <a class="bouton" href="/stages#inscription" data-libelle="Stages vacances">Demander une place</a>
+      <button type="button" data-menu-bouton aria-controls="menu" aria-expanded="false" data-libelle-ouvrir="Menu" data-libelle-fermer="Fermer"><span data-libelle-bouton>Menu</span></button>
+      <a class="menu-sansjs" href="#menu" data-menu-lien>Menu</a>
+    </div>
+  </div>
+</header>
+<script>/* Avant le premier affichage : rangées de la navigation (même règle que ajusterNav dans assets/js/socle/entete.js)
+   et hauteur réelle de l'en-tête, pour que rien ne saute quand le JavaScript du site prend la main. */
+(function () {
+  var h = document.documentElement, u = document.querySelector('[data-nav] ul'), e = document.querySelector('[data-entete]');
+  if (u) {
+    var deborde = function () { return u.scrollWidth > u.clientWidth + 1; }, c = deborde();
+    if (c && window.matchMedia('(min-width: 900px)').matches) {
+      h.classList.add('nav-deux-rangees'); c = deborde();
+      if (c) { h.classList.add('nav-deux-lignes'); var a = u.querySelector('a'); c = !a || u.getBoundingClientRect().height > a.getBoundingClientRect().height * 2.5; }
+      if (c) h.classList.remove('nav-deux-rangees', 'nav-deux-lignes');
+    }
+    if (c) h.classList.add('nav-compacte');
+  }
+  if (e) h.style.setProperty('--entete-h', Math.round(e.getBoundingClientRect().height) + 'px');
+})();</script>
+<span id="menu-ferme" aria-hidden="true"></span>
+<div id="menu" data-menu role="dialog" aria-modal="true" aria-label="Menu">
+  <p class="menu-sansjs-fermer"><a href="#menu-ferme">Fermer</a></p>
+  <ul><li style="--i:0"><a href="/" class="menu-lien" data-libelle="Accueil">Accueil</a></li><li style="--i:1"><a href="/stages" class="menu-lien" data-libelle="Stages vacances">Stages vacances</a></li><li style="--i:2"><a href="/activites" class="menu-lien" data-libelle="Activités">Activités</a></li><li style="--i:3"><a href="/la-ferme" class="menu-lien" data-libelle="La ferme" aria-current="page">La ferme</a></li><li style="--i:4"><a href="/contact" class="menu-lien" data-libelle="Contact &amp; accès">Contact &amp; accès</a></li></ul>
+  <p><a class="bouton" href="tel:+32496412531">Appeler 0496 41 25 31</a></p>
+</div>
+<main id="contenu" tabindex="-1">
+<section class="ouv-plein fond-sapin" id="debut">
+  <figure class="media ouv-plein-photo" data-prioritaire data-fx="parallaxe" data-iris-centre style="--cadrage:50% 50%">
+  <picture><source media="(max-width: 760px) and (orientation: portrait)" srcset="/assets/images/ferme-ouverture-mobile-640.webp 640w, /assets/images/ferme-ouverture-mobile-1080.webp 1080w" sizes="100vw">
+    <img src="/assets/images/ferme-ouverture-1280.webp" srcset="/assets/images/ferme-ouverture-640.webp 640w, /assets/images/ferme-ouverture-1280.webp 1280w, /assets/images/ferme-ouverture-1920.webp 1920w" sizes="100vw" alt="Le vieux pont de bois au-dessus de la rivière, sous les arbres" width="1280" height="720" fetchpriority="high" loading="eager" decoding="sync">
+  </picture>
+</figure>
+  <div class="ouv-plein-carte fond-blanc">
+    <p class="surtitre" data-anime>La ferme</p>
+    <h1 data-anime="lignes">3 hectares au Pinchart</h1>
+    <p class="ouv-intro masque-ecran-bas" data-anime>Des prairies, un petit bois et une rivière que visitent les castors, dans le quartier du Pinchart, à Ottignies-Louvain-la-Neuve.</p>
+    <p class="ouv-actions" data-anime><a href="/contact#acces" class="bouton" data-libelle="Contact &amp; accès" data-action-principale>Venir à la ferme</a></p>
+    <p class="ouv-info" data-anime data-info-cle>Visites sur réservation</p>
+  </div>
+</section>
+<section class="histoire conteneur" id="histoire">
+  <div class="section-tete">
+    <h2 data-anime="lignes">Une ferme construite pas à pas</h2>
+    <p data-anime>Les animaux « hors normes » y ont trouvé leur place.</p>
+  </div>
+  <ol class="frise" data-effet="frise-ferme">
+    <li><b>2015</b><p>Tiffany lance le projet à Chaumont-Gistoux.</p></li>
+    <li><b>Dix ans</b><p>La ferme grandit, au fil de ce que vivent les enfants.</p></li>
+    <li><b>Aujourd’hui</b><p>Installée au Pinchart, à Ottignies, dans une vallée bordée par une rivière.</p></li>
+    <span class="frise-trait" aria-hidden="true"></span>
+  </ol>
+</section>
+<section class="habitants fond-paille" id="habitants">
+  <div class="conteneur habitants-grille">
+    <div>
+      <h2 data-anime="lignes">Les habitants</h2>
+      <p data-anime>Une grande famille à nourrir, soigner et accueillir chaque jour.</p>
+      <ul class="compteurs compteurs--ferme" data-anime="cascade">
+        <li><b data-compteur="12">12</b><span>poneys</span></li>
+        <li><b data-compteur="15">15</b><span>chèvres</span></li>
+        <li><b data-compteur="2">2</b><span>cochons</span></li>
+        <li class="compteur-poules"><span>et quelques poules</span></li>
+      </ul>
+      <p data-anime>Et aussi des ânes, des chevaux, des lapins et des canards.</p>
+      <p class="panneau-noms" data-anime>Sur le panneau d’entrée : Lipton, Bueno, Ralph et Ginny.</p>
+    </div>
+    <figure class="bueno" data-effet="bueno-boite">
+      <figure class="media bueno-photo" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/ferme-bueno-784.webp" srcset="/assets/images/ferme-bueno-480.webp 480w, /assets/images/ferme-bueno-640.webp 640w, /assets/images/ferme-bueno-784.webp 784w" sizes="(max-width: 760px) 80vw, 34vw" alt="Bueno, le chevreau au bandage rose" width="784" height="980" loading="lazy" decoding="async">
+  </picture>
+</figure>
+      <figcaption class="bueno-legende"><strong>Bueno, le chevreau au bandage rose</strong><span>Blessé à une patte après une chute sans gravité, il a été soigné. C’est lui qui vous accueille sur le panneau d’entrée.</span></figcaption>
+    </figure>
+  </div>
+</section>
+<section class="lieux" id="lieux">
+  <div class="conteneur section-tete">
+    <h2 data-anime="lignes">Les coins de la ferme</h2>
+    <p data-anime>Le vieux pont mène à l’espace pique-nique ; un chemin relie l’enclos des chèvres au coin des lapins.</p>
+  </div>
+  <div class="lieux-cadre" tabindex="0" role="region" aria-label="Les coins de la ferme"><ul class="lieux-piste" data-galerie data-effet="lieux-glissent">
+    <li class="lieu"><figure class="media lieu-photo" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/lieu-chemin-960.webp" srcset="/assets/images/lieu-chemin-480.webp 480w, /assets/images/lieu-chemin-640.webp 640w, /assets/images/lieu-chemin-960.webp 960w" sizes="(max-width: 760px) 78vw, 30vw" alt="Le chemin qui longe l&#39;enclos des chèvres" width="960" height="720" loading="lazy" decoding="async">
+  </picture>
+</figure><p>Le chemin le long des chèvres</p></li><li class="lieu"><figure class="media lieu-photo" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/lieu-boxes-960.webp" srcset="/assets/images/lieu-boxes-480.webp 480w, /assets/images/lieu-boxes-640.webp 640w, /assets/images/lieu-boxes-960.webp 960w" sizes="(max-width: 760px) 78vw, 30vw" alt="Les boxes des chèvres, en bois, au bord du petit bois" width="960" height="720" loading="lazy" decoding="async">
+  </picture>
+</figure><p>Les boxes des chèvres</p></li><li class="lieu"><figure class="media lieu-photo" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/lieu-prairie-960.webp" srcset="/assets/images/lieu-prairie-480.webp 480w, /assets/images/lieu-prairie-640.webp 640w, /assets/images/lieu-prairie-960.webp 960w" sizes="(max-width: 760px) 78vw, 30vw" alt="La nouvelle prairie clôturée, vue depuis le chemin" width="960" height="720" loading="lazy" decoding="async">
+  </picture>
+</figure><p>La nouvelle prairie</p></li><li class="lieu"><figure class="media lieu-photo" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/lieu-piquenique-960.webp" srcset="/assets/images/lieu-piquenique-480.webp 480w, /assets/images/lieu-piquenique-640.webp 640w, /assets/images/lieu-piquenique-960.webp 960w" sizes="(max-width: 760px) 78vw, 30vw" alt="L&#39;espace pique-nique et ses tables, au bord de l&#39;enclos" width="960" height="720" loading="lazy" decoding="async">
+  </picture>
+</figure><p>L’espace pique-nique</p></li><li class="lieu"><figure class="media lieu-photo" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/lieu-chevaux-960.webp" srcset="/assets/images/lieu-chevaux-480.webp 480w, /assets/images/lieu-chevaux-640.webp 640w, /assets/images/lieu-chevaux-960.webp 960w" sizes="(max-width: 760px) 78vw, 30vw" alt="Deux chevaux broutent l&#39;herbe de la prairie" width="960" height="720" loading="lazy" decoding="async">
+  </picture>
+</figure><p>Les chevaux dans la prairie</p></li><li class="lieu"><figure class="media lieu-photo" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/lieu-poules-960.webp" srcset="/assets/images/lieu-poules-480.webp 480w, /assets/images/lieu-poules-640.webp 640w, /assets/images/lieu-poules-960.webp 960w" sizes="(max-width: 760px) 78vw, 30vw" alt="Trois poules dans les hautes herbes" width="960" height="720" loading="lazy" decoding="async">
+  </picture>
+</figure><p>Les poules</p></li><li class="lieu"><figure class="media lieu-photo" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/ferme-poney-960.webp" srcset="/assets/images/ferme-poney-480.webp 480w, /assets/images/ferme-poney-640.webp 640w, /assets/images/ferme-poney-960.webp 960w" sizes="(max-width: 760px) 78vw, 30vw" alt="Un poney alezan à crinière blonde derrière le grillage" width="960" height="720" loading="lazy" decoding="async">
+  </picture>
+</figure><p>Un des poneys</p></li><li class="lieu"><figure class="media lieu-photo" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/ferme-chevres-960.webp" srcset="/assets/images/ferme-chevres-480.webp 480w, /assets/images/ferme-chevres-640.webp 640w, /assets/images/ferme-chevres-960.webp 960w" sizes="(max-width: 760px) 78vw, 30vw" alt="Deux chèvres curieuses à la porte de leur abri" width="960" height="720" loading="lazy" decoding="async">
+  </picture>
+</figure><p>Les chèvres à leur porte</p></li>
+  </ul></div>
+</section>
+<section class="benevoles fond-sapin" id="benevoles">
+  <div class="conteneur benevoles-grille">
+    <h2 data-anime="lignes">Des bénévoles au grand cœur</h2>
+    <p data-anime>Tiffany et ses bénévoles font vivre la ferme sans rémunération. Michel et Martine viennent de Bruxelles chaque mercredi après-midi : pour eux, c’est la décompression assurée.</p>
+  </div>
+</section>
+<section class="fin-courte conteneur" id="visite">
+  <h2 data-anime="lignes">Envie de la voir en vrai ?</h2>
+  <p data-anime>La ferme se visite sur réservation, avec Tiffany. <a href="/contact" class="bouton" data-libelle="Contact &amp; accès">Contact &amp; accès</a></p>
+</section>
+</main>
+<footer class="pied fond-sapin" id="pied">
+  <div class="conteneur pied-grille">
+    <div>
+      <p><strong>Au Pied de l’Arc-en-Ciel</strong></p>
+      <p>Rue des Prairies 27, 1340 Ottignies-Louvain-la-Neuve<br><a href="tel:+32496412531">0496 41 25 31</a><br><a href="mailto:contact@aupieddelarcenciel.be">contact@aupieddelarcenciel.be</a></p>
+    </div>
+    <nav aria-label="Plan du site">
+      <p><strong>Plan du site</strong></p>
+      <ul><li><a href="/" data-libelle="Accueil">Accueil</a></li><li><a href="/stages" data-libelle="Stages vacances">Stages vacances</a></li><li><a href="/activites" data-libelle="Activités">Activités</a></li><li><a href="/la-ferme" data-libelle="La ferme" aria-current="page">La ferme</a></li><li><a href="/contact" data-libelle="Contact &amp; accès">Contact &amp; accès</a></li></ul>
+    </nav>
+    <div>
+      <p><strong>Une ASBL</strong></p>
+      <p>Tiffany et ses bénévoles font vivre la ferme sans rémunération. 100 % des dons vont aux animaux et aux infrastructures.</p>
+      <p><a href="#haut" data-sans-transition>Retour en haut</a></p>
+    </div>
+  </div>
+  <div class="conteneur pied-bas"><p>Mentions légales · Politique de confidentialité : à compléter</p><p>Maquette de présentation : formulaires et réservations simulés, rien n’est envoyé.</p><p>© Au Pied de l’Arc-en-Ciel ASBL</p></div>
+  <svg class="pied-poules" viewBox="0 0 400 60" aria-hidden="true" data-visuel data-effet="poules-picorent"><g transform="translate(70 12)"><g class="poule"><use href="#poule" width="60" height="48"/></g></g><g transform="translate(300 12) scale(-1 1)"><g class="poule poule--2"><use href="#poule" width="60" height="48"/></g></g><defs><symbol id="poule" viewBox="0 0 60 48"><path d="M12 30c0-11 9-20 21-20 6 0 10 3 12 7l8-3-3 7c1 2 1 4 1 6 0 10-9 17-20 17S12 40 12 30z" fill="#C2693B"/><path d="M41 12c1-4 4-6 6-5-1 1-1 3 0 4" fill="#B53A27"/><circle cx="44" cy="17" r="1.6" fill="#1F3B2D"/><path d="M50 18l6 2-6 2z" fill="#F2B33D"/><path d="M14 26c-5-4-10-3-12 0 4 0 7 2 9 5" fill="#8E4A28"/><path d="M28 46v-3M36 46v-3" stroke="#F2B33D" stroke-width="2.4" stroke-linecap="round"/></symbol></defs></svg>
+</footer>
+<div data-barre-fixe>
+  <a class="bouton bouton--contour" href="tel:+32496412531">Appeler</a>
+  <a class="bouton" href="/stages#inscription" data-libelle="Stages vacances">Demander une place</a>
+</div>
+</body>
+</html>
