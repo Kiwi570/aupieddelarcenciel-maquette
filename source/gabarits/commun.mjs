@@ -1,6 +1,7 @@
 /* Gabarit commun : head, en-tête, menu, pied de page, barre fixe du téléphone, voile.
    Les conventions data-* sont celles que lisent le socle JavaScript et l'audit (voir le README). */
 import { html, brut } from '../../outils/gabarit.mjs';
+import { anneau, ANIMAUX } from './icones.mjs';
 
 const navigation = (c) => c.site.navigation.filter((cle) => c.pages[cle] && (c.pages[cle].langues || c.langues).includes(c.l));
 
@@ -91,7 +92,7 @@ function entete(c) {
 }
 
 function pied(c) {
-  return html`<footer class="pied fond-sapin" id="pied">
+  return html`<footer class="pied fond-sapin vague-haut" id="pied">
   <div class="conteneur pied-grille">
     <div>
       <p><strong>${c.site.nom}</strong></p>
@@ -108,7 +109,7 @@ function pied(c) {
     </div>
   </div>
   <div class="conteneur pied-bas"><p>${c.t('commun.mentions')}</p><p>${c.t('commun.maquette')}</p><p>© ${c.site.nom} ASBL</p></div>
-  <svg class="pied-poules" viewBox="0 0 400 60" aria-hidden="true" data-visuel data-effet="poules-picorent"><g transform="translate(70 12)"><g class="poule"><use href="#poule" width="60" height="48"/></g></g><g transform="translate(300 12) scale(-1 1)"><g class="poule poule--2"><use href="#poule" width="60" height="48"/></g></g><defs><symbol id="poule" viewBox="0 0 60 48"><path d="M12 30c0-11 9-20 21-20 6 0 10 3 12 7l8-3-3 7c1 2 1 4 1 6 0 10-9 17-20 17S12 40 12 30z" fill="#C2693B"/><path d="M41 12c1-4 4-6 6-5-1 1-1 3 0 4" fill="#B53A27"/><circle cx="44" cy="17" r="1.6" fill="#1F3B2D"/><path d="M50 18l6 2-6 2z" fill="#F2B33D"/><path d="M14 26c-5-4-10-3-12 0 4 0 7 2 9 5" fill="#8E4A28"/><path d="M28 46v-3M36 46v-3" stroke="#F2B33D" stroke-width="2.4" stroke-linecap="round"/></symbol></defs></svg>
+  <div class="pied-poules" aria-hidden="true" data-effet="poules-picorent"><span class="poule">${brut(ANIMAUX.poule)}</span><span class="poule poule--2">${brut(ANIMAUX.poule)}</span><span class="poule poule--3">${brut(ANIMAUX.poule)}</span></div>
 </footer>`;
 }
 
@@ -137,7 +138,7 @@ ${tete(c)}
 <body id="haut">
 ${voile(c)}
 <div class="ouverture-panneau" data-ouverture aria-hidden="true">
-  <svg class="ouverture-logo" viewBox="0 2 100 56" aria-hidden="true" data-ouverture-objet><path class="arc-bande" d="M6 52 A44 44 0 0 1 94 52" pathLength="1" stroke="#DF6761"/><path class="arc-bande" d="M12 52 A38 38 0 0 1 88 52" pathLength="1" stroke="#F49C54"/><path class="arc-bande" d="M18 52 A32 32 0 0 1 82 52" pathLength="1" stroke="#F6DE6A"/><path class="arc-bande" d="M24 52 A26 26 0 0 1 76 52" pathLength="1" stroke="#8BB17E"/><path class="arc-bande" d="M30 52 A20 20 0 0 1 70 52" pathLength="1" stroke="#6E8BB0"/><path class="arc-bande" d="M36 52 A14 14 0 0 1 64 52" pathLength="1" stroke="#9C76A5"/></svg>
+  ${brut(anneau('ouverture-logo', 'data-ouverture-objet'))}
   <p class="ouverture-nom">${c.site.nom}</p>
   <span class="ouverture-trait"></span>
   <p class="ouverture-ligne">${c.t('commun.introLigne')}</p>

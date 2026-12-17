@@ -331,7 +331,8 @@
       "s3": "Une balade avec les poneys ou les ânes",
       "s4": "Un anniversaire à la ferme",
       "s5": "Soutenir l’ASBL",
-      "s6": "Autre chose"
+      "s6": "Autre chose",
+      "intro": "Un stage, un biberon, une balade ou un anniversaire : dites-nous ce qui vous ferait plaisir, Tiffany vous rappelle."
     },
     "acces": {
       "titre": "Venir au Pinchart",
@@ -356,6 +357,12 @@
       "bancontact": "Par Bancontact, Payconiq ou Wero",
       "bancontactTexte": "Avec le QR code de la ferme, à scanner depuis l’application de votre banque.",
       "benevole": "Tiffany et ses bénévoles travaillent sans rémunération."
+    },
+    "pratique": {
+      "tel": "Téléphone",
+      "email": "E-mail",
+      "adresse": "Adresse",
+      "quand": "Quand venir"
     }
   }
 }

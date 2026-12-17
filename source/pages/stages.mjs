@@ -1,15 +1,9 @@
 /* Stages vacances : ouverture scindée (titre, photo et pastille 12), périodes, douze empreintes, journées, pré-inscription. */
 import { html, brut } from '../../outils/gabarit.mjs';
+import { SAISONS, BOTTE } from '../gabarits/icones.mjs';
 
 export const page = { cle: 'stages', fichier: 'stages', imagePartage: 'stages-ouverture-1280.webp' };
 
-const botte = '<svg viewBox="-7 -11 14 22" aria-hidden="true"><path d="M0-10c4 0 6 3 6 7 0 3-2 5-2 7H-4c0-2-2-4-2-7 0-4 2-7 6-7z"/><path d="M-3.6 6h7.2c.4 0 .6.3.6.7C4 9 2.4 10.5 0 10.5S-4 9-4.2 6.7c0-.4.2-.7.6-.7z"/></svg>';
-const ICONES = {
-  carnaval: '<svg viewBox="0 0 48 48" aria-hidden="true"><path d="M6 20c6-4 12-4 18 0 6-4 12-4 18 0-1 9-6 14-11 14-3 0-5-2-7-5-2 3-4 5-7 5-5 0-10-5-11-14z"/><circle cx="15" cy="23" r="3"/><circle cx="33" cy="23" r="3"/></svg>',
-  paques: '<svg viewBox="0 0 48 48" aria-hidden="true"><path d="M24 6c8 0 14 12 14 21s-6 15-14 15-14-6-14-15S16 6 24 6z"/><path d="M12 26l6-4 6 4 6-4 6 4" fill="none"/></svg>',
-  ete: '<svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="9"/><path d="M24 4v7M24 37v7M4 24h7M37 24h7M10 10l5 5M33 33l5 5M38 10l-5 5M15 33l-5 5" fill="none"/></svg>',
-  toussaint: '<svg viewBox="0 0 48 48" aria-hidden="true"><path d="M24 4c6 8 14 10 14 20 0 9-6 15-14 18C16 39 10 33 10 24 10 14 18 12 24 4z"/><path d="M24 12v32" fill="none"/></svg>',
-};
 
 export default (c) => html`
 <section class="ouv-scindee" id="debut">
@@ -32,32 +26,32 @@ export default (c) => html`
     <p data-anime>${c.t('stages.periodes.texte')}</p>
   </div>
   <ol class="saisons" data-anime="cascade">
-    ${c.donnees.stages.periodes.map((p) => html`<li class="saison saison--${p.cle}" id="${p.cle}"><span class="saison-icone">${brut(ICONES[p.cle])}</span><h3>${p.nom}</h3><p class="saison-nom">${p.saison}</p><p class="saison-dates">${c.t('stages.periodes.bientot')}</p>${c.lien('stages', { ancre: 'inscription', params: `periode=${p.cle}`, classe: 'lien-fleche', texte: c.t('stages.action'), attrs: `aria-label="${c.s('stages.action')} : ${p.nom}"` })}</li>`)}
+    ${c.donnees.stages.periodes.map((p) => html`<li class="saison saison--${p.cle}" id="${p.cle}" data-survol="incline"><span class="saison-icone">${brut(SAISONS[p.cle])}</span><h3>${p.nom}</h3><p class="saison-nom">${p.saison}</p><p class="saison-dates">${c.t('stages.periodes.bientot')}</p>${c.lien('stages', { ancre: 'inscription', params: `periode=${p.cle}`, classe: 'lien-fleche', texte: c.t('stages.action'), attrs: `aria-label="${c.s('stages.action')} : ${p.nom}"` })}</li>`)}
   </ol>
 </section>
 
-<section class="douze fond-sapin" id="douze">
+<section class="douze fond-sapin vague-haut vague-bas" id="douze">
   <div class="conteneur douze-grille">
     <div>
       <h2 data-anime="lignes">${c.t('stages.douze.titre')}</h2>
       <p data-anime>${c.t('stages.douze.texte')}</p>
     </div>
-    <ul class="douze-bottes" data-effet="douze-empreintes" aria-hidden="true">${brut(Array.from({ length: 12 }, (_, i) => `<li style="--i:${i}">${botte}</li>`).join(''))}</ul>
+    <div class="douze-visuel" data-effet="douze-empreintes"><p class="douze-compteur" aria-hidden="true"><b data-douze-n>12</b><span>/ 12</span></p>${brut(`<svg class="douze-piste" viewBox="0 0 1000 200" aria-hidden="true" focusable="false"><defs><symbol id="botte-douze" viewBox="-7 -11 14 22">${BOTTE}</symbol></defs><g transform="translate(60 122) rotate(111)"><g class="pas-douze"><use href="#botte-douze" x="-21" y="-33" width="42" height="66"/></g></g><g transform="translate(140 125) rotate(103)"><g class="pas-douze"><use href="#botte-douze" x="-21" y="-33" width="42" height="66"/></g></g><g transform="translate(220 155) rotate(85)"><g class="pas-douze"><use href="#botte-douze" x="-21" y="-33" width="42" height="66"/></g></g><g transform="translate(300 113) rotate(71)"><g class="pas-douze"><use href="#botte-douze" x="-21" y="-33" width="42" height="66"/></g></g><g transform="translate(380 107) rotate(71)"><g class="pas-douze"><use href="#botte-douze" x="-21" y="-33" width="42" height="66"/></g></g><g transform="translate(460 65) rotate(85)"><g class="pas-douze"><use href="#botte-douze" x="-21" y="-33" width="42" height="66"/></g></g><g transform="translate(540 96) rotate(104)"><g class="pas-douze"><use href="#botte-douze" x="-21" y="-33" width="42" height="66"/></g></g><g transform="translate(620 99) rotate(111)"><g class="pas-douze"><use href="#botte-douze" x="-21" y="-33" width="42" height="66"/></g></g><g transform="translate(700 149) rotate(103)"><g class="pas-douze"><use href="#botte-douze" x="-21" y="-33" width="42" height="66"/></g></g><g transform="translate(780 131) rotate(85)"><g class="pas-douze"><use href="#botte-douze" x="-21" y="-33" width="42" height="66"/></g></g><g transform="translate(860 136) rotate(71)"><g class="pas-douze"><use href="#botte-douze" x="-21" y="-33" width="42" height="66"/></g></g><g transform="translate(940 82) rotate(71)"><g class="pas-douze"><use href="#botte-douze" x="-21" y="-33" width="42" height="66"/></g></g></svg>`)}</div>
   </div>
 </section>
 
 <section class="faire-page conteneur" id="journees">
-  <div class="section-tete">
+  <div class="faire-page-texte">
     <h2 data-anime="lignes">${c.t('stages.faire.titre')}</h2>
     <p data-anime>${c.t('stages.faire.texte')}</p>
+    <figure class="citation-courte" data-anime><blockquote><p>${c.t('stages.avis.texte')}</p></blockquote><figcaption><strong>${c.t('stages.avis.nom')}</strong>, ${c.t('stages.avis.role')}</figcaption></figure>
   </div>
   <ul class="faire-page-grille" data-anime="cascade">
-    ${c.donnees.stages.activites.map((a) => html`<li class="faire-carte">${c.media({ nom: a.image, alt: a.alt, classe: 'faire-carte-photo', sizes: '(max-width: 760px) 92vw, 30vw' })}<h3>${a.titre}</h3></li>`)}
+    ${c.donnees.stages.activites.map((a, i) => html`<li class="faire-carte polaroid" style="--r:${['-1.4deg', '1.2deg', '1deg', '-1.5deg', '-0.8deg', '1.4deg'][i]}" data-effet="polaroids" data-survol="incline">${c.media({ nom: a.image, alt: a.alt, classe: 'faire-carte-photo', sizes: '(max-width: 760px) 44vw, 26vw' })}<h3>${a.titre}</h3></li>`)}
   </ul>
-  <figure class="citation-courte" data-anime><blockquote><p>${c.t('stages.avis.texte')}</p></blockquote><figcaption><strong>${c.t('stages.avis.nom')}</strong>, ${c.t('stages.avis.role')}</figcaption></figure>
 </section>
 
-<section class="inscription fond-paille" id="inscription">
+<section class="inscription fond-paille vague-haut vague-bas" id="inscription">
   <div class="conteneur inscription-grille">
     <div class="inscription-intro">
       <h2 data-anime="lignes">${c.t('stages.inscription.titre')}</h2>

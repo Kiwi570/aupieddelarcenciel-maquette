@@ -1073,74 +1073,76 @@
   },
   "activite-poneys": {
     "nom": "activite-poneys",
-    "source": "recu/site/duree-demande-reservation.png",
+    "source": "recu/site/enfant-pret-partir-balade.jpg",
     "role": "carte-service",
-    "alt": "Des enfants casqués à poney sur un chemin de sous-bois",
+    "alt": "Un enfant casqué sur un poney, tenu par une animatrice souriante, prêt pour la balade",
     "grok": false,
     "mention": null,
     "beaute": 3,
-    "empreinte": "a95644f830d58f4b",
+    "empreinte": "507e3c45f7352ba4",
     "ratio": "4:5",
     "largeurs": [
       480,
-      640
+      640,
+      1168
     ],
     "mobile": null,
-    "cadrage": "50% 23%",
+    "cadrage": "50% 51%",
     "sujet": {
-      "x": 34.3,
-      "y": 5.7,
-      "l": 33.6,
-      "h": 68.5
+      "x": 25.3,
+      "y": 32.1,
+      "l": 59.5,
+      "h": 63.3
     },
     "zones_calmes": [
       {
+        "cote": "haut",
+        "score": 0.46,
+        "ton": "clair"
+      },
+      {
         "cote": "droite",
-        "score": 0.32,
+        "score": 0.39,
         "ton": "moyen"
       },
       {
         "cote": "bas",
-        "score": 0.3,
+        "score": 0.29,
         "ton": "moyen"
       },
       {
         "cote": "gauche",
-        "score": 0.25,
-        "ton": "moyen"
-      },
-      {
-        "cote": "haut",
-        "score": 0.2,
+        "score": 0.28,
         "ton": "moyen"
       }
     ],
     "zone_texte": null,
     "recadrage": {
-      "left": 26,
+      "left": 96,
       "top": 0,
-      "width": 690,
-      "height": 862,
+      "width": 960,
+      "height": 1200,
       "source": [
-        862,
-        862
+        1600,
+        1200
       ]
     },
-    "faible": true,
-    "raisons_faible": [
-      "largeurs retirées (source trop petite) : 1168",
-      "862 px de large"
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,22 fois (source de 960 px après recadrage)"
     ],
-    "avertissements": [],
     "fichiers": [
       "activite-poneys-480.webp",
-      "activite-poneys-640.webp"
+      "activite-poneys-640.webp",
+      "activite-poneys-1168.webp"
     ],
     "poids": {
-      "activite-poneys-480.webp": 66538,
-      "activite-poneys-640.webp": 94734
+      "activite-poneys-480.webp": 53214,
+      "activite-poneys-640.webp": 88060,
+      "activite-poneys-1168.webp": 199216
     },
-    "media": "c.media({ nom: 'activite-poneys', alt: \"Des enfants casqués à poney sur un chemin de sous-bois\", cadrage: '50% 23%', sizes: '(max-width: 760px) 100vw, 33vw', ratio: '4 / 5' })"
+    "media": "c.media({ nom: 'activite-poneys', alt: \"Un enfant casqué sur un poney, tenu par une animatrice souriante, prêt pour la balade\", cadrage: '50% 51%', sizes: '(max-width: 760px) 100vw, 33vw', ratio: '4 / 5' })"
   },
   "activite-anes": {
     "nom": "activite-anes",
@@ -1818,7 +1820,7 @@
     "grok": false,
     "mention": null,
     "beaute": 3,
-    "empreinte": "9f5ecf1f201683a9",
+    "empreinte": "9a81a0c10fae5da3",
     "ratio": "16:9",
     "largeurs": [
       640,
@@ -1831,12 +1833,12 @@
         640,
         1080
       ],
-      "cadrage": "50% 30%"
+      "cadrage": "0% 74%"
     },
-    "cadrage": "57% 36%",
+    "cadrage": "28% 81%",
     "sujet": {
       "x": 38.2,
-      "y": 13.6,
+      "y": 0,
       "l": 38.2,
       "h": 41.2
     },
@@ -1865,7 +1867,7 @@
     "zone_texte": "bas",
     "recadrage": {
       "left": 0,
-      "top": 45,
+      "top": 198,
       "width": 2000,
       "height": 1125,
       "source": [
@@ -1884,13 +1886,13 @@
       "ferme-ouverture-mobile-1080.webp"
     ],
     "poids": {
-      "ferme-ouverture-640.webp": 95138,
-      "ferme-ouverture-1280.webp": 301444,
-      "ferme-ouverture-1920.webp": 441182,
-      "ferme-ouverture-mobile-640.webp": 241524,
-      "ferme-ouverture-mobile-1080.webp": 308562
+      "ferme-ouverture-640.webp": 91076,
+      "ferme-ouverture-1280.webp": 287874,
+      "ferme-ouverture-1920.webp": 417448,
+      "ferme-ouverture-mobile-640.webp": 242900,
+      "ferme-ouverture-mobile-1080.webp": 309368
     },
-    "media": "c.media({ nom: 'ferme-ouverture', alt: \"Le vieux pont de bois au-dessus de la rivière, sous les arbres\", cadrage: '57% 36%', cadrageMobile: '50% 30%', sizes: '100vw', priorite: true })",
+    "media": "c.media({ nom: 'ferme-ouverture', alt: \"Le vieux pont de bois au-dessus de la rivière, sous les arbres\", cadrage: '28% 81%', cadrageMobile: '0% 74%', sizes: '100vw', priorite: true })",
     "photo_du_lieu": true
   },
   "ferme-bueno": {

@@ -1,6 +1,6 @@
 /* Au Pied de l'Arc-en-Ciel : effets propres au projet. Le socle gère ouverture, voile, en-tête, menu, boucles et
    bibliothèque d'effets. Chaque effet propre porte data-effet="nom-du-plan". */
-import { demarrer, boucle, etat, versObjet, quand } from './socle/index.js?v=1';
+import { demarrer, boucle, etat, versObjet, quand } from './socle/index.js?v=2';
 
 const gsap = window.gsap;
 const ST = window.ScrollTrigger;
@@ -90,7 +90,7 @@ function archeRespire() {
   boucle(img.closest('.hero'), (dt, t) => {
     img.style.transform = `scale(${(1.03 + Math.sin(t * 0.6) * 0.025).toFixed(4)})`;
     plumes.forEach((p, i) => {
-      const cyc = ((t * 0.09 + i * 0.5) % 1);
+      const cyc = ((t * 0.08 + i * 0.37) % 1);
       const y = -40 + cyc * 260, x = Math.sin(t * 1.3 + i * 2) * 22;
       p.style.transform = `translate(${x.toFixed(1)}px, ${y.toFixed(1)}px) rotate(${(Math.sin(t * 1.3 + i * 2) * 28).toFixed(1)}deg)`;
       p.style.opacity = String(cyc < 0.1 ? cyc * 10 : cyc > 0.85 ? (1 - cyc) / 0.15 : 1);
@@ -98,15 +98,18 @@ function archeRespire() {
   });
 }
 
-function pailleTombe() {
-  const zone = $('[data-effet="paille-tombe"]');
-  if (!zone || !gsap || !ST) return;
-  const brins = $$('.brin', zone);
-  let fait = false;
-  ST.create({ trigger: zone.closest('section'), start: 'top 65%', onEnter: () => {
-    if (fait) return; fait = true;
-    brins.forEach((b, i) => gsap.fromTo(b, { y: -20, rotate: -30 + i * 18, opacity: 0 }, { y: zone.offsetHeight * (0.5 + (i % 2) * 0.3), rotate: 60 + i * 25, opacity: 1, duration: 2.2, delay: i * 0.18, ease: 'sine.in', onComplete: () => gsap.to(b, { opacity: 0, duration: 0.5 }) }));
-  } });
+/* Polaroïds : chaque colonne glisse à sa vitesse pendant le défilement (propriété translate, distincte du transform
+   de la cascade et de l'inclinaison au survol). */
+function polaroids() {
+  if (!gsap || !ST) return;
+  $$('.faire-grille, .faire-page-grille').forEach((grille) => {
+    const cols = telephone() ? 2 : (grille.classList.contains('faire-grille') ? 3 : 2);
+    const amplitude = [[18, -14], [46, -38], [8, -26]];
+    $$('[data-effet="polaroids"]', grille).forEach((el, i) => {
+      const [a, b] = amplitude[i % cols];
+      gsap.fromTo(el, { '--py': a }, { '--py': b, ease: 'none', scrollTrigger: { trigger: grille, start: 'top bottom', end: 'bottom top', scrub: 0.6 } });
+    });
+  });
 }
 
 function laitBaisse() {
@@ -144,9 +147,12 @@ function unefois(section, fn, debut = 'top 70%') {
   ST.create({ trigger: section, start: debut, onEnter: () => { if (!fait) { fait = true; fn(); } } });
 }
 function douzeEmpreintes() {
-  const ul = $('[data-effet="douze-empreintes"]');
-  if (!ul) return;
-  unefois(ul.closest('section'), () => $$('li', ul).forEach((li, i) => setTimeout(() => li.classList.add('pose'), 120 + i * 110)), 'top 60%');
+  const zone = $('[data-effet="douze-empreintes"]');
+  if (!zone) return;
+  const n = $('[data-douze-n]', zone), pas = $$('.pas-douze', zone);
+  const h = document.documentElement;
+  if (!h.classList.contains('secours') && h.dataset.arrivee !== 'retour' && n) n.textContent = '0';
+  unefois(zone.closest('section'), () => pas.forEach((p, i) => setTimeout(() => { p.classList.add('pose'); if (n) n.textContent = String(i + 1); }, 150 + i * 150)), 'top 60%');
 }
 function badgeDouze() {
   const b = $('[data-effet="badge-douze"]');
@@ -201,14 +207,15 @@ function etatFinalProjet() {
   arcPeint(true);
   $$('[data-effet="signature"]').forEach((s) => s.classList.add('ecrite'));
   $$('[data-effet="guillemets"]').forEach((s) => s.classList.add('trace'));
-  $$('.douze-bottes li').forEach((li) => li.classList.add('pose'));
+  $$('.pas-douze').forEach((p) => p.classList.add('pose'));
+  $$('[data-douze-n]').forEach((n) => { n.textContent = '12'; });
   $$('.acces-trajet').forEach((t) => t.classList.add('trace'));
 }
 
 demarrer({
   preparer() {
     try { tourFerme(); } catch (e) { console.error('[tour]', e); }
-    archeRespire(); pailleTombe(); laitBaisse(); signature(); guillemets(); compteursAnimaux();
+    archeRespire(); polaroids(); laitBaisse(); signature(); guillemets(); compteursAnimaux();
     douzeEmpreintes(); badgeDouze(); prixTampon(); friseFerme(); buenoBoite(); lieuxGlissent(); traceAcces(); copierIban(); choixActivite();
   },
   /* Intro : l'arc-en-ciel se peint bande par bande, le nom apparaît à son pied, puis l'arc glisse vers la page. */
@@ -221,7 +228,13 @@ demarrer({
       .fromTo('.ouverture-ligne', { opacity: 0 }, { opacity: 1, duration: 0.35 }, 0.6)
       .to('.ouverture-nom, .ouverture-ligne', { opacity: 0, duration: 0.25 }, 1.0);
     const accueil = !!$('.hero-arc');
-    versObjet(tl, accueil ? { a: 1.05, cible: '.hero-arc', echelleMax: 2.4 } : { a: 1.05 });
+    let o = { a: 1.05 };
+    if (accueil) {
+      /* L'arc de l'intro a la même forme que celui de la page : il s'y pose exactement, à la bonne taille. */
+      const r = $('.hero-arc').getBoundingClientRect().width / Math.max(1, $('.ouverture-logo').getBoundingClientRect().width);
+      o = { a: 1.05, cible: '.hero-arc', echelleMin: r, echelleMax: r };
+    }
+    versObjet(tl, o);
     if (accueil) {
       tl.call(() => arcPeint(true), null, 1.56)
         .fromTo('.hero-ligne', { yPercent: 110, y: 0 }, { yPercent: 0, y: 0, duration: 0.8, stagger: 0.1 }, 1.6)

@@ -1,13 +1,7 @@
 … fichiers
   fait en 0 s
-… mesures
-  16/117
-  40/117
-  66/117
-  91/117
-  fait en 148 s
-… mesures:balayage
-  fait en 19 s
+… films
+  fait en 41 s
 
-Échecs : 0 · À regarder : 8 · Non lancé : 0
-Rapport : /home/claude/aupieddelarcenciel-maquette/_audit/rapport/rapport.md (passe 20261217-150153-complet-cible-partiel)
+Échecs : 0 · À regarder : 3 · Non lancé : 0
+Rapport : /home/claude/aupieddelarcenciel-maquette/_audit/rapport/rapport.md (passe 20261217-163710-complet-cible-partiel)

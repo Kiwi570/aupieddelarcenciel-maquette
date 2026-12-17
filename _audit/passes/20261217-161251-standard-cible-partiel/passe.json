@@ -1,0 +1,17 @@
+{
+ "id": "20261217-161251-standard-cible-partiel",
+ "date": "2026-12-17T15:13:42.137Z",
+ "date_locale": "2026-12-17T16:13:42+01:00",
+ "niveau": "standard",
+ "pages": "/,/activites",
+ "etapes": [
+  "fichiers",
+  "mesures"
+ ],
+ "version": "2",
+ "echecs": 0,
+ "aRegarder": 11,
+ "nonLances": 0,
+ "manquants": 0,
+ "statut": "complet"
+}

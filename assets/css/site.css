@@ -188,7 +188,7 @@ html.js:not(.secours) .tour-fiche.actif { visibility: visible; opacity: 1; trans
 }
 
 /* 3. Stages. */
-.stages-accueil { position: relative; padding-block: clamp(64px, 10vw, 128px); overflow: clip; }
+.stages-accueil { position: relative; padding-block: clamp(64px, 10vw, 128px); overflow-x: clip; }
 .stages-grille { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.05fr); gap: clamp(32px, 5vw, 72px); align-items: center; }
 .periodes { list-style: none; margin: 24px 0; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
 .periode { display: flex; flex-direction: column; gap: 2px; padding: 14px 18px; border-radius: 18px; background: var(--creme); border: 2px solid #E6D7AA; }
@@ -282,7 +282,7 @@ html.js:not(.secours) .guillemet.trace path { stroke-dashoffset: 0; transition: 
 }
 
 /* Pied de page. */
-.pied { position: relative; background: var(--sapin); color: var(--paille); --fond: #1F3B2D; --texte: #F7EBCB; padding: 56px 0 24px; overflow: clip; }
+.pied { position: relative; background: var(--sapin); color: var(--paille); --fond: #1F3B2D; --texte: #F7EBCB; padding: 56px 0 calc(28px + var(--barres-h)); overflow-x: clip; }
 .pied a { color: var(--paille); }
 .pied-grille { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 28px; }
 .pied ul { list-style: none; padding: 0; margin: 0; }
@@ -505,3 +505,147 @@ html.hero-fini .ligne-masque, html:not(.js) .ligne-masque, html.secours .ligne-m
 @media (max-width: 760px) and (max-height: 700px) { .ouv-plein-carte .surtitre { display: none; } .ouv-plein-carte h1 { font-size: 1.9rem; } .ouv-plein-carte { padding: 16px 18px; } }
 @media (max-height: 820px) and (min-width: 761px) { .introuvable { min-height: 0; padding-top: calc(var(--entete-h) + 16px); } .introuvable h1 { font-size: clamp(2rem, 7vh, 3.4rem); } .introuvable-media { max-height: 64svh; } }
 @media (max-height: 500px) and (min-width: 761px) { .ouv-tel { min-height: 0; } .ouv-tel .ouv-intro, .ouv-tel .contact-lignes { display: none; } .tel-geant a { font-size: 2.4rem; } .ouv-tel h1 { font-size: 2rem; } }
+
+/* ================= v2 ================= */
+body { padding-bottom: 0; }
+.icone { fill: none; stroke: currentColor; stroke-width: 2.4; stroke-linecap: round; stroke-linejoin: round; overflow: visible; }
+.icone .plein { fill: currentColor; stroke: none; }
+
+/* Ouverture : arche et arc-en-ciel en anneau. */
+.hero { padding-bottom: calc(clamp(24px, 4vh, 48px) + 46px); --arche-w: min(440px, 34vw, calc(58svh * .8)); }
+.hero-visuel { width: auto; padding-top: calc(var(--arche-w) * .24); justify-self: center; }
+.arche { position: relative; width: var(--arche-w); }
+.arche .hero-media { width: 100%; max-height: none; aspect-ratio: 4 / 5; margin: 0; }
+.arche .hero-arc { position: absolute; left: -22%; top: -22%; width: 144%; max-width: none; right: auto; height: auto; z-index: 0; overflow: visible; }
+.ouverture-logo path, .hero-arc path { stroke-width: 3.6; stroke-linecap: butt; fill: none; }
+.ouverture-logo { width: min(440px, 74vw); max-width: none; }
+.plume { width: 22px; height: 56px; border-radius: 0; box-shadow: none; background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 60'%3E%3Cpath d='M12 2C4 14 2 34 12 58 22 34 20 14 12 2z' fill='%23FFFDF6' stroke='%23D9CFB4' stroke-width='1'/%3E%3Cpath d='M12 5v53' stroke='%23C9B88E' stroke-width='1.3' fill='none'/%3E%3Cpath d='M12 18l-6-5M12 26l-7-5M12 34l-6-5M12 42l-5-4M12 22l6-5M12 30l7-5M12 38l6-5' stroke='%23E7DDC4' stroke-width='1' fill='none'/%3E%3C/svg%3E") center / contain no-repeat; filter: drop-shadow(0 3px 4px rgba(31, 59, 45, .18)); }
+.plume--1 { left: -14%; top: 8%; }
+.plume--2 { right: -12%; top: 34%; width: 18px; height: 46px; }
+.plume--3 { left: 6%; top: 58%; width: 16px; height: 40px; }
+.herbe { position: absolute; left: 50%; bottom: 0; width: 100vw; height: 58px; translate: -50% 0; pointer-events: none; z-index: 0; }
+.herbe-couche { transform-box: fill-box; transform-origin: 50% 100%; animation: ondule 4.6s ease-in-out infinite alternate; }
+.herbe-couche--2 { animation-duration: 3.7s; animation-delay: -1.2s; }
+.herbe-couche--3 { animation-duration: 5.4s; animation-delay: -2.4s; }
+@keyframes ondule { from { transform: skewX(-7deg); } to { transform: skewX(6deg); } }
+@media (max-width: 760px) {
+  .hero { --arche-w: min(70vw, 320px, calc(36svh * .8)); padding-bottom: 70px; }
+  .hero-visuel { width: auto; }
+  .herbe { height: 46px; }
+}
+@media (min-width: 761px) and (max-width: 960px) { .hero { --arche-w: min(56vw, 380px, calc(46svh * .8)); } }
+@media (max-height: 820px) and (min-width: 761px) { .hero { --arche-w: min(400px, 32vw, calc(52svh * .8)); } }
+@media (max-height: 500px) and (min-width: 761px) { .hero { --arche-w: min(260px, calc(56svh * .8)); padding-bottom: 48px; } .herbe { height: 34px; } }
+
+/* Polaroïds. */
+.polaroid { position: relative; background: #FFFFFF; --fond: #FFFFFF; padding: 8px 8px 12px; border-radius: 6px; box-shadow: 0 14px 26px -16px rgba(31, 59, 45, .55); rotate: var(--r, 0deg); translate: 0 calc(var(--py, 0) * 1px); }
+.polaroid::before { content: ''; position: absolute; top: -10px; left: 50%; width: 58px; height: 20px; margin-left: -29px; background: rgba(242, 214, 140, .78); border: 1px solid rgba(201, 166, 90, .35); rotate: -4deg; z-index: 2; }
+.polaroid .media { border-radius: 3px; }
+.polaroid > span, .polaroid h3 { display: block; margin: 9px 2px 0; font-weight: 700; font-size: .95rem; line-height: 1.25; color: var(--sapin); }
+.faire-grille { gap: 22px 16px; padding-top: 10px; }
+
+/* Périodes avec icônes. */
+.periode { flex-direction: row; align-items: center; gap: 12px; }
+.periode > span { display: flex; flex-direction: column; gap: 2px; }
+.periode .icone, .saison .icone { width: 38px; height: 38px; flex: none; color: var(--sapin); fill: #F7EBCB; }
+.saison .icone { width: 48px; height: 48px; }
+:is(.periode--carnaval, .saison--carnaval) .icone { fill: #F3C1BD; }
+:is(.periode--paques, .saison--paques) .icone { fill: #F6DE6A; }
+:is(.periode--ete, .saison--ete) .icone { fill: #F49C54; }
+:is(.periode--toussaint, .saison--toussaint) .icone { fill: #C9A06A; }
+
+/* Biberon dessiné. */
+.biberon { width: 40px; height: 92px; top: 12px; right: 12px; border: 0; border-radius: 0; background: none; overflow: visible; filter: drop-shadow(0 4px 6px rgba(31, 59, 45, .3)); }
+.biberon::before { display: none; }
+.biberon-tetine { fill: #E39A6A; }
+.biberon-bague { fill: #8BB17E; }
+.biberon-verre { fill: rgba(255, 255, 255, .9); stroke: #1F3B2D; stroke-width: 2; }
+svg .biberon-lait { position: static; fill: #FFF3D6; transform-box: fill-box; transform-origin: 50% 100%; transform: scaleY(var(--lait, 1)); border: 0; }
+.biberon-grad { fill: none; stroke: #1F3B2D; stroke-width: 1.6; stroke-linecap: round; }
+.activite--biberon .activite-photo img, #biberon .fiche-activite-photo img { filter: saturate(.78) sepia(.06) hue-rotate(-4deg); }
+
+/* Compteurs avec animaux. */
+.compteurs .icone { width: 46px; height: 46px; color: #F2B33D; margin-bottom: 8px; }
+.compteurs .compteur-poules { gap: 12px; }
+.compteurs .compteur-poules .icone { color: var(--sapin); margin: 0; width: 40px; height: 40px; }
+
+/* Grand appel : photo pleine, voile plus léger. */
+.appel-photo, .ouv-plein-photo { border-radius: 0; }
+.appel::before { background: linear-gradient(90deg, rgba(31, 59, 45, .93) 0%, rgba(31, 59, 45, .86) 36%, rgba(31, 59, 45, 0) 68%); }
+
+/* Bords en vague entre les fonds. */
+.vague-haut, .vague-bas { position: relative; }
+.vague-haut::before, .vague-bas::after { content: ''; position: absolute; left: 0; right: 0; height: 42px; background: var(--fond); pointer-events: none; z-index: 1;
+  -webkit-mask: var(--vague) 0 0 / 100% 100% no-repeat; mask: var(--vague) 0 0 / 100% 100% no-repeat; }
+.vague-haut::before { top: -41px; --vague: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1440 42' preserveAspectRatio='none'%3E%3Cpath d='M0 42V24C120 8 240 2 360 12s240 26 360 16S960 2 1080 8s240 24 360 16V42z'/%3E%3C/svg%3E"); }
+.vague-bas::after { bottom: -41px; --vague: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1440 42' preserveAspectRatio='none'%3E%3Cpath d='M0 0V16c140 18 260 22 380 10s250-24 360-12 240 26 360 18 240-20 340-14V0z'/%3E%3C/svg%3E"); }
+@media (max-width: 760px) { .vague-haut::before, .vague-bas::after { height: 24px; } .vague-haut::before { top: -23px; } .vague-bas::after { bottom: -23px; } }
+.ouv-tel { padding-bottom: calc(clamp(32px, 5vh, 56px) + 40px); }
+
+/* Pied de page : poules qui picorent. */
+.pied-poules { display: flex; justify-content: center; gap: 28px; width: auto; height: auto; margin: 28px auto 0; }
+.pied-poules .poule { display: block; width: 52px; color: #F2B33D; transform-origin: 60% 100%; animation: picore 2.6s ease-in-out infinite; }
+.pied-poules .poule .icone { width: 52px; height: 52px; }
+.pied-poules .poule--2 { animation-delay: -.9s; color: #F7EBCB; }
+.pied-poules .poule--3 { animation-delay: -1.7s; transform: scaleX(-1); }
+@keyframes picore { 0%, 55%, 100% { rotate: 0deg; } 64% { rotate: 22deg; } 72% { rotate: 6deg; } 80% { rotate: 22deg; } 88% { rotate: 0deg; } }
+
+/* Avis en quinconce. */
+@media (min-width: 861px) { .avis-carte:nth-child(2) { margin-top: 40px; } .avis-carte:nth-child(3) { margin-top: 12px; } }
+
+/* Activités : rangée à glisser sur téléphone (après la grille de base). */
+@media (max-width: 760px) {
+  .activites-grille { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 14px; margin-inline: calc(-1 * var(--gouttiere)); padding: 6px var(--gouttiere) 12px; }
+  .activite { flex: 0 0 80vw; scroll-snap-align: start; }
+}
+
+/* Stages : douze empreintes. */
+.douze-visuel { display: grid; gap: 8px; }
+.douze-compteur { margin: 0; display: flex; align-items: baseline; gap: 10px; color: #F2B33D; }
+.douze-compteur b { font-family: var(--police-titres); font-weight: 800; font-size: clamp(3.4rem, 2.6rem + 3vw, 5.4rem); line-height: 1; font-variant-numeric: tabular-nums; display: inline-block; min-width: 2ch; text-align: right; }
+.douze-compteur span { font-weight: 700; font-size: 1.2rem; color: var(--paille); }
+.douze-piste { width: 100%; height: auto; overflow: visible; }
+.douze-piste use { fill: #F2B33D; }
+.pas-douze { transform-box: fill-box; transform-origin: center; }
+html.js:not(.secours):not([data-arrivee="retour"]) .pas-douze { opacity: .14; transform: scale(.55); }
+html.js:not(.secours) .pas-douze.pose { opacity: 1; transform: none; transition: opacity .25s linear, transform .45s cubic-bezier(.34, 1.56, .64, 1); }
+
+/* Stages : ce que font les enfants, deux colonnes. */
+.faire-page { display: grid; grid-template-columns: minmax(0, .8fr) minmax(0, 1.2fr); gap: clamp(28px, 5vw, 72px); align-items: start; }
+.faire-page-texte { position: sticky; top: calc(var(--entete-h) + 32px); }
+.faire-page-grille { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 30px 22px; margin: 0; padding-top: 10px; }
+.faire-page-grille .faire-carte-photo { aspect-ratio: 4 / 3; border-radius: 3px; }
+.citation-courte { margin-top: 24px; }
+@media (max-width: 860px) { .faire-page { grid-template-columns: minmax(0, 1fr); } .faire-page-texte { position: static; } }
+@media (max-width: 760px) { .saisons { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; } .saison { padding: 16px 14px 14px; } .saison .icone { width: 38px; height: 38px; } .faire-page-grille { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 22px 12px; } .polaroid > span, .polaroid h3 { font-size: .85rem; } }
+@media (max-width: 359px) { .saisons { grid-template-columns: minmax(0, 1fr); } }
+
+/* Activités : fiches plus généreuses. */
+.fiche-activite { grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); }
+.fiche-activite--inverse { grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr); }
+.fiche-activite-photo { aspect-ratio: 5 / 4; }
+.fiche-activite-texte h3 { font-size: clamp(1.7rem, 1.3rem + 1.4vw, 2.6rem); }
+.fiche-activite-texte > p { font-size: 1.08rem; max-width: 32em; }
+.fiche-num { width: auto; height: 40px; padding: 0 14px; border-radius: 999px; display: inline-flex; gap: 6px; align-items: center; font-size: 1.1rem; }
+.fiche-num span { font-size: .85rem; color: #4A5E50; }
+@media (max-width: 760px) { .fiche-activite, .fiche-activite--inverse { grid-template-columns: minmax(0, 1fr); } }
+
+/* Contact : fiche pratique et plan enrichi. */
+.fiche-pratique { display: grid; gap: 10px; margin: 22px 0 0; }
+.fiche-pratique > div { padding: 14px 18px; border-radius: 16px; background: #FFFFFF; --fond: #FFFFFF; }
+.fiche-pratique dt { font-weight: 800; font-size: .9rem; color: var(--grange); }
+.fiche-pratique dd { margin: 2px 0 0; font-weight: 600; }
+.acces-champs rect { fill: #D3E2B0; stroke: #9DB27A; stroke-width: 2.5; stroke-dasharray: 2 8; stroke-linecap: round; }
+.acces-arbres circle { fill: #8FB277; }
+.acces-arbres circle:nth-child(2n) { fill: #7DA266; }
+.acces-grange path { fill: #B53A27; }
+.acces-grange rect { fill: #F7EBCB; }
+
+/* Stages : la piste des douze empreintes sur toute la largeur. */
+.douze-grille { grid-template-columns: minmax(0, 1fr) auto; row-gap: 12px; }
+.douze-visuel { display: contents; }
+.douze-compteur { grid-column: 2; grid-row: 1; align-self: start; }
+.douze-piste { grid-column: 1 / -1; }
+@media (max-width: 760px) { .douze-grille { grid-template-columns: minmax(0, 1fr); } .douze-compteur { grid-column: 1; grid-row: auto; } }
+
+@media (max-width: 420px) { .periode { flex-direction: column; align-items: flex-start; gap: 6px; padding: 12px 14px; } .periode .icone { width: 30px; height: 30px; } .periode-nom { font-size: 1.1rem; } }

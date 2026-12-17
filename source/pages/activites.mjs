@@ -24,7 +24,7 @@ export default (c) => html`
   ${c.donnees.activites.map((a, i) => html`<article class="fiche-activite${i % 2 ? ' fiche-activite--inverse' : ''}" id="${a.cle}">
     ${c.media({ nom: a.image, alt: a.alt, classe: 'fiche-activite-photo', sizes: '(max-width: 760px) 92vw, 44vw', attrs: 'data-anime="rideau"' })}
     <div class="fiche-activite-texte">
-      <p class="fiche-num" aria-hidden="true">${String(i + 1)}</p>
+      <p class="fiche-num" aria-hidden="true">${String(i + 1)}<span>/ 4</span></p>
       <h3>${a.titre}</h3>
       ${a.prix ? html`<p class="fiche-prix" data-prix>${a.prix}</p>` : ''}
       <ul class="fiche-infos"><li>${a.duree}</li><li>${a.quand}</li><li>${a.reservation}</li></ul>
@@ -34,14 +34,14 @@ export default (c) => html`
   </article>`)}
 </section>
 
-<section class="bon-a-savoir fond-sapin" id="bon-a-savoir">
+<section class="bon-a-savoir fond-sapin vague-haut" id="bon-a-savoir">
   <div class="conteneur">
     <h2 data-anime="lignes">${c.t('activites.bon.titre')}</h2>
     <ul class="bon-liste" data-anime="cascade"><li>${c.t('activites.bon.b1')}</li><li>${c.t('activites.bon.b2')}</li><li>${c.t('activites.bon.b3')}</li></ul>
   </div>
 </section>
 
-<section class="reserver fond-paille" id="reserver">
+<section class="reserver fond-paille vague-haut vague-bas" id="reserver">
   <div class="conteneur inscription-grille">
     <div class="inscription-intro">
       <h2 data-anime="lignes">${c.t('activites.form.titre')}</h2>

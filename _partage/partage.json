@@ -130,10 +130,10 @@
       "fichier": "assets/partage/la-ferme-fr.jpg",
       "gabarit": "droite",
       "image": "ferme-ouverture-1280.webp",
-      "poids": 143540,
+      "poids": 138619,
       "sujet": {
         "x": 685,
-        "y": 86,
+        "y": 0,
         "l": 428,
         "h": 260
       },

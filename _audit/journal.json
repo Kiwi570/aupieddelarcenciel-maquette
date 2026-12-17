@@ -90,7 +90,7 @@
           "etape": "ajout à la bibliothèque",
           "budget": 0,
           "debut": "2026-12-17T15:29:10+01:00",
-          "fin": "",
+          "fin": "2026-12-17T15:38:30+01:00",
           "horloge": true
         }
       ],
@@ -224,6 +224,127 @@
             "premier écran : information clé hors de l’écran": 2,
             "accessibilité (axe) : listitem": 1,
             "lien vers la page en cours": 1
+          }
+        }
+      },
+      "effetsRetires": [],
+      "notes": ""
+    },
+    {
+      "version": 2,
+      "skill": "v11.2.4",
+      "perimetre": [],
+      "etapes": [
+        {
+          "etape": "audit qualitatif v2",
+          "budget": 0,
+          "debut": "2026-12-17T15:42:24+01:00",
+          "fin": "2026-12-17T15:46:49+01:00",
+          "horloge": true
+        },
+        {
+          "etape": "corrections v2",
+          "budget": 0,
+          "debut": "2026-12-17T15:46:49+01:00",
+          "fin": "2026-12-17T15:53:55+01:00",
+          "horloge": true
+        },
+        {
+          "etape": "audit v2",
+          "budget": 0,
+          "debut": "2026-12-17T15:53:55+01:00",
+          "fin": "2026-12-17T16:38:44+01:00",
+          "horloge": true
+        },
+        {
+          "etape": "livraison",
+          "budget": 0,
+          "debut": "2026-12-17T16:38:44+01:00",
+          "fin": "2026-12-17T16:38:44+01:00",
+          "horloge": true
+        }
+      ],
+      "attentes": [],
+      "allersRetours": 0,
+      "modules": [],
+      "moment": {
+        "famille": "",
+        "phrase": "",
+        "forme": "",
+        "avance": "",
+        "minutes": 0
+      },
+      "wouhaou": null,
+      "audit": {
+        "niveau": "",
+        "echecsPremierPassage": 3,
+        "passes": 4,
+        "minutesDePasses": 41,
+        "relances": 0,
+        "corrections": [],
+        "passesNotees": [
+          {
+            "id": "20261217-155358-standard",
+            "niveau": "standard",
+            "pages": "toutes",
+            "etapes": "toutes",
+            "debut": "2026-12-17T15:53:58+01:00",
+            "fin": "2026-12-17T16:11:38+01:00",
+            "minutes": 17.7,
+            "echecs": 3,
+            "aRegarder": 22,
+            "statut": "échecs",
+            "parControle": {
+              "texte coupé": 2,
+              "photo faible affichée en grand": 1
+            }
+          },
+          {
+            "id": "20261217-161251-standard-cible-partiel",
+            "niveau": "standard",
+            "pages": "/,/activites",
+            "etapes": "fichiers,mesures",
+            "debut": "2026-12-17T16:12:51+01:00",
+            "fin": "2026-12-17T16:13:42+01:00",
+            "minutes": 0.8,
+            "echecs": 0,
+            "aRegarder": 11,
+            "statut": "complet",
+            "parControle": {}
+          },
+          {
+            "id": "20261217-161346-complet",
+            "niveau": "complet",
+            "pages": "toutes",
+            "etapes": "toutes",
+            "debut": "2026-12-17T16:13:46+01:00",
+            "fin": "2026-12-17T16:35:05+01:00",
+            "minutes": 21.3,
+            "echecs": 0,
+            "aRegarder": 22,
+            "statut": "INCOMPLET",
+            "parControle": {}
+          },
+          {
+            "id": "20261217-163710-complet-cible-partiel",
+            "niveau": "complet",
+            "pages": "/",
+            "etapes": "fichiers,films",
+            "debut": "2026-12-17T16:37:10+01:00",
+            "fin": "2026-12-17T16:37:51+01:00",
+            "minutes": 0.7,
+            "echecs": 0,
+            "aRegarder": 3,
+            "statut": "complet",
+            "parControle": {}
+          }
+        ],
+        "premierPassage": {
+          "id": "20261217-155358-standard",
+          "echecs": 3,
+          "parControle": {
+            "texte coupé": 2,
+            "photo faible affichée en grand": 1
           }
         }
       },

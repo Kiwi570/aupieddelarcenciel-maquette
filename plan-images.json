@@ -143,12 +143,12 @@
   "beaute": 3
  },
  {
-  "source": "recu/site/duree-demande-reservation.png",
+  "source": "recu/site/enfant-pret-partir-balade.jpg",
   "nom": "activite-poneys",
   "role": "carte-service",
   "ratio": "4:5",
   "mobile": false,
-  "alt": "Des enfants casqués à poney sur un chemin de sous-bois",
+  "alt": "Un enfant casqué sur un poney, tenu par une animatrice souriante, prêt pour la balade",
   "beaute": 3
  },
  {
@@ -253,7 +253,11 @@
   "beaute": 3,
   "photo_du_lieu": true,
   "page": "la-ferme",
-  "zone_texte": "bas"
+  "zone_texte": "bas",
+  "cadrage": [
+   28,
+   74
+  ]
  },
  {
   "source": "recu/site/jeune-chevreau-bandage-autour.jpg",

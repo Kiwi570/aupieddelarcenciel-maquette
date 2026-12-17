@@ -1,5 +1,6 @@
 /* La ferme : ouverture plein cadre (le vieux pont) avec carte posée, frise de l'histoire, habitants, coins de la ferme, bénévoles. */
-import { html } from '../../outils/gabarit.mjs';
+import { html, brut } from '../../outils/gabarit.mjs';
+import { ANIMAUX } from '../gabarits/icones.mjs';
 
 export const page = { cle: 'la-ferme', fichier: 'la-ferme', imagePartage: 'ferme-ouverture-1280.webp' };
 
@@ -11,7 +12,7 @@ const LIEUX = [
 
 export default (c) => html`
 <section class="ouv-plein fond-sapin" id="debut">
-  ${c.media({ nom: 'ferme-ouverture', alt: c.s('ferme.alt'), priorite: true, classe: 'ouv-plein-photo', sizes: '100vw', attrs: 'data-fx="parallaxe" data-iris-centre' })}
+  ${c.media({ nom: 'ferme-ouverture', alt: c.s('ferme.alt'), cadrage: '30% 80%', priorite: true, classe: 'ouv-plein-photo', sizes: '100vw', attrs: 'data-fx="parallaxe" data-iris-centre' })}
   <div class="ouv-plein-carte fond-blanc">
     <p class="surtitre" data-anime>${c.t('ferme.surtitre')}</p>
     <h1 data-anime="lignes">${c.t('ferme.titre')}</h1>
@@ -34,16 +35,16 @@ export default (c) => html`
   </ol>
 </section>
 
-<section class="habitants fond-paille" id="habitants">
+<section class="habitants fond-paille vague-haut vague-bas" id="habitants">
   <div class="conteneur habitants-grille">
     <div>
       <h2 data-anime="lignes">${c.t('ferme.habitants.titre')}</h2>
       <p data-anime>${c.t('ferme.habitants.texte')}</p>
       <ul class="compteurs compteurs--ferme" data-anime="cascade">
-        <li><b data-compteur="12">12</b><span>${c.t('ferme.habitants.poneys')}</span></li>
-        <li><b data-compteur="15">15</b><span>${c.t('ferme.habitants.chevres')}</span></li>
-        <li><b data-compteur="2">2</b><span>${c.t('ferme.habitants.cochons')}</span></li>
-        <li class="compteur-poules"><span>${c.t('ferme.habitants.poules')}</span></li>
+        <li>${brut(ANIMAUX.poney)}<b data-compteur="12">12</b><span>${c.t('ferme.habitants.poneys')}</span></li>
+        <li>${brut(ANIMAUX.chevre)}<b data-compteur="15">15</b><span>${c.t('ferme.habitants.chevres')}</span></li>
+        <li>${brut(ANIMAUX.cochon)}<b data-compteur="2">2</b><span>${c.t('ferme.habitants.cochons')}</span></li>
+        <li class="compteur-poules">${brut(ANIMAUX.poule)}<span>${c.t('ferme.habitants.poules')}</span></li>
       </ul>
       <p data-anime>${c.t('ferme.habitants.aussi')}</p>
       <p class="panneau-noms" data-anime>${c.t('ferme.habitants.panneau')}</p>
@@ -65,7 +66,7 @@ export default (c) => html`
   </ul></div>
 </section>
 
-<section class="benevoles fond-sapin" id="benevoles">
+<section class="benevoles fond-sapin vague-haut vague-bas" id="benevoles">
   <div class="conteneur benevoles-grille">
     <h2 data-anime="lignes">${c.t('ferme.benevoles.titre')}</h2>
     <p data-anime>${c.t('ferme.benevoles.texte')}</p>

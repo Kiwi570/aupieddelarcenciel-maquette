@@ -1,5 +1,6 @@
 /* Accueil · direction « Le sentier ». Le moment (data-moment) : le tour de la ferme, empreintes de bottes sur le plan dessiné. */
 import { html, brut } from '../../outils/gabarit.mjs';
+import { ANIMAUX, SAISONS, anneau, herbe } from '../gabarits/icones.mjs';
 
 export const page = { cle: 'accueil', fichier: 'index', imagePartage: 'ouverture-1280.webp' };
 
@@ -58,10 +59,13 @@ export default (c) => html`
     <p class="hero-info" data-info-cle><span class="pastille-12">12</span>${c.t('accueil.hero.info')}</p>
   </div>
   <div class="hero-visuel">
-    <svg class="hero-arc" viewBox="0 2 100 56" aria-hidden="true" data-effet="arc-peint">${brut(['#DF6761', '#F49C54', '#F6DE6A', '#8BB17E', '#6E8BB0', '#9C76A5'].map((col, i) => `<path d="M${50 - (44 - i * 6)} 52 A${44 - i * 6} ${44 - i * 6} 0 0 1 ${50 + (44 - i * 6)} 52" pathLength="1" stroke="${col}"/>`).join(''))}</svg>
-    ${c.media({ nom: 'ouverture', alt: c.s('accueil.hero.alt'), cadrage: '56% 40%', priorite: true, classe: 'hero-media', sizes: '(max-width: 760px) 86vw, 40vw', attrs: 'data-iris-centre data-effet="arche-respire"' })}
-    <span class="plume plume--1" aria-hidden="true"></span><span class="plume plume--2" aria-hidden="true"></span>
+    <div class="arche">
+      ${brut(anneau('hero-arc', 'data-effet="arc-peint"'))}
+      ${c.media({ nom: 'ouverture', alt: c.s('accueil.hero.alt'), cadrage: '56% 40%', priorite: true, classe: 'hero-media', sizes: '(max-width: 760px) 80vw, 36vw', attrs: 'data-iris-centre data-effet="arche-respire"' })}
+      <span class="plume plume--1" aria-hidden="true"></span><span class="plume plume--2" aria-hidden="true"></span><span class="plume plume--3" aria-hidden="true"></span>
+    </div>
   </div>
+  ${brut(herbe())}
 </section>
 
 <section class="tour" id="tour" data-moment data-scene data-entete-cache data-masque-barre aria-labelledby="tour-titre">
@@ -87,20 +91,19 @@ export default (c) => html`
   </div>
 </section>
 
-<section class="stages-accueil fond-paille" id="stages">
+<section class="stages-accueil fond-paille vague-bas" id="stages">
   <div class="conteneur stages-grille">
     <div class="stages-texte">
       <p class="surtitre" data-anime>${c.t('accueil.stages.surtitre')}</p>
       <h2 data-anime="lignes">${c.t('accueil.stages.titre')}</h2>
       <p data-anime>${c.t('accueil.stages.texte')}</p>
-      <ul class="periodes" data-anime="cascade">${c.donnees.stages.periodes.map((p) => html`<li class="periode periode--${p.cle}"><span class="periode-nom">${p.nom}</span><span class="periode-saison">${p.saison}</span></li>`)}</ul>
+      <ul class="periodes" data-anime="cascade">${c.donnees.stages.periodes.map((p) => html`<li class="periode periode--${p.cle}">${brut(SAISONS[p.cle])}<span><span class="periode-nom">${p.nom}</span><span class="periode-saison">${p.saison}</span></span></li>`)}</ul>
       <p class="stages-dates" data-anime>${c.t('accueil.stages.dates')}</p>
       <p class="stages-actions" data-anime>${c.lien('stages', { ancre: 'inscription', classe: 'bouton', texte: c.t('accueil.stages.action') })} ${c.lien('stages', { classe: 'lien-fleche', texte: c.t('accueil.stages.lien') })}</p>
     </div>
-    <div class="stages-photos" data-effet="paille-tombe">
+    <div class="stages-photos">
       <p class="stages-faire">${c.t('accueil.stages.faire')}</p>
-      <ul class="faire-grille" data-anime="cascade">${c.donnees.stages.activites.map((a) => html`<li class="faire">${c.media({ nom: a.image, alt: a.alt, classe: 'faire-photo', sizes: '(max-width: 760px) 44vw, 16vw' })}<span>${a.titre}</span></li>`)}</ul>
-      <span class="brin brin--1" aria-hidden="true"></span><span class="brin brin--2" aria-hidden="true"></span><span class="brin brin--3" aria-hidden="true"></span><span class="brin brin--4" aria-hidden="true"></span>
+      <ul class="faire-grille" data-anime="cascade">${c.donnees.stages.activites.map((a, i) => html`<li class="faire polaroid" style="--r:${['-1.6deg', '1.2deg', '-0.8deg', '1.5deg', '-1.2deg', '0.9deg'][i]}" data-effet="polaroids"${brut(' data-survol="incline"')}>${c.media({ nom: a.image, alt: a.alt, classe: 'faire-photo', sizes: '(max-width: 760px) 44vw, 16vw' })}<span>${a.titre}</span></li>`)}</ul>
     </div>
   </div>
 </section>
@@ -113,9 +116,9 @@ export default (c) => html`
       <p data-anime>${c.t('accueil.activites.texte')}</p>
     </div>
     <ul class="activites-grille" data-anime="cascade" data-galerie>
-      ${c.donnees.activites.map((a) => html`<li class="activite activite--${a.cle}">
+      ${c.donnees.activites.map((a) => html`<li class="activite activite--${a.cle}" data-survol="incline">
         ${c.media({ nom: a.image, alt: a.alt, classe: 'activite-photo', sizes: '(max-width: 760px) 92vw, 24vw' })}
-        ${a.cle === 'biberon' ? brut('<span class="biberon" aria-hidden="true" data-effet="lait-baisse"><span class="biberon-lait"></span></span>') : ''}
+        ${a.cle === 'biberon' ? brut('<svg class="biberon" viewBox="0 0 40 92" aria-hidden="true" data-effet="lait-baisse"><path class="biberon-tetine" d="M14 20c0-8 2-15 6-15s6 7 6 15z"/><rect class="biberon-bague" x="9" y="19" width="22" height="9" rx="3"/><rect class="biberon-verre" x="8" y="27" width="24" height="60" rx="8"/><clipPath id="lait-clip"><rect x="9.5" y="28.5" width="21" height="57" rx="6.5"/></clipPath><g clip-path="url(#lait-clip)"><rect class="biberon-lait" x="8" y="28" width="24" height="60"/></g><path class="biberon-grad" d="M24 40h6M26 50h4M24 60h6M26 70h4"/></svg>') : ''}
         <div class="activite-texte">
           ${a.prix ? html`<p class="activite-prix" data-prix>${a.prix}</p>` : ''}
           <h3>${a.titre}</h3>
@@ -129,7 +132,7 @@ export default (c) => html`
   </div>
 </section>
 
-<section class="tiffany fond-sapin" id="tiffany">
+<section class="tiffany fond-sapin vague-haut vague-bas" id="tiffany">
   <div class="conteneur tiffany-grille">
     ${c.media({ nom: 'tiffany', alt: c.s('accueil.tiffany.surtitre') + ' : Tiffany, près du poney blanc', classe: 'tiffany-photo', sizes: '(max-width: 760px) 92vw, 40vw', attrs: 'data-anime="rideau"' })}
     <div class="tiffany-texte">
@@ -157,7 +160,7 @@ export default (c) => html`
   </div>
 </section>
 
-<section class="soutenir-bande fond-paille" id="soutenir">
+<section class="soutenir-bande fond-paille vague-haut" id="soutenir">
   <div class="conteneur soutenir-grille">
     <div>
       <h2 data-anime="lignes">${c.t('accueil.soutenir.titre')}</h2>
@@ -165,10 +168,10 @@ export default (c) => html`
       <p data-anime>${c.lien('contact', { ancre: 'soutenir', classe: 'bouton', texte: c.t('accueil.soutenir.action') })}</p>
     </div>
     <ul class="compteurs" data-effet="compteurs-animaux">
-      <li><b data-compteur="12">12</b><span>${c.t('accueil.soutenir.poneys')}</span></li>
-      <li><b data-compteur="15">15</b><span>${c.t('accueil.soutenir.chevres')}</span></li>
-      <li><b data-compteur="2">2</b><span>${c.t('accueil.soutenir.cochons')}</span></li>
-      <li class="compteur-poules"><span>${c.t('accueil.soutenir.poules')}</span></li>
+      <li>${brut(ANIMAUX.poney)}<b data-compteur="12">12</b><span>${c.t('accueil.soutenir.poneys')}</span></li>
+      <li>${brut(ANIMAUX.chevre)}<b data-compteur="15">15</b><span>${c.t('accueil.soutenir.chevres')}</span></li>
+      <li>${brut(ANIMAUX.cochon)}<b data-compteur="2">2</b><span>${c.t('accueil.soutenir.cochons')}</span></li>
+      <li class="compteur-poules">${brut(ANIMAUX.poule)}<span>${c.t('accueil.soutenir.poules')}</span></li>
     </ul>
   </div>
 </section>
