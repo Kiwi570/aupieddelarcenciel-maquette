@@ -1,0 +1,78 @@
+{
+ "depot": "aupieddelarcenciel-maquette",
+ "resume": "Ferme pédagogique en direction « Le sentier » : prairie, paille, vert sapin et rouge grange, Bricolage Grotesque. L'arc-en-ciel du logo se peint à l'ouverture ; le moment fait suivre des empreintes de bottes sur un plan dessiné de la ferme, six haltes en vraies photos.",
+ "source": "script d'audit de la skill (standard, passe des formats, puis complet à la validation : 0 échec), inventaire de la bibliothèque et lecture des captures.",
+ "c": [
+  [
+   12,
+   "Moment clair et propre au métier, intro de l'arc-en-ciel réussie ; pas de WebGL."
+  ],
+  [
+   13,
+   "Palette tenue sur tout le site, fonds alternés avec raison, photos du client cadrées en arches."
+  ],
+  [
+   12,
+   "Chaque section bouge, petites animations du métier (bottes, paille, biberon, signature, poules)."
+  ],
+  [
+   7,
+   "Moment au défilement, préinscriptions et réservations simulées ; peu d'objets à manipuler."
+  ],
+  [
+   14,
+   "13 tailles vérifiées, moment recadré pour téléphone et petits écrans."
+  ],
+  [
+   9,
+   "Données réelles seulement, IA du site actuel écartée ; dates et prix des stages manquants."
+  ],
+  [
+   9,
+   "Ouverture sous 3 s, fluidité et mouvement passés, CLS nul."
+  ],
+  [
+   5,
+   "Vercel, adresse courte, noindex, images de partage."
+  ],
+  [
+   5,
+   "axe sans erreur, contrastes corrigés, fiches du moment en inert."
+  ]
+ ],
+ "forts": [
+  "Moment « Suivez les bottes » lisible en un défilement",
+  "Arc-en-ciel du logo réutilisé pour l'intro, sans être décliné partout",
+  "Vraies photos et données de la ferme (effectifs, noms, prix du biberon)"
+ ],
+ "bloquants": [],
+ "importants": [
+  [
+   "Photos",
+   "Les photos Wix sont recompressées : demander les originaux au client.",
+   "faible"
+  ]
+ ],
+ "finition": [
+  [
+   "Fins de page",
+   "Les bandes courtes de fin se ressemblent sur trois pages intérieures.",
+   "faible"
+  ],
+  [
+   "Avis",
+   "Les trois avis sont résumés : reprendre le texte exact du client.",
+   "faible"
+  ]
+ ],
+ "mesures": [
+  [
+   "Premier audit standard",
+   "43 échecs, ramenés à 0"
+  ],
+  [
+   "Accueil",
+   "13,1 écrans sur ordinateur"
+  ]
+ ]
+}

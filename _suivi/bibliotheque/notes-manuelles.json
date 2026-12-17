@@ -1,0 +1,676 @@
+{
+ "maquette": {
+  "client": "ferme pédagogique (ASBL) : stages de vacances, biberons, balades et anniversaires",
+  "activite": [
+   "animaux",
+   "association",
+   "tourisme"
+  ],
+  "concept": [
+   "carte",
+   "voyage"
+  ],
+  "ambiance": [
+   "clair",
+   "végétal",
+   "ludique"
+  ],
+  "palette": {
+   "fond": "--prairie",
+   "texte": "--sapin",
+   "accent": "--grange",
+   "secondaire": "--paille"
+  },
+  "polices": {
+   "titres": "Bricolage Grotesque",
+   "texte": "DM Sans",
+   "mono": ""
+  },
+  "points_forts": [
+   "Moment « Suivez les bottes » : empreintes qui s'impriment sur un plan dessiné, six haltes en vraies photos, vue qui suit les bottes sur téléphone",
+   "Intro : l'arc-en-ciel du logo se peint en six traits puis se pose sur l'arche de la photo d'ouverture",
+   "Vraies photos du client partout ; les images générées par IA de son site actuel écartées",
+   "Données réelles mises en scène : 12 poneys, 15 chèvres, 2 cochons, Bueno, biberon à 30 €"
+  ],
+  "reserves": [
+   "Photos du client souvent moyennes (Wix recompressé) : originaux à demander",
+   "Dates et prix des stages absents du site actuel : phrases d'attente",
+   "Bandes de fin courtes identiques sur trois pages intérieures"
+  ],
+  "animations": [
+   "ouverture-orchestrée",
+   "trace-svg",
+   "section-fixée",
+   "progression-fixée",
+   "apparition-au-défilement",
+   "révélation-texte",
+   "révélation-image",
+   "parallaxe",
+   "compteur",
+   "transition-de-page"
+  ],
+  "interactions": [
+   "réservation-simulee",
+   "galerie-cliquable"
+  ],
+  "change_depuis_audit": null,
+  "accueil": "debut",
+  "plan": "recit-lineaire",
+  "grille": {
+   "objet": "le plan dessiné de la ferme, parcouru par des empreintes de bottes",
+   "fil": "l'arc-en-ciel du logo, peint à l'ouverture"
+  },
+  "moment": {
+   "nom": "Suivez les bottes",
+   "section": "tour",
+   "famille": "trajet",
+   "forme": "defilement",
+   "voit": "Le visiteur suit en descendant les empreintes de bottes qui s'impriment sur le plan dessiné des 3 hectares, du panneau d'accueil au vieux pont, aux chèvres, aux ânes, aux poneys et à la cour des cochons ; à chaque halte s'ouvre la vraie photo de l'enclos et sa fiche.",
+   "comprend": "Il comprend où son enfant passera ses journées et avec qui : 15 chèvres dont Bueno, 12 poneys dont Lipton, les cochons dont Ralph, les poules dont Ginny.",
+   "ensuite": "Il peut ensuite choisir un stage ou une activité depuis la dernière fiche.",
+   "mecanique": "section haute (560svh) et cadre collant ; plan SVG, chemin échantillonné une fois, empreintes posées par longueur, haltes par paliers (45 % d'arrêt), fiches empilées dans une cellule de grille ; sur téléphone, viewBox qui suit les bottes",
+   "pour": [
+    "tourisme",
+    "hébergement",
+    "sport",
+    "culture",
+    "collectivité",
+    "association"
+   ]
+  },
+  "wouhaou": null,
+  "metier": "ferme pédagogique",
+  "titres": "mot-marque-parfois"
+ },
+ "sections": {
+  "div": {
+   "titre": "Voile de transition",
+   "role": "transition-de-page",
+   "description": "Voile vert sapin à bord ondulé (vague), arc-en-ciel et nom de la page d'arrivée.",
+   "animations": [
+    "transition-de-page"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "ouverture-panneau": {
+   "titre": "Intro",
+   "role": "transition-de-page",
+   "description": "L'arc-en-ciel du logo se peint bande par bande, le nom apparaît à son pied, puis l'arc glisse et se pose sur l'arche de la photo (versObjet).",
+   "animations": [
+    "ouverture-orchestrée",
+    "trace-svg"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": [
+    "L'état de départ du titre (translateY en %) lu par GSAP comme y en pixels : poser y: 0 dans le from et le to"
+   ]
+  },
+  "header": {
+   "titre": "En-tête",
+   "role": "menu",
+   "description": "En-tête prairie, arc-en-ciel et nom, liens et bouton rouge grange.",
+   "animations": [
+    "aucune"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "menu": {
+   "titre": "Menu",
+   "role": "menu",
+   "description": "Menu plein écran vert sapin, liens en Bricolage Grotesque paille.",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "debut": {
+   "titre": "Ouverture",
+   "role": "ouverture",
+   "description": "Titre en trois lignes avec un mot rouge, photo du garçon aux canetons dans une arche, arc-en-ciel peint au-dessus, plumes qui tombent et photo qui respire.",
+   "animations": [
+    "ouverture-orchestrée",
+    "trace-svg",
+    "révélation-texte"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": [
+    "Pas de data-anime=\"gsap\" sur les blocs animés par l'intro : la critique les cache sans que rien ne les rende visibles"
+   ]
+  },
+  "tour": {
+   "titre": "Le tour de la ferme",
+   "role": "carte",
+   "description": "Le moment : plan dessiné de la ferme, empreintes de bottes qui s'impriment au défilement, six haltes avec vraie photo et fiche ; sur téléphone la vue suit les bottes.",
+   "animations": [
+    "section-fixée",
+    "progression-fixée",
+    "trace-svg"
+   ],
+   "interactions": [
+    "visite-guidee"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 5,
+   "reutilisable": true,
+   "module": null,
+   "pieges": [
+    "Fiches inactives en inert, pas aria-hidden (liens focalisables)",
+    "Étiquettes SVG coupées par le cadrage zoomé sur téléphone : SVG décoratif marqué data-audit-ignorer, l'information est dans les fiches",
+    "Texte des haltes atteintes mesuré contre le fond de la section, pas contre le rond : garder un chiffre sombre"
+   ]
+  },
+  "stages": {
+   "titre": "Stages 2027",
+   "role": "offre",
+   "description": "Fond paille : quatre périodes, 12 enfants au plus, six vraies photos de ce que font les enfants, brins de paille qui tombent.",
+   "animations": [
+    "révélation-texte",
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "activites": {
+   "titre": "Activités",
+   "role": "services",
+   "description": "Quatre cartes (biberon à 30 €, poneys, ânes, anniversaire), petit biberon dont le lait baisse au défilement ; rangée à glisser sur téléphone.",
+   "animations": [
+    "apparition-au-défilement",
+    "révélation-texte"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "tiffany": {
+   "titre": "Tiffany",
+   "role": "équipe",
+   "description": "Fond sapin, portrait révélé en rideau, citation, bénévoles, signature manuscrite qui s'écrit.",
+   "animations": [
+    "révélation-image",
+    "révélation-texte",
+    "masque"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "avis": {
+   "titre": "Avis",
+   "role": "témoignages",
+   "description": "Trois avis résumés, guillemets qui se dessinent, étoiles en fond SVG.",
+   "animations": [
+    "trace-svg",
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "soutenir": {
+   "titre": "Soutenir",
+   "role": "chiffres",
+   "description": "Bande paille, compteurs 12 / 15 / 2 en cases sapin qui montent au défilement.",
+   "animations": [
+    "compteur",
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "appel": {
+   "titre": "Grand appel",
+   "role": "appel",
+   "description": "Photo du câlin au poney en parallaxe, dégradé sapin, téléphone et adresse.",
+   "animations": [
+    "parallaxe",
+    "révélation-texte"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "pied": {
+   "titre": "Pied de page",
+   "role": "pied-de-page",
+   "description": "Fond sapin, plan du site, ASBL, mentions à compléter, deux poules qui picorent.",
+   "animations": [
+    "aucune"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "404-debut": {
+   "titre": "404",
+   "role": "page-404",
+   "description": "« Cette page s'est échappée de l'enclos », photo en arche.",
+   "animations": [
+    "révélation-texte",
+    "parallaxe"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "activites-debut": {
+   "titre": "Ouverture Activités",
+   "role": "ouverture",
+   "description": "Prix en très grand (30 €) qui bascule au défilement, chevreau blanc dans une fenêtre en arche.",
+   "animations": [
+    "révélation-texte",
+    "parallaxe"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "activites-liste": {
+   "titre": "Fiches d'activités",
+   "role": "services",
+   "description": "Quatre fiches alternées photo et texte, rideau sur les photos.",
+   "animations": [
+    "révélation-image",
+    "révélation-texte"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "activites-bon-a-savoir": {
+   "titre": "Bon à savoir",
+   "role": "faq",
+   "description": "Trois points numérotés sur fond sapin.",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "activites-reserver": {
+   "titre": "Réserver",
+   "role": "contact",
+   "description": "Réservation simulée, activité choisie depuis les fiches.",
+   "animations": [
+    "révélation-texte"
+   ],
+   "interactions": [
+    "réservation-simulee"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "activites-stages-lien": {
+   "titre": "Fin de page",
+   "role": "appel",
+   "description": "Bande courte de fin de page, séparée par un trait pointillé : titre et bouton vers les stages de vacances.",
+   "animations": [
+    "révélation-texte"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 2,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "contact-debut": {
+   "titre": "Ouverture Contact",
+   "role": "ouverture",
+   "description": "Numéro de téléphone en très grand, Tiffany dans un cercle.",
+   "animations": [
+    "révélation-texte",
+    "parallaxe"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "contact-ecrire": {
+   "titre": "Formulaire",
+   "role": "contact",
+   "description": "Formulaire simulé, sujet prérempli par l'adresse.",
+   "animations": [
+    "révélation-texte"
+   ],
+   "interactions": [
+    "réservation-simulee"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "contact-acces": {
+   "titre": "Accès",
+   "role": "carte",
+   "description": "Plan d'accès dessiné en SVG, trajet rouge qui se trace, épingle qui pulse.",
+   "animations": [
+    "trace-svg"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "contact-soutenir": {
+   "titre": "Soutenir l'ASBL",
+   "role": "offre",
+   "description": "Quatre postes à 100 % en photos, IBAN à copier, Bancontact.",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "la-ferme-debut": {
+   "titre": "Ouverture La ferme",
+   "role": "ouverture",
+   "description": "Photo plein cadre du vieux pont, carte crème posée dessus.",
+   "animations": [
+    "parallaxe",
+    "révélation-texte"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "la-ferme-histoire": {
+   "titre": "Histoire",
+   "role": "étapes",
+   "description": "Frise 2015, dix ans, aujourd'hui : le trait se trace au défilement.",
+   "animations": [
+    "trace-svg",
+    "révélation-texte"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "la-ferme-habitants": {
+   "titre": "Habitants",
+   "role": "chiffres",
+   "description": "Compteurs des animaux, noms du panneau, Bueno en photo qui bascule doucement.",
+   "animations": [
+    "compteur",
+    "parallaxe"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "la-ferme-lieux": {
+   "titre": "Coins de la ferme",
+   "role": "galerie",
+   "description": "Rangée de huit photos qui glisse au défilement sur ordinateur, à faire glisser sur téléphone.",
+   "animations": [
+    "galerie-horizontale"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "la-ferme-benevoles": {
+   "titre": "Bénévoles",
+   "role": "manifeste",
+   "description": "Bande vert sapin typographique : les bénévoles qui font vivre la ferme sans rémunération, titre et texte côte à côte.",
+   "animations": [
+    "révélation-texte"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 2,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "la-ferme-visite": {
+   "titre": "Fin de page",
+   "role": "appel",
+   "description": "Bande courte de fin de page, séparée par un trait pointillé : titre, rappel des visites sur réservation et bouton vers le contact.",
+   "animations": [
+    "révélation-texte"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 2,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "stages-debut": {
+   "titre": "Ouverture Stages",
+   "role": "ouverture",
+   "description": "Titre « Des vacances les mains dans la paille », photo arrondie, pastille 12 qui se balance.",
+   "animations": [
+    "révélation-texte",
+    "parallaxe"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "stages-periodes": {
+   "titre": "Périodes",
+   "role": "agenda",
+   "description": "Quatre cartes de saison avec icône dessinée, dates à venir, lien de préinscription par période.",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "stages-douze": {
+   "titre": "12 enfants",
+   "role": "chiffres",
+   "description": "Douze bottes qui s'allument une à une.",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 4,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "stages-journees": {
+   "titre": "Ce que font les enfants",
+   "role": "galerie",
+   "description": "Six vraies photos d'activités de stage, citation courte.",
+   "animations": [
+    "apparition-au-défilement"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "stages-inscription": {
+   "titre": "Préinscription",
+   "role": "contact",
+   "description": "Formulaire simulé (période préremplie), bottes générées en arche.",
+   "animations": [
+    "révélation-texte",
+    "parallaxe"
+   ],
+   "interactions": [
+    "réservation-simulee"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 3,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  },
+  "stages-question": {
+   "titre": "Fin de page",
+   "role": "appel",
+   "description": "Bande courte avec le téléphone.",
+   "animations": [
+    "révélation-texte"
+   ],
+   "interactions": [
+    "aucune"
+   ],
+   "telephone": "adapté",
+   "note_qualite": 2,
+   "reutilisable": false,
+   "module": null,
+   "pieges": []
+  }
+ }
+}

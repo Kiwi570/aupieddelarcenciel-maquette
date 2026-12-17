@@ -1,0 +1,46 @@
+{
+ "depot": "aupieddelarcenciel-maquette",
+ "url": "https://aupieddelarcenciel-maquette.vercel.app",
+ "note": 86,
+ "verdict": "Prête à envoyer",
+ "bloquants": 0,
+ "criteres": {
+  "c1": {
+   "note": 12,
+   "max": 15
+  },
+  "c2": {
+   "note": 13,
+   "max": 15
+  },
+  "c3": {
+   "note": 12,
+   "max": 15
+  },
+  "c4": {
+   "note": 7,
+   "max": 10
+  },
+  "c5": {
+   "note": 14,
+   "max": 15
+  },
+  "c6": {
+   "note": 9,
+   "max": 10
+  },
+  "c7": {
+   "note": 9,
+   "max": 10
+  },
+  "c8": {
+   "note": 5,
+   "max": 5
+  },
+  "c9": {
+   "note": 5,
+   "max": 5
+  }
+ },
+ "source": "audit d'entrée en bibliothèque, pas d'audit externe"
+}
