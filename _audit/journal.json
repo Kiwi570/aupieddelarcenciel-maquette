@@ -78,6 +78,20 @@
           "debut": "2026-12-17T15:04:51+01:00",
           "fin": "2026-12-17T15:05:26+01:00",
           "horloge": true
+        },
+        {
+          "etape": "audit complet à la validation",
+          "budget": 0,
+          "debut": "2026-12-17T15:06:09+01:00",
+          "fin": "2026-12-17T15:29:10+01:00",
+          "horloge": true
+        },
+        {
+          "etape": "ajout à la bibliothèque",
+          "budget": 0,
+          "debut": "2026-12-17T15:29:10+01:00",
+          "fin": "",
+          "horloge": true
         }
       ],
       "attentes": [
@@ -91,6 +105,12 @@
           "pour": "réponse à l'aperçu de l'accueil",
           "debut": "2026-12-17T14:29:04+01:00",
           "fin": "2026-12-17T14:29:14+01:00",
+          "horloge": true
+        },
+        {
+          "pour": "note wouhaou et suite",
+          "debut": "2026-12-17T15:05:43+01:00",
+          "fin": "2026-12-17T15:06:09+01:00",
           "horloge": true
         }
       ],
@@ -107,8 +127,8 @@
       "audit": {
         "niveau": "",
         "echecsPremierPassage": 43,
-        "passes": 3,
-        "minutesDePasses": 30,
+        "passes": 5,
+        "minutesDePasses": 51,
         "relances": 0,
         "corrections": [],
         "passesNotees": [
@@ -161,6 +181,32 @@
             "minutes": 2.8,
             "echecs": 0,
             "aRegarder": 8,
+            "statut": "complet",
+            "parControle": {}
+          },
+          {
+            "id": "20261217-150612-complet",
+            "niveau": "complet",
+            "pages": "toutes",
+            "etapes": "toutes",
+            "debut": "2026-12-17T15:06:12+01:00",
+            "fin": "2026-12-17T15:27:05+01:00",
+            "minutes": 20.9,
+            "echecs": 0,
+            "aRegarder": 23,
+            "statut": "INCOMPLET",
+            "parControle": {}
+          },
+          {
+            "id": "20261217-152821-complet-cible-partiel",
+            "niveau": "complet",
+            "pages": "/stages",
+            "etapes": "fichiers,films",
+            "debut": "2026-12-17T15:28:21+01:00",
+            "fin": "2026-12-17T15:29:00+01:00",
+            "minutes": 0.6,
+            "echecs": 0,
+            "aRegarder": 5,
             "statut": "complet",
             "parControle": {}
           }

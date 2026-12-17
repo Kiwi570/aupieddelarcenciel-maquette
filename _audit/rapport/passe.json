@@ -1,16 +1,16 @@
 {
- "id": "20261217-150153-complet-cible-partiel",
- "date": "2026-12-17T14:04:41.996Z",
- "date_locale": "2026-12-17T15:04:41+01:00",
+ "id": "20261217-152821-complet-cible-partiel",
+ "date": "2026-12-17T14:29:00.359Z",
+ "date_locale": "2026-12-17T15:29:00+01:00",
  "niveau": "complet",
- "pages": "/,/404,/contact",
+ "pages": "/stages",
  "etapes": [
   "fichiers",
-  "mesures"
+  "films"
  ],
  "version": "1",
  "echecs": 0,
- "aRegarder": 8,
+ "aRegarder": 5,
  "nonLances": 0,
  "manquants": 0,
  "statut": "complet"

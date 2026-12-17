@@ -1,15 +1,15 @@
 # Rapport d’audit
 
-Projet : `aupieddelarcenciel-maquette` · 17/12/2026 15:04:41 · 3 min · 3 page(s) · audit complet ciblé sur /,/404,/contact (étapes : fichiers, mesures)
+Projet : `aupieddelarcenciel-maquette` · 17/12/2026 15:29:00 · 1 min · 1 page(s) · audit complet ciblé sur /stages (étapes : fichiers, films)
 
 ## Résumé
 
 - Statut : **tout a tourné, aucun échec**
-- Passe : `20261217-150153-complet-cible-partiel` · version ?v=1
+- Passe : `20261217-152821-complet-cible-partiel` · version ?v=1
 - Échecs : **0**
-- À regarder : **8**
+- À regarder : **5**
 - Non lancé : **0**
-- Contrôles passés : vercel.json (1), .vercelignore (1), robots.txt (1), numéro de version (1), langues (1), mesures (117), balayage (2)
+- Contrôles passés : vercel.json (1), .vercelignore (1), robots.txt (1), numéro de version (1), langues (1), films d’ouverture (2), films de transition (2)
 
 ## Passes de cette version (?v=1)
 
@@ -19,7 +19,9 @@ Chaque passe garde son rapport dans `_audit/passes/` : une relance ciblée ne fa
 |---|---|---|---|---:|---:|---:|---|
 | 20261217-143127-standard | standard | toutes | toutes | 43 | 23 | 1 | échecs |
 | 20261217-145025-complet-partiel | complet | toutes | fichiers, mesures, ecran, parcours | 2 | 21 | 0 | échecs |
-| **20261217-150153-complet-cible-partiel** (celle-ci) | complet | /,/404,/contact | fichiers, mesures | 0 | 8 | 0 | complet |
+| 20261217-150153-complet-cible-partiel | complet | /,/404,/contact | fichiers, mesures | 0 | 8 | 0 | complet |
+| 20261217-150612-complet | complet | toutes | toutes | 0 | 23 | 2 | INCOMPLET |
+| **20261217-152821-complet-cible-partiel** (celle-ci) | complet | /stages | fichiers, films | 0 | 5 | 0 | complet |
 
 ## Échecs
 
@@ -33,16 +35,13 @@ Aucun.
 - **« à compléter » visible** — `contact.html` — 1 fois hors du pied de page : remplacer par une phrase vraie qui oriente le visiteur (« Tarifs selon la saison, donnés à la réservation ») ou retirer l'élément, et le noter dans la fiche du README (sauf sens propre : « dossier à compléter »)
 - **« à compléter » visible** — `stages.html` — 1 fois hors du pied de page : remplacer par une phrase vraie qui oriente le visiteur (« Tarifs selon la saison, donnés à la réservation ») ou retirer l'élément, et le noter dans la fiche du README (sauf sens propre : « dossier à compléter »)
 
-### section sans visuel (3)
+### numéro de version (1)
 
-- **section sans visuel** — `/` — section#avis « Les familles en parlent 3 avis, 5 étoiles sur 5 So » — une belle photo ou un visuel animé quand le contenu s’y prête ; une section de texte peut rester typographique (v11) _(390×844 normal, 375×667 normal, 320×568 normal, 844×390 normal, 768×1024 normal, 1024×768 normal, +33)_
-- **section sans visuel** — `/` — section#soutenir « 100 % des dons pour les animaux La ferme, c’est au » — une belle photo ou un visuel animé quand le contenu s’y prête ; une section de texte peut rester typographique (v11) _(390×844 normal, 375×667 normal, 320×568 normal, 844×390 normal, 768×1024 normal, 1024×768 normal, +33)_
-- **section sans visuel** — `/contact` — section#ecrire « Écrire à la ferme Pour un stage, un biberon, une b » — une belle photo ou un visuel animé quand le contenu s’y prête ; une section de texte peut rester typographique (v11) _(320×568 normal, 375×667 normal, 390×844 normal, 844×390 normal, 768×1024 normal, 1024×768 normal, +33)_
+- **numéro de version** — ?v=1 est celui de la dernière livraison : à changer avant de livrer
 
-### texte de contenu sous 13 px (ordinateur) (2)
+### retour avant : changement brusque (1)
 
-- **texte de contenu sous 13 px (ordinateur)** — `/` — ul.activites-grille.fx-fini > li.activite.activite--anniversaire:nth-of-type(4) > figure.media.activite-photo > figcaption.mention-ia « Illustration générée » — 12.0 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px _(1024×768 normal, 1280×720 normal, 1366×768 normal, 1440×900 normal, 1728×1000 normal, 1920×1080 normal, +8)_
-- **texte de contenu sous 13 px (ordinateur)** — `/` — ul.activites-grille > li.activite.activite--anniversaire:nth-of-type(4) > figure.media.activite-photo > figcaption.mention-ia « Illustration générée » — 12.0 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px _(1024×768 sansJs, 1280×720 sansJs, 1366×768 sansJs, 1440×900 sansJs, 1728×1000 sansJs, 1920×1080 sansJs, +1)_
+- **retour avant : changement brusque** — `/activites` — à 79 ms (différence 20 %) (films/retour-avant-390.png) _(390×844 retour avant)_
 
 ## Non lancé
 
@@ -52,8 +51,10 @@ Tout a été lancé.
 ## Repères
 
 - Numéro de version des fichiers : ?v=1
-- Journal v1 : 8 étape(s) notée(s), 28 min de travail pour 95 min de budget, 2 min d’attente de l’utilisateur.
+- Journal v1 : 10 étape(s) notée(s), 62 min de travail pour 140 min de budget, 3 min d’attente de l’utilisateur.
 - Accessibilité : axe-core 4.12.1 en plus des contrôles intégrés.
+- Ouverture /stages (1366×768) : 2657 ms depuis le premier octet
+- Ouverture /stages (390×844) : 2541 ms depuis le premier octet
 
 ## Fichiers
 
